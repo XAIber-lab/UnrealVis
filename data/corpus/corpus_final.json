@@ -1,0 +1,1171 @@
+{
+ "meta": {
+  "retrieved": "2026-08-10",
+  "source": "OpenAlex",
+  "from_date": "1990-01-01",
+  "top_k_per_query": 40,
+  "queries": {
+   "Q01-engine-scivis": "(\"game engine\" OR \"game engines\" OR \"unreal engine\" OR \"unity3d\") AND \"scientific visualization\"",
+   "Q02-engine-rendering-perf": "(\"game engine\" OR \"unreal engine\") AND rendering AND performance",
+   "Q03-molecular": "\"molecular visualization\" AND (rendering OR GPU OR performance)",
+   "Q04-pointcloud": "\"point cloud\" AND rendering AND (\"level of detail\" OR culling OR \"out-of-core\")",
+   "Q05-volume": "\"volume rendering\" AND (\"empty space skipping\" OR acceleration OR \"ray casting\")",
+   "Q06-lod-scivis": "\"level of detail\" AND (\"scientific visualization\" OR \"large-scale visualization\")",
+   "Q07-culling": "(\"occlusion culling\" OR \"frustum culling\" OR \"visibility culling\") AND rendering",
+   "Q08-impostor": "(impostor OR impostors OR raycasting OR \"ray-casting\") AND (sphere OR spheres OR quadric OR particle) AND rendering",
+   "Q09-materials-tomography": "(\"micro-CT\" OR tomography OR microstructure) AND visualization AND (rendering OR interactive)",
+   "Q10-vr-scivis": "\"virtual reality\" AND \"scientific visualization\" AND (performance OR rendering)",
+   "Q11-massive-outofcore": "(\"out-of-core\" OR \"massive model\" OR \"large-scale\") AND rendering AND visualization AND interactive"
+  },
+  "hits_per_query": {
+   "Q01-engine-scivis": {
+    "total_hits": 12,
+    "kept": 12
+   },
+   "Q02-engine-rendering-perf": {
+    "total_hits": 171,
+    "kept": 40
+   },
+   "Q03-molecular": {
+    "total_hits": 124,
+    "kept": 40
+   },
+   "Q04-pointcloud": {
+    "total_hits": 87,
+    "kept": 40
+   },
+   "Q05-volume": {
+    "total_hits": 540,
+    "kept": 40
+   },
+   "Q06-lod-scivis": {
+    "total_hits": 34,
+    "kept": 34
+   },
+   "Q07-culling": {
+    "total_hits": 264,
+    "kept": 40
+   },
+   "Q08-impostor": {
+    "total_hits": 51,
+    "kept": 40
+   },
+   "Q09-materials-tomography": {
+    "total_hits": 2033,
+    "kept": 40
+   },
+   "Q10-vr-scivis": {
+    "total_hits": 63,
+    "kept": 40
+   },
+   "Q11-massive-outofcore": {
+    "total_hits": 290,
+    "kept": 40
+   }
+  },
+  "n_candidates_dedup": 394
+ },
+ "stats": {
+  "candidates_screened": 394,
+  "passed_screening": 133,
+  "excluded": {
+   "EC1": 110,
+   "EC2": 81,
+   "EC3": 50,
+   "EC4": 20
+  },
+  "cap_per_row": 5,
+  "dropped_by_cap": 69,
+  "from_search": 61,
+  "seed_only": 33,
+  "seed_also_found_by_search": 3,
+  "corpus_size": 97,
+  "per_row": {
+   "DIST": 1,
+   "ENGINE": 26,
+   "ESS": 6,
+   "FIDELITY": 1,
+   "FRUSTUM": 2,
+   "GI": 1,
+   "IMPORTANCE": 3,
+   "IMPOSTOR": 7,
+   "INST": 6,
+   "LOD": 7,
+   "NANITE": 1,
+   "OCCL": 8,
+   "POINTBUDGET": 8,
+   "STREAM": 5,
+   "SURVEY": 13,
+   "TEXSTREAM": 2
+  }
+ },
+ "corpus": [
+  {
+   "origin": "search",
+   "key": "",
+   "row": "IMPOSTOR",
+   "title": "Ambient Occlusion and Edge Cueing for Enhancing Real Time Molecular Visualization",
+   "year": 2006,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "doi": "10.1109/tvcg.2006.115",
+   "cited_by": 410,
+   "n": 8
+  },
+  {
+   "origin": "search+seed",
+   "key": "Chavent2011",
+   "row": "IMPOSTOR",
+   "title": "GPU‐accelerated atom and dynamic bond visualization using hyperballs: A unified algorithm for balls, sticks, and hyperboloids",
+   "year": 2011,
+   "venue": "Journal of Computational Chemistry",
+   "doi": "10.1002/jcc.21861",
+   "cited_by": 62,
+   "n": 74
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "IMPOSTOR",
+   "title": "GPU‐based Fast Ray Casting for a Large Number of Metaballs",
+   "year": 2008,
+   "venue": "Computer Graphics Forum",
+   "doi": "10.1111/j.1467-8659.2008.01132.x",
+   "cited_by": 59,
+   "n": 82
+  },
+  {
+   "origin": "search+seed",
+   "key": "lindow2012atomic",
+   "row": "IMPOSTOR",
+   "title": "Interactive Rendering of Materials and Biological Structures on Atomic and Nanoscopic Scale",
+   "year": 2012,
+   "venue": "Computer Graphics Forum",
+   "doi": "10.1111/j.1467-8659.2012.03128.x",
+   "cited_by": 46,
+   "n": 107
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "IMPOSTOR",
+   "title": "Atomistic Visualization of Mesoscopic Whole‐Cell Simulations Using Ray‐Casted Instancing",
+   "year": 2013,
+   "venue": "Computer Graphics Forum",
+   "doi": "10.1111/cgf.12197",
+   "cited_by": 43,
+   "n": 109
+  },
+  {
+   "origin": "search+seed",
+   "key": "UnityMol2013",
+   "row": "ENGINE",
+   "title": "Game On, Science - How Video Game Technology May Help Biologists Tackle Visualization Challenges",
+   "year": 2013,
+   "venue": "PLoS ONE",
+   "doi": "10.1371/journal.pone.0057990",
+   "cited_by": 305,
+   "n": 11
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ENGINE",
+   "title": "Three-dimensional representations of complex carbohydrates and polysaccharides--SweetUnityMol: A video game-based computer graphic software",
+   "year": 2014,
+   "venue": "Glycobiology",
+   "doi": "10.1093/glycob/cwu133",
+   "cited_by": 56,
+   "n": 83
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ENGINE",
+   "title": "Interactive dense point clouds in a game engine",
+   "year": 2020,
+   "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+   "doi": "10.1016/j.isprsjprs.2020.03.007",
+   "cited_by": 39,
+   "n": 119
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ENGINE",
+   "title": "Think Spatially With Game Engine",
+   "year": 2020,
+   "venue": "ISPRS International Journal of Geo-Information",
+   "doi": "10.3390/ijgi9030159",
+   "cited_by": 25,
+   "n": 157
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ENGINE",
+   "title": "Game Engines for Urban Exploration: Bridging Science Narrative for Broader Participants",
+   "year": 2016,
+   "venue": "Gaming media and social effects",
+   "doi": "10.1007/978-981-10-1962-3_5",
+   "cited_by": 22,
+   "n": 167
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ENGINE",
+   "title": "Design of an Optical Physics Virtual Simulation System Based on Unreal Engine 5",
+   "year": 2024,
+   "venue": "Applied Sciences",
+   "doi": "10.3390/app14030955",
+   "cited_by": 14,
+   "n": 216
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ENGINE",
+   "title": "Using Gaming Technology to Explore and Visualize Management Impacts on Marine Ecosystems",
+   "year": 2021,
+   "venue": "Frontiers in Marine Science",
+   "doi": "10.3389/fmars.2021.619541",
+   "cited_by": 10,
+   "n": 231
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ENGINE",
+   "title": "FDS Simulation High Rise Building Model for Unity 3D Game Engine",
+   "year": 2013,
+   "venue": "International Journal of Smart Home",
+   "doi": "10.14257/ijsh.2013.7.5.26",
+   "cited_by": 10,
+   "n": 232
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ENGINE",
+   "title": "Virtual Astronaut for Scientific Visualization—A Prototype for Santa Maria Crater on Mars",
+   "year": 2012,
+   "venue": "Future Internet",
+   "doi": "10.3390/fi4041049",
+   "cited_by": 6,
+   "n": 262
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ENGINE",
+   "title": "High‐performance virtual globe GPU terrain rendering using game engine",
+   "year": 2022,
+   "venue": "Computer Animation and Virtual Worlds",
+   "doi": "10.1002/cav.2108",
+   "cited_by": 6,
+   "n": 263
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ENGINE",
+   "title": "High-performance interactive scientific visualization with DatoViz via the Vulkan low-level GPU API",
+   "year": 2021,
+   "venue": "",
+   "doi": "10.22541/au.162129047.76547134/v1",
+   "cited_by": 1,
+   "n": 336
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ENGINE",
+   "title": "UnityPIC: Unity Point-Cloud Interactive Core",
+   "year": 2021,
+   "venue": "Eurographics",
+   "doi": "10.2312/pgv.20211044",
+   "cited_by": 1,
+   "n": 350
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ENGINE",
+   "title": "Bridging Scientific Visualization and Unreal VR",
+   "year": 2019,
+   "venue": "",
+   "doi": "10.1201/b21598-9",
+   "cited_by": 1,
+   "n": 359
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ENGINE",
+   "title": "Focal Engine: Filling a Gap Between Game Engines and Big-Data Scientific Visualization Packages",
+   "year": 2025,
+   "venue": "University of New Hampshire Scholars Repository (University of New Hampshire at Manchester)",
+   "doi": "",
+   "cited_by": 0,
+   "n": 366
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ENGINE",
+   "title": "Moving Towards Large-Scale Particle Based Fluid Simulation in Unity 3D",
+   "year": 2025,
+   "venue": "Applied Sciences",
+   "doi": "10.3390/app15179706",
+   "cited_by": 0,
+   "n": 370
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "LOD",
+   "title": "Large Scale Terrain Visualization Using The Restricted Quadtree Triangulation",
+   "year": 1998,
+   "venue": "",
+   "doi": "",
+   "cited_by": 268,
+   "n": 14
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "LOD",
+   "title": "Dynamic View-Dependent Simplification for Polygonal Models",
+   "year": 1996,
+   "venue": "",
+   "doi": "",
+   "cited_by": 259,
+   "n": 16
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "LOD",
+   "title": "Adaptive real-time level-of-detail based rendering for polygonal models",
+   "year": 1997,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "doi": "10.1109/2945.597799",
+   "cited_by": 229,
+   "n": 19
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "LOD",
+   "title": "Overview of Quadtree-based Terrain Triangulation and Visualization",
+   "year": 2002,
+   "venue": "",
+   "doi": "",
+   "cited_by": 62,
+   "n": 77
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "LOD",
+   "title": "Adaptive projection operators in multiresolution scientific visualization",
+   "year": 1999,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "doi": "10.1109/2945.764874",
+   "cited_by": 39,
+   "n": 120
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "SURVEY",
+   "title": "Survey of semi-regular multiresolution models for interactive terrain rendering",
+   "year": 2007,
+   "venue": "The Visual Computer",
+   "doi": "10.1007/s00371-007-0163-2",
+   "cited_by": 169,
+   "n": 33
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "SURVEY",
+   "title": "State‐of‐the‐Art in GPU‐Based Large‐Scale Volume Visualization",
+   "year": 2015,
+   "venue": "Computer Graphics Forum",
+   "doi": "10.1111/cgf.12605",
+   "cited_by": 103,
+   "n": 50
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "SURVEY",
+   "title": "GPU-powered tools boost molecular visualization",
+   "year": 2011,
+   "venue": "Briefings in Bioinformatics",
+   "doi": "10.1093/bib/bbq089",
+   "cited_by": 42,
+   "n": 112
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "SURVEY",
+   "title": "Multiscale Molecular Visualization",
+   "year": 2018,
+   "venue": "Journal of Molecular Biology",
+   "doi": "10.1016/j.jmb.2018.09.004",
+   "cited_by": 31,
+   "n": 135
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "SURVEY",
+   "title": "Occlusion Culling Algorithms: A Comprehensive Survey",
+   "year": 2002,
+   "venue": "Journal of Intelligent & Robotic Systems",
+   "doi": "10.1023/a:1021175220384",
+   "cited_by": 27,
+   "n": 150
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "SURVEY",
+   "title": "Volume Visualization and Volume Rendering Techniques",
+   "year": 2000,
+   "venue": "",
+   "doi": "10.2312/egt.20001035",
+   "cited_by": 20,
+   "n": 182
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "SURVEY",
+   "title": "Real-Time Massive Model Rendering",
+   "year": 2008,
+   "venue": "Synthesis lectures on computer graphics and animation",
+   "doi": "10.2200/s00131ed1v01y200807cgr007",
+   "cited_by": 18,
+   "n": 200
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "SURVEY",
+   "title": "State‐of‐the‐art in Large‐Scale Volume Visualization Beyond Structured Data",
+   "year": 2023,
+   "venue": "Computer Graphics Forum",
+   "doi": "10.1111/cgf.14857",
+   "cited_by": 16,
+   "n": 209
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ESS",
+   "title": "A single-pass GPU ray casting framework for interactive out-of-core rendering of massive volumetric datasets",
+   "year": 2008,
+   "venue": "The Visual Computer",
+   "doi": "10.1007/s00371-008-0261-9",
+   "cited_by": 151,
+   "n": 35
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ESS",
+   "title": "<i>SparseLeap</i>: Efficient Empty Space Skipping for Large-Scale Volume Rendering",
+   "year": 2017,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "doi": "10.1109/tvcg.2017.2744238",
+   "cited_by": 47,
+   "n": 99
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ESS",
+   "title": "Simple Empty-Space Removal for Interactive Volume Rendering",
+   "year": 2008,
+   "venue": "Journal of Graphics Tools",
+   "doi": "10.1080/2151237x.2008.10129258",
+   "cited_by": 25,
+   "n": 158
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ESS",
+   "title": "Fast and reliable space leaping for interactive volume rendering",
+   "year": 2002,
+   "venue": "IEEE Visualization",
+   "doi": "10.5555/602099.602129",
+   "cited_by": 23,
+   "n": 163
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "ESS",
+   "title": "Boundary cell-based acceleration for volume ray casting",
+   "year": 1998,
+   "venue": "Computers & Graphics",
+   "doi": "10.1016/s0097-8493(98)00070-3",
+   "cited_by": 19,
+   "n": 189
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "INST",
+   "title": "Interactive SPH simulation and rendering on the GPU",
+   "year": 2010,
+   "venue": "Open MIND",
+   "doi": "10.5555/1921427.1921437",
+   "cited_by": 132,
+   "n": 40
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "INST",
+   "title": "GPU-Accelerated Rendering Methods to Visually Analyze Large-Scale Disaster Simulation Data",
+   "year": 2017,
+   "venue": "Journal of Geovisualization and Spatial Analysis",
+   "doi": "10.1007/s41651-017-0004-4",
+   "cited_by": 34,
+   "n": 129
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "INST",
+   "title": "Interactive Visualization of 3D Histopathology in Native Resolution",
+   "year": 2018,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "doi": "10.1109/tvcg.2018.2864816",
+   "cited_by": 27,
+   "n": 152
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "INST",
+   "title": "Portable interactive visualization of large-scale simulations in geotechnical engineering using Unity3D",
+   "year": 2020,
+   "venue": "Advances in Engineering Software",
+   "doi": "10.1016/j.advengsoft.2020.102838",
+   "cited_by": 23,
+   "n": 165
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "INST",
+   "title": "An efficient dynamic volume rendering for large-scale meteorological data in a virtual globe",
+   "year": 2019,
+   "venue": "Computers & Geosciences",
+   "doi": "10.1016/j.cageo.2019.01.018",
+   "cited_by": 16,
+   "n": 208
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "POINTBUDGET",
+   "title": "Layered point clouds: a simple and efficient multiresolution structure for distributing and rendering gigantic point-sampled models",
+   "year": 2004,
+   "venue": "Computers & Graphics",
+   "doi": "10.1016/j.cag.2004.08.010",
+   "cited_by": 100,
+   "n": 52
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "POINTBUDGET",
+   "title": "Sequential point trees",
+   "year": 2003,
+   "venue": "ACM Transactions on Graphics",
+   "doi": "10.1145/882262.882321",
+   "cited_by": 87,
+   "n": 59
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "POINTBUDGET",
+   "title": "Processing and interactive editing of huge point clouds from 3D scanners",
+   "year": 2008,
+   "venue": "Computers & Graphics",
+   "doi": "10.1016/j.cag.2008.01.010",
+   "cited_by": 67,
+   "n": 68
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "POINTBUDGET",
+   "title": "An efficient multi-resolution framework for high quality interactive rendering of massive point clouds using multi-way kd-trees",
+   "year": 2012,
+   "venue": "The Visual Computer",
+   "doi": "10.1007/s00371-012-0675-2",
+   "cited_by": 66,
+   "n": 71
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "POINTBUDGET",
+   "title": "Concepts and techniques for integration, analysis and visualization of massive 3D point clouds",
+   "year": 2013,
+   "venue": "Computers Environment and Urban Systems",
+   "doi": "10.1016/j.compenvurbsys.2013.07.004",
+   "cited_by": 61,
+   "n": 78
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "OCCL",
+   "title": "Efficient conservative visibility culling using the prioritized-layered projection algorithm",
+   "year": 2001,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "doi": "10.1109/2945.965350",
+   "cited_by": 92,
+   "n": 56
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "OCCL",
+   "title": "OpenGL-assisted occlusion culling for large polygonal models",
+   "year": 1999,
+   "venue": "Computers & Graphics",
+   "doi": "10.1016/s0097-8493(99)00090-4",
+   "cited_by": 77,
+   "n": 64
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "OCCL",
+   "title": "Integrating Occlusion Culling and Levels of Detail through Hardly‐Visible Sets",
+   "year": 2000,
+   "venue": "Computer Graphics Forum",
+   "doi": "10.1111/1467-8659.00442",
+   "cited_by": 62,
+   "n": 76
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "OCCL",
+   "title": "Integrating occlusion culling with view-dependent rendering",
+   "year": 2001,
+   "venue": "",
+   "doi": "10.5555/601671.601730",
+   "cited_by": 49,
+   "n": 94
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "OCCL",
+   "title": "Effective occlusion culling for the interactive display of arbitrary models",
+   "year": 1998,
+   "venue": "",
+   "doi": "",
+   "cited_by": 47,
+   "n": 104
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "STREAM",
+   "title": "Full Body Virtual Autopsies using a State-of-the-art Volume Rendering Pipeline",
+   "year": 2006,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "doi": "10.1109/tvcg.2006.146",
+   "cited_by": 80,
+   "n": 62
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "STREAM",
+   "title": "Visibility-based prefetching for interactive out-of-core rendering",
+   "year": 2003,
+   "venue": "",
+   "doi": "10.1109/pvg.2003.10002",
+   "cited_by": 60,
+   "n": 81
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "STREAM",
+   "title": "Quick-VDR: Out-of-Core View-Dependent Rendering of Gigantic Models",
+   "year": 2005,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "doi": "10.1109/tvcg.2005.64",
+   "cited_by": 54,
+   "n": 85
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "STREAM",
+   "title": "Interactive Multiscale Tensor Reconstruction for Multiresolution Volume Visualization",
+   "year": 2011,
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "doi": "10.1109/tvcg.2011.214",
+   "cited_by": 54,
+   "n": 86
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "STREAM",
+   "title": "TAMRESH – Tensor Approximation Multiresolution Hierarchy for Interactive Volume Visualization",
+   "year": 2013,
+   "venue": "Computer Graphics Forum",
+   "doi": "10.1111/cgf.12102",
+   "cited_by": 50,
+   "n": 91
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "TEXSTREAM",
+   "title": "Scalable Compression and Rendering of Textured Terrain Data",
+   "year": 2004,
+   "venue": "ERef Bayreuth (University of Bayreuth)",
+   "doi": "",
+   "cited_by": 21,
+   "n": 177
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "TEXSTREAM",
+   "title": "High-performance adaptive texture streaming and rendering of large 3D cities",
+   "year": 2021,
+   "venue": "The Visual Computer",
+   "doi": "10.1007/s00371-021-02152-z",
+   "cited_by": 6,
+   "n": 265
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "FRUSTUM",
+   "title": "Improved View Frustum Culling Technique for Real-Time Virtual Heritage Application",
+   "year": 2008,
+   "venue": "",
+   "doi": "",
+   "cited_by": 14,
+   "n": 217
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "FRUSTUM",
+   "title": "AN IMPROVED VIEW FRUSTUM CULLING METHOD USING OCTREES FOR 3D REAL-TIME RENDERING",
+   "year": 2013,
+   "venue": "International Journal of Image and Graphics",
+   "doi": "10.1142/s0219467813500095",
+   "cited_by": 5,
+   "n": 279
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "FIDELITY",
+   "title": "Fidelity in visualizing large-scale simulations",
+   "year": 2004,
+   "venue": "Computer-Aided Design",
+   "doi": "10.1016/j.cad.2004.05.005",
+   "cited_by": 7,
+   "n": 261
+  },
+  {
+   "origin": "search",
+   "key": "",
+   "row": "IMPORTANCE",
+   "title": "Importance-driven algorithms for scientific visualization",
+   "year": 2005,
+   "venue": "",
+   "doi": "",
+   "cited_by": 0,
+   "n": 374
+  },
+  {
+   "origin": "seed",
+   "key": "garland2001multiresolution",
+   "row": "LOD",
+   "title": "Multiresolution modeling: survey and future opportunities",
+   "year": 1997,
+   "venue": "",
+   "doi": "",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "ulrich2002hlod",
+   "row": "LOD",
+   "title": "Rendering massive terrains using chunked level of detail control",
+   "year": 2002,
+   "venue": "",
+   "doi": "",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "diazaleman2023nanite",
+   "row": "NANITE",
+   "title": "Nanite virtualized geometry, analysis and application",
+   "year": 2023,
+   "venue": "",
+   "doi": "",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "cohenor2003visibility",
+   "row": "OCCL",
+   "title": "A survey of visibility for walkthrough applications",
+   "year": 2003,
+   "venue": "",
+   "doi": "10.1109/tvcg.2003.1207447",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "mattausch2008chc",
+   "row": "OCCL",
+   "title": "CHC++: coherent hierarchical culling revisited",
+   "year": 2008,
+   "venue": "",
+   "doi": "10.1111/j.1467-8659.2008.01119.x",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "grottel2010coherent",
+   "row": "OCCL",
+   "title": "Coherent culling and shading for large molecular dynamics visualization",
+   "year": 2010,
+   "venue": "",
+   "doi": "10.1111/j.1467-8659.2009.01698.x",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "LeMuzic2015",
+   "row": "INST",
+   "title": "cellVIEW: a tool for illustrative and multi-scale rendering of large biomolecular datasets",
+   "year": 2015,
+   "venue": "",
+   "doi": "10.2312/vcbm.20151209",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "grottel2015megamol",
+   "row": "IMPOSTOR",
+   "title": "MegaMol: a prototyping framework for particle-based visualization",
+   "year": 2015,
+   "venue": "",
+   "doi": "10.1109/tvcg.2014.2350479",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "sigg2006quadrics",
+   "row": "IMPOSTOR",
+   "title": "GPU-based ray-casting of quadratic surfaces",
+   "year": 2006,
+   "venue": "",
+   "doi": "10.2312/spbg/spbg06/059-065",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "rusinkiewicz2000qsplat",
+   "row": "POINTBUDGET",
+   "title": "QSplat: a multiresolution point rendering system for large meshes",
+   "year": 2000,
+   "venue": "",
+   "doi": "",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "gobbetti2004layered",
+   "row": "POINTBUDGET",
+   "title": "Layered point clouds",
+   "year": 2004,
+   "venue": "",
+   "doi": "",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "schuetz2016potree",
+   "row": "POINTBUDGET",
+   "title": "Potree: rendering large point clouds in web browsers",
+   "year": 2016,
+   "venue": "",
+   "doi": "",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "li2003emptyspace",
+   "row": "ESS",
+   "title": "Empty space skipping and occlusion clipping for texture-based volume rendering",
+   "year": 2003,
+   "venue": "",
+   "doi": "10.1109/visual.2003.1250388",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "guenter2012foveated",
+   "row": "IMPORTANCE",
+   "title": "Foveated 3D graphics",
+   "year": 2012,
+   "venue": "",
+   "doi": "10.1145/2366145.2366183",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "viola2004importance",
+   "row": "IMPORTANCE",
+   "title": "Importance-driven volume rendering",
+   "year": 2004,
+   "venue": "",
+   "doi": "10.1109/visual.2004.48",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "wang2023lvdif",
+   "row": "ENGINE",
+   "title": "LVDIF: a framework for real-time interaction with large volume data",
+   "year": 2023,
+   "venue": "",
+   "doi": "",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "marsden2020unreal",
+   "row": "ENGINE",
+   "title": "Using Unreal Engine to visualize a cosmological volume",
+   "year": 2020,
+   "venue": "",
+   "doi": "10.3390/universe6100168",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "choi2024chimera",
+   "row": "ENGINE",
+   "title": "Acceleration of chimera hologram rendering with Unreal Engine",
+   "year": 2024,
+   "venue": "",
+   "doi": "",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "horton2019gears",
+   "row": "ENGINE",
+   "title": "GEARS: game-engine-assisted research platform for scientific computing in VR",
+   "year": 2019,
+   "venue": "",
+   "doi": "10.1016/j.softx.2019.01.009",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "Kreylos2012",
+   "row": "ENGINE",
+   "title": "Chisel: a next-generation visualization system",
+   "year": 2012,
+   "venue": "",
+   "doi": "",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "Laureanti2020",
+   "row": "ENGINE",
+   "title": "Visualizing biomolecular electrostatics in virtual reality with UnityMol-APBS",
+   "year": 2020,
+   "venue": "",
+   "doi": "10.1002/pro.3773",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "Garcia2017",
+   "row": "ENGINE",
+   "title": "Virtual reality toolset for material science: NOMAD VR tools",
+   "year": 2017,
+   "venue": "",
+   "doi": "10.1007/978-3-319-60922-5_25",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "Loeffler2019",
+   "row": "ENGINE",
+   "title": "NOMAD VR: multiplatform virtual reality viewer for chemistry simulations",
+   "year": 2019,
+   "venue": "",
+   "doi": "10.1016/j.cpc.2018.11.013",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "drouhard2015immersive",
+   "row": "ENGINE",
+   "title": "Immersive visualization for materials science data analysis",
+   "year": 2015,
+   "venue": "",
+   "doi": "",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "Greenwood2020",
+   "row": "ENGINE",
+   "title": "Immersive visualization with game engines",
+   "year": 2020,
+   "venue": "",
+   "doi": "",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "Fedotova2023",
+   "row": "ENGINE",
+   "title": "Design and evaluation of a virtual reality environment for scientific data",
+   "year": 2023,
+   "venue": "",
+   "doi": "",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "kruger2024gameengines",
+   "row": "SURVEY",
+   "title": "Game engines for immersive visualization",
+   "year": 2024,
+   "venue": "",
+   "doi": "10.1162/pres_a_00416",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "kutak2023sota",
+   "row": "SURVEY",
+   "title": "State of the art of molecular visualization in immersive virtual environments",
+   "year": 2023,
+   "venue": "",
+   "doi": "10.1111/cgf.14738",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "kozlikova2017sota",
+   "row": "SURVEY",
+   "title": "Visualization of biomolecular structures: state of the art revisited",
+   "year": 2017,
+   "venue": "",
+   "doi": "10.1111/cgf.13072",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "bruder2020runtime",
+   "row": "SURVEY",
+   "title": "On evaluating runtime performance of interactive visualizations",
+   "year": 2020,
+   "venue": "",
+   "doi": "10.1109/tvcg.2019.2898435",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "rossant2013hardware",
+   "row": "SURVEY",
+   "title": "Hardware-accelerated interactive data visualization for neuroscience",
+   "year": 2013,
+   "venue": "",
+   "doi": "",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "funkhouser1993adaptive",
+   "row": "DIST",
+   "title": "Adaptive display algorithm for interactive frame rates during visualization of complex virtual environments",
+   "year": 1993,
+   "venue": "",
+   "doi": "10.1145/166117.166149",
+   "cited_by": null,
+   "n": null
+  },
+  {
+   "origin": "seed",
+   "key": "ritschel2012gi",
+   "row": "GI",
+   "title": "The state of the art in interactive global illumination",
+   "year": 2012,
+   "venue": "",
+   "doi": "10.1111/j.1467-8659.2012.02093.x",
+   "cited_by": null,
+   "n": null
+  }
+ ]
+}

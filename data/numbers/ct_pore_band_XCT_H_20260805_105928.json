@@ -1,0 +1,114 @@
+{
+  "name": "XCT_H",
+  "iso": 17791.7,
+  "spread": 49625.0,
+  "shape": [
+    192,
+    1013,
+    988
+  ],
+  "crop": [
+    219,
+    411
+  ],
+  "slices_total": 630,
+  "min_pore": 8,
+  "probe_steps": [
+    0.75,
+    1.5,
+    2.5
+  ],
+  "samples": 200000,
+  "void_components": 395646,
+  "exterior_voxels": 54169135,
+  "enclosed_components": 395645,
+  "pores": 44240,
+  "pore_voxels": 1963796,
+  "material_voxels": 135383851,
+  "porosity": 0.014297995217930454,
+  "grad_p99": 29322.6875,
+  "median_G_pore": 0.17162051796913147,
+  "median_G_exterior": 0.4572739601135254,
+  "vertices_pore": 104709,
+  "vertices_exterior": 24762,
+  "ambiguous": 0.352645,
+  "bands": [
+    {
+      "lo": 0.7,
+      "hi": 1.0,
+      "p_pore": 0.0,
+      "p_ext": 0.275866246668282,
+      "enrichment": 0.0,
+      "purity": 0.0,
+      "selected": 6831,
+      "frac_of_surface": 0.034155
+    },
+    {
+      "lo": 0.8,
+      "hi": 1.0,
+      "p_pore": 0.0,
+      "p_ext": 0.19045311364187062,
+      "enrichment": 0.0,
+      "purity": 0.0,
+      "selected": 4716,
+      "frac_of_surface": 0.02358
+    },
+    {
+      "lo": 0.5,
+      "hi": 1.0,
+      "p_pore": 0.0016999493835295916,
+      "p_ext": 0.4671674339714078,
+      "enrichment": 0.0036388439345573778,
+      "purity": 0.015154095011067598,
+      "selected": 11746,
+      "frac_of_surface": 0.058745
+    },
+    {
+      "lo": 0.0,
+      "hi": 0.3,
+      "p_pore": 0.8884814103849716,
+      "p_ext": 0.35623132218722237,
+      "enrichment": 2.4941136701000644,
+      "purity": 0.9133947944586807,
+      "selected": 101853,
+      "frac_of_surface": 0.856865
+    },
+    {
+      "lo": 0.0,
+      "hi": 0.2,
+      "p_pore": 0.6216466588354391,
+      "p_ext": 0.24250868265891284,
+      "enrichment": 2.5633995946849533,
+      "purity": 0.9155379270574004,
+      "selected": 71097,
+      "frac_of_surface": 0.66797
+    },
+    {
+      "lo": 0.0,
+      "hi": 0.5,
+      "p_pore": 0.9983000506164704,
+      "p_ext": 0.5328325660285922,
+      "enrichment": 1.873571763935504,
+      "purity": 0.8879252495221915,
+      "selected": 117725,
+      "frac_of_surface": 0.941255
+    }
+  ],
+  "threshold_sweep": [
+    {
+      "frac": -0.005,
+      "iso": 17543.575,
+      "porosity": 0.012562066134164608,
+      "pores": 42023,
+      "rel_change": -0.12141066333473781
+    },
+    {
+      "frac": 0.005,
+      "iso": 18039.825,
+      "porosity": 0.016171308316829055,
+      "pores": 46219,
+      "rel_change": 0.13101928419652606
+    }
+  ],
+  "enclosed_size_median": 1.0
+}

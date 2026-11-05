@@ -1,0 +1,109 @@
+{
+  "XCT_H": {
+    "slices": 630,
+    "slices_transposed_on_load": 2,
+    "shape_zyx": [
+      630,
+      1013,
+      988
+    ],
+    "dtype": "uint16",
+    "voxels": 630531720,
+    "uncompressed_bytes": 1261063440,
+    "zip_bytes": 888470354,
+    "stack_load_seconds": 0.93,
+    "otsu_threshold": 17791.728515625,
+    "intensity_range": [
+      0,
+      65535
+    ],
+    "marching_cubes_seconds": 17.8,
+    "isosurface_triangles": 63201390,
+    "isosurface_vertices": 33575752,
+    "mesh_file_bytes": 1627436397,
+    "nanite_relevant": true,
+    "voxel_um": 1.0376,
+    "detector_ra_mm": 55.0027,
+    "fov_mm3": 0.704,
+    "fov_extent_mm": [
+      1.025,
+      1.051,
+      0.654
+    ],
+    "triangles_per_mm3": 89728375
+  },
+  "XCT_M": {
+    "slices": 567,
+    "slices_transposed_on_load": 1,
+    "shape_zyx": [
+      567,
+      1013,
+      988
+    ],
+    "dtype": "uint16",
+    "voxels": 567478548,
+    "uncompressed_bytes": 1134957096,
+    "zip_bytes": 816870501,
+    "stack_load_seconds": 6.76,
+    "otsu_threshold": 17023.740234375,
+    "intensity_range": [
+      0,
+      65535
+    ],
+    "marching_cubes_seconds": 15.34,
+    "isosurface_triangles": 54666410,
+    "isosurface_vertices": 30303998,
+    "mesh_file_bytes": 1437959561,
+    "nanite_relevant": true,
+    "voxel_um": 1.6856,
+    "detector_ra_mm": 30.0007,
+    "fov_mm3": 2.718,
+    "fov_extent_mm": [
+      1.665,
+      1.708,
+      0.956
+    ],
+    "triangles_per_mm3": 20114421
+  },
+  "XCT_L": {
+    "slices": 546,
+    "slices_transposed_on_load": 0,
+    "shape_zyx": [
+      546,
+      1013,
+      988
+    ],
+    "dtype": "uint16",
+    "voxels": 546460824,
+    "uncompressed_bytes": 1092921648,
+    "zip_bytes": 793220058,
+    "stack_load_seconds": 6.93,
+    "otsu_threshold": 19839.697265625,
+    "intensity_range": [
+      0,
+      65535
+    ],
+    "marching_cubes_seconds": 20.89,
+    "isosurface_triangles": 97729694,
+    "isosurface_vertices": 49541578,
+    "mesh_file_bytes": 2459484173,
+    "nanite_relevant": true,
+    "voxel_um": 2.8059,
+    "detector_ra_mm": 14.0027,
+    "fov_mm3": 12.072,
+    "fov_extent_mm": [
+      2.772,
+      2.842,
+      1.532
+    ],
+    "triangles_per_mm3": 8095635
+  },
+  "_derived": {
+    "fov_ratio_L_over_H": 17.15,
+    "voxel_area_ratio_L_over_H": 7.31,
+    "predicted_triangle_ratio_L_over_H": 2.34,
+    "measured_triangle_ratio_L_over_H": 1.55,
+    "total_triangles_HML": 215597494,
+    "note": "H/M/L are nested scans at different magnification, NOT an LOD pyramid of one volume."
+  }
+}

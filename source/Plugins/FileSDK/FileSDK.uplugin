@@ -1,0 +1,25 @@
+{
+  "FileVersion": 3,
+  "Version": 23,
+  "VersionName": "2.5",
+  "FriendlyName": "Blueprint FileSDK",
+  "Description": "A simple plugin to interact with files and folders within blueprints.",
+  "Category": "Code Plugins",
+  "CreatedBy": "Incanta Games",
+  "CreatedByURL": "https://incanta.games",
+  "DocsURL": "https://wiki.incanta.games/plugins/filesdk",
+  "MarketplaceURL": "com.epicgames.launcher://ue/marketplace/product/4f737815666c4e7dabf2043fb55a8419",
+  "SupportURL": "https://discord.gg/BSrAccCRYc",
+  "CanContainContent": false,
+  "IsBetaVersion": false,
+  "IsExperimentalVersion": false,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "FileSDK",
+      "Type": "Runtime",
+      "LoadingPhase": "PreLoadingScreen",
+      "WhitelistPlatforms": [ "Win64", "Mac", "Linux", "LinuxArm64" ]
+    }
+  ]
+}

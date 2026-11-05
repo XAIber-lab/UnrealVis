@@ -1,0 +1,386 @@
+{
+  "schema": "unrealvis.ablation/1",
+  "generated": "2026-07-31",
+  "purpose": "Consolidamento MACCHINA-LEGGIBILE delle celle (ottimizzazione x regime) gia' misurate. Non introduce numeri nuovi: ogni cella cita la sezione di UnrealVis_Data_Numbers.md da cui viene e la cartella di evidenza. Serve a due consumatori: (1) il radar per-card del pannello, che oggi mostra valori autoriali mai misurati; (2) le tabelle/figure del paper, che oggi rileggono la prosa a mano.",
+  "source_of_truth": "UnrealVis_Data_Numbers.md",
+  "rule": "Se un numero cambia, cambia PRIMA in Data_Numbers e POI qui. Questo file non e' una seconda verita': e' una proiezione.",
+
+  "conventions": {
+    "units": "ms per i tempi; conteggi assoluti per punti/atomi/nodi/cluster/prims",
+    "noise_threshold_pct": 8.4,
+    "noise_source": "Data_Numbers SS C.2 - due righe a carico identico differiscono di 0,82 ms su 9,37-10,19",
+    "ratio": "baseline / optimized sul frame time. >1 = guadagno.",
+    "cell_validity": "Una cella LiDAR vale solo con contatori RHI stabili (Average = Max = Min). Vedi SS F.5(a).",
+    "status_values": ["measured", "measured_superseded", "partial", "not_measured", "not_applicable", "not_an_optimization"],
+    "verdict_values": ["applies", "inert_here", "enabling_prerequisite", "allocation_zero_cost", "not_applicable", "destroys_data"]
+  },
+
+  "axes": {
+    "comment": "I 5 assi del radar attuale (FPS/Frame/CPU/RAM/GPU) NON sono riempibili: la RAM non e' mai stata misurata in nessun regime, e FPS e' 1/Frame (asse ridondante). Questi sono gli assi che i dati coprono davvero. Ogni asse porta la propria copertura: dove e' 'blind' il radar deve DICHIARARLO, non disegnare zero.",
+    "frame_ms":      { "label": "Frame time",        "coverage": "tutti i regimi",                     "better": "lower" },
+    "gpu_ms":        { "label": "GPU",               "coverage": "tutti; anomalia su LiDAR band (SS F.3)", "better": "lower" },
+    "render_cpu_ms": { "label": "Render thread",     "coverage": "molecolare + LiDAR; CT parziale",    "better": "lower" },
+    "submission":    { "label": "Draw calls / prims","coverage": "LiDAR ok; CT via cluster Nanite; MOLECOLARE CIECO (SS A.3.4)", "better": "lower" },
+    "data_kept":     { "label": "Dato tenuto",       "coverage": "tutti (punti / atomi / cluster)",    "better": "context" }
+  },
+
+  "scenes": {
+    "mol_8b0x_140k": {
+      "regime": "Molecular",
+      "dataset": "8B0X, entrambi i bundle, 140.046 atomi",
+      "representation": "space-filling, impostor HISM",
+      "setup": "Standalone 1423x889, Preset measure, MolFrame (FOV 65, camera 420,4 uu), ScreenPercentage 100",
+      "caveat": "Una lettura per configurazione, non tre. NS_Oort_Cloud era in campo (staccato il 30 lug): i RAPPORTI reggono, i ms assoluti sono da riverificare (checklist Blocco 2 #10).",
+      "source": "SS A.3"
+    },
+    "mol_8b0x_93k_pie": {
+      "regime": "Molecular",
+      "dataset": "8B0X bundle-2, 93.535 atomi (scena vecchia, sostituita)",
+      "setup": "PIE, t.MaxFPS 0, stat GPU per-pass",
+      "caveat": "SUPERSEDED da mol_8b0x_140k per ogni numero assoluto. Tenuta perche' e' l'unica scena con la decomposizione per-pass.",
+      "source": "SS 21 lug"
+    },
+    "ct_xct_h_iso": {
+      "regime": "NaniteSurface",
+      "dataset": "GFRP micro-CT, isosuperficie XCT_H_iso_ue, 63,2 M triangoli, asset 1,53 GB",
+      "setup": "Standalone, posa fissa CAM_CT_Out / FrameDataset 1.0 25, cap FPS off",
+      "source": "SS B, SS D"
+    },
+    "lidar_ahn5_street": {
+      "regime": "PointCloud",
+      "dataset": "AHN5 25GN1_02 (Amsterdam Centrum), 29.219.688 punti, 240 MB LAZ",
+      "setup": "Standalone 1920x1080, t.MaxFPS 0, r.VSync 0, r.LidarIncrementalBudget 0, posa CAM_Street, frustum ON",
+      "note": "Il 100% a livello strada vale 3.317.607 punti: e' il conteggio DOPO il frustum culling.",
+      "source": "SS C.2, SS F, SS G"
+    },
+    "lidar_ahn5_overview": {
+      "regime": "PointCloud",
+      "dataset": "come sopra, posa CAM_Overview (tutto il tile inquadrato)",
+      "source": "SS C.3"
+    },
+    "lidar_grid9": {
+      "regime": "PointCloud",
+      "dataset": "lo STESSO tile replicato 9 volte (Level_LiDAR_Grid9), 45.665.160 punti visibili",
+      "setup": "Standalone 1080p, yaw -173,6",
+      "caveat": "Scena replicata, non nove tile reali. Serve a rendere il distance culling misurabile per-primitiva: con una sola nuvola non c'e' nulla da cullare. Da dichiarare nel paper.",
+      "source": "SS E"
+    }
+  },
+
+  "cells": [
+    {
+      "regime": "Molecular", "opt_index": 16, "opt_name": "Lumen GI (disable)",
+      "status": "measured", "verdict": "applies",
+      "scene": "mol_8b0x_140k",
+      "lever": "unrealvis.LumenGI 0",
+      "baseline":  { "config": "LumenGI 1", "frame_ms": 92.70, "gpu_ms": 94.11, "render_cpu_ms": 84.10, "game_ms": 18.27, "draws": 71, "prims_k": 1534, "data_kept": 140046 },
+      "optimized": { "config": "LumenGI 0", "frame_ms": 4.98,  "gpu_ms": 3.70,  "render_cpu_ms": 3.94,  "game_ms": 2.16,  "draws": 73, "prims_k": 1521, "data_kept": 140046 },
+      "ratio": { "frame": 18.61, "gpu": 25.44 },
+      "repeatability": { "config": "ritorno a LumenGI 1", "frame_ms": 92.89, "spread_pct": 0.20 },
+      "headline": "18,6x senza rimuovere un solo atomo. Il fattore CRESCE con la scala (14,6x a 55.604 atomi): firma di un collo nell'illuminazione, non nella geometria.",
+      "companion_result": "Cancellare tutti i 140.046 atomi (schermo vuoto) costa 6,36 ms; tenerli tutti e spegnere la GI costa 4,98 ms. La scena intera costa MENO di zero atomi illuminati da Lumen.",
+      "axis_caveat": "draws/prims sono CIECHI su impostor: 69-73 e 1518-1538 in tutte le righe, schermo vuoto compreso (SS A.3.4). L'asse submission va marcato 'blind', non 0.",
+      "source": "SS A.3.1, SS A.3.2",
+      "evidence": "data/evidence/2026-07-29_molecular-ablation/"
+    },
+    {
+      "regime": "Molecular", "opt_index": 20, "opt_name": "Distance Culling",
+      "status": "measured", "verdict": "inert_here",
+      "scene": "mol_8b0x_140k",
+      "lever": "unrealvis.CullDistance <uu>",
+      "baseline":  { "config": "CullDistance 0 (off)",  "frame_ms": 89.12, "gpu_ms": 89.35, "render_cpu_ms": 85.33, "data_kept": 140046 },
+      "optimized": { "config": "CullDistance 500",      "frame_ms": 93.00, "gpu_ms": 92.96, "render_cpu_ms": 91.10, "data_kept": 140046 },
+      "ratio": { "frame": 0.958 },
+      "delta_pct": 4.4,
+      "degenerate": { "config": "CullDistance 200", "frame_ms": 6.36, "data_kept": 0, "verdict": "destroys_data", "note": "camera a 420 uu da una struttura di raggio 152: ogni atomo e' oltre soglia, lo schermo e' VUOTO. Non ha ottimizzato, ha cancellato il dataset." },
+      "headline": "+4,4 % = sotto la soglia di rumore (8,4 %) -> zero. L'unico valore che muove il frame e' quello che svuota lo schermo.",
+      "corroboration": { "scene": "mol_8b0x_93k_pie", "series_ms": [37.44, 38.70, 37.5, 6.68], "note": "camera FISSA, confound zoom rimosso: 37,44 -> 38,70 (sale) a qualunque distanza che tenga la molecola visibile; pass Lumen identici (ScreenProbe 17,39 vs 17,43)." },
+      "source": "SS A.3.3 + isolamento 21 lug",
+      "evidence": "data/evidence/2026-07-29_molecular-ablation/, data/evidence/2026-07-21_lumen-culling/"
+    },
+    {
+      "regime": "Molecular", "opt_index": 19, "opt_name": "Frustum Culling",
+      "status": "measured_superseded", "verdict": "inert_here",
+      "scene": "mol_8b0x_93k_pie",
+      "lever": "nessuno (il frustum del renderer non e' esposto come switch)",
+      "measurement": { "type": "zoom A/B, stat GPU per-pass", "zoom_out_total_ms": 86.22, "zoom_in_total_ms": 72.18, "ratio": 1.19 },
+      "pass_breakdown": {
+        "RenderDeferredLighting": [42.61, 19.50],
+        "LumenReflections": [14.81, 3.22],
+        "LumenScreenProbeGather": [12.85, 36.47],
+        "TranslucentLighting": [12.16, 4.53],
+        "Basepass_atomi": [0.14, 0.21]
+      },
+      "headline": "Cullare ~90 % degli atomi taglia il totale del 19 %, e NON e' una riduzione: e' un rimescolamento. DeferredLighting scende, ScreenProbeGather RADDOPPIA e passa. Il costo Lumen resta ~70 ms a prescindere dalla vista.",
+      "mechanism": "Gli atomi frustum-cullati restano nella scena Lumen (la surface cache copre il fuori-schermo): il frustum non tocca il costo GI.",
+      "gap": "Non ri-misurato sulla scena vera a 140.046 atomi. La conclusione non dipende dalla scala (Basepass ~0,2 ms fisso), i ms assoluti si'.",
+      "source": "SS 21 lug (zoom A/B)",
+      "evidence": "data/evidence/2026-07-21_lumen-culling/"
+    },
+    {
+      "regime": "Molecular", "opt_index": 4, "opt_name": "GPU Raycasting (impostor vs sfera)",
+      "status": "partial", "verdict": "applies",
+      "scene": "mol_8b0x_93k_pie",
+      "lever": "unrealvis.SphereBaseline 0/1",
+      "measurement": {
+        "1EQU_4488_sfera_gpu_ms": [6.07, 7.55],
+        "1EQU_4488_impostor_gpu_ms": [6.11, 6.70],
+        "8B0X_93k_impostor_gpu_ms": 77.4
+      },
+      "blocker": "La baseline SFERA a 93k e' INVALIDA: bug di scala (Radius/MeshRadius con culling HISM sballato) -> sfere troppo piccole, molecola che sparisce muovendo la camera, GPU 3,8-43 ms a intermittenza. Il confronto a pari dimensione non esiste ancora.",
+      "headline": "Su 1EQU l'impostor PAREGGIA la sfera. Il '5-10x' assunto in fase di progetto e' morto: il base pass e' 0,15 ms, quindi cambiare rappresentazione non muove il frame.",
+      "todo": "Rifare l'A/B a 140.046 atomi con la scala sfera corretta, o dichiarare la cella come non conclusa.",
+      "source": "SS A/B sfera-impostor (20 lug)",
+      "evidence": "data/evidence/2026-07-20_molecolare/"
+    },
+    {
+      "regime": "Molecular", "opt_index": 5, "opt_name": "Ambient Occlusion",
+      "status": "not_measured", "verdict": null,
+      "lever": "unrealvis.AO on [intensita] [raggio uu]",
+      "note": "Implementata e compilata (28 lug). Il COSTO e' atteso, mai misurato. Precondizione nota: la SSAO non gira mentre Lumen possiede la GI -> serve r.DynamicGlobalIlluminationMethod 0, che sul molecolare e' gia' la leva che si spegne.",
+      "source": "checklist SS D"
+    },
+    {
+      "regime": "Molecular", "opt_index": 22, "opt_name": "Occlusion Culling",
+      "status": "not_measured", "verdict": "inert_here",
+      "note": "Dichiarata inerte per lo stesso argomento strutturale di frustum/distance (oggetto compatto guardato intero), MAI misurata in isolamento sul molecolare. Il dispatch la riporta InertHere con 'no lever'. Se entra in una figura, va misurata o va detto che l'esito e' dedotto.",
+      "source": "OptimizationDispatch.cpp"
+    },
+    {
+      "regime": "Molecular", "opt_index": 9, "opt_name": "Level Of Detail (LOD)",
+      "status": "not_measured", "verdict": "inert_here",
+      "note": "Stessa condizione di sopra: dedotta, non misurata. Sugli impostor HISM non c'e' catena LOD da forzare.",
+      "source": "OptimizationDispatch.cpp"
+    },
+    {
+      "regime": "Molecular", "opt_index": null, "opt_name": "Fidelity band (whisker, B-factor)",
+      "status": "measured", "verdict": "applies",
+      "scene": "mol_8b0x_140k",
+      "lever": "unrealvis.MolBand <p_min> <p_max>, LumenGI 1",
+      "series": [
+        { "band": "nessuna",  "data_kept": 140046, "kept_pct": 100.0, "frame_ms": 90.57, "gpu_ms": 91.67 },
+        { "band": "p0-p50",   "data_kept": 70034,  "kept_pct": 50.0,  "frame_ms": 69.32, "gpu_ms": 69.24, "ratio": 1.31 },
+        { "band": "p0-p10",   "data_kept": 14018,  "kept_pct": 10.0,  "frame_ms": 60.48, "gpu_ms": 60.05, "ratio": 1.50 }
+      ],
+      "headline": "Guadagna 1,50x rimuovendo il 90 % del dato -- ed e' DOMINATO: la GI compra 18,6x senza rimuovere niente (12x di piu', a dato intatto).",
+      "mechanism": "Sublineare per auto-occlusione: gli atomi tolti stanno dietro altri atomi, non liberano pixel, e il costo di illuminazione vive nei pixel coperti.",
+      "paper_use": "Terza riga della tabella dei tre regimi: non 'morde / non morde' ma 'morde e non e' quella da usare'.",
+      "source": "SS A.4",
+      "evidence": "data/evidence/2026-07-29_molecular-band/"
+    },
+
+    {
+      "regime": "NaniteSurface", "opt_index": 17, "opt_name": "Nanite Virtualized Geometry",
+      "status": "measured", "verdict": "enabling_prerequisite",
+      "scene": "ct_xct_h_iso",
+      "lever": "r.Nanite 0/1",
+      "optimized": { "config": "Nanite ON, 63,2 M tri", "gpu_ms": 5.48, "gpu_ms_runs": [5.51, 5.47, 5.46], "nanite_visbuffer_ms": 1.18, "lumen_total_ms": 0.70, "prims_k": 0.99 },
+      "baseline":  { "config": "non-Nanite sugli stessi 63,2 M", "buildable": false, "failure": "UnrealEditor 5.3 crasha a build-time (EXCEPTION_ACCESS_VIOLATION, null-deref in MeshDescription) alla modifica di Fallback Percent Triangles -> 100, prima ancora di Apply" },
+      "proxy_ab": { "note": "r.Nanite 0 rende il fallback proxy da 106.518 tri, NON i 63 M: fedelta' DISUGUALE, non usare come baseline legacy", "prims_k_off": [214.0, 533.6], "prims_k_on": [0.914, 0.992], "frame_ms_off": [4.91, 4.90], "frame_ms_on": [7.24, 6.13] },
+      "headline": "Non e' un'ottimizzazione, e' un prerequisito abilitante: l'alternativa non e' lenta, e' NON-COSTRUIBILE.",
+      "scope_limit": "Fallimento a BUILD-time (MeshDescription/editor), non un FPS render. Claim ristretto al build-path single-asset non-Nanite di UE 5.3.",
+      "source": "SS money-shot 5.3 (22 lug)",
+      "evidence": "data/evidence/2026-07-22_nanite-CT/"
+    },
+    {
+      "regime": "NaniteSurface", "opt_index": 22, "opt_name": "Occlusion Culling",
+      "status": "measured", "verdict": "inert_here",
+      "scene": "ct_xct_h_iso",
+      "lever": "r.Nanite.Culling.HZB 0/1",
+      "instrument": "NaniteStats (i contatori di cluster). stat RHI e' CIECO su geometria Nanite, stat GPU e' rumoroso rispetto all'effetto: senza NaniteStats questo finding sarebbe stato scritto AL CONTRARIO.",
+      "work_removed": { "clusters_hzb1": 142199, "clusters_hzb0": 161564, "delta_pct": -12.0, "tris_hzb1": 17898013, "tris_hzb0": 20336595, "post_pass_clusters_hzb0": 0 },
+      "cost": { "gpu_total_ms_hzb1": 8.03, "gpu_total_ms_hzb0": 8.04, "delta_pct": 0.1, "visbuffer_ms_hzb1": 2.35, "visbuffer_ms_hzb0": 2.42, "visbuffer_delta_pct": 3.0 },
+      "amdahl": { "predicted_max_gain_pct": 3.5, "reasoning": "VisBuffer e' 2,35 su 8,03 = 29 % del frame GPU; tagliare il 12 % dei cluster vale al massimo 12 % x 29 %", "measured_pct": 3.0 },
+      "headline": "TAGLIA (-12,0 % dei cluster, 2,44 M triangoli in meno) e il frame NON si muove. Il tetto era noto PRIMA di misurare e la misura lo conferma.",
+      "paper_use": "L'argomento centrale contro 'accendi tutto' (R1.8): un'ottimizzazione non ha una prestazione, ha una prestazione IN UN REGIME. E lo strumento che misura il lavoro fatto e' separato da quello che misura il beneficio.",
+      "repeatability": { "clusters": [161564, 161562], "spread_pct": 0.001 },
+      "source": "SS D.5",
+      "evidence": "data/evidence/2026-07-25_ct_occlusion/"
+    },
+    {
+      "regime": "NaniteSurface", "opt_index": null, "opt_name": "Fidelity band (whisker, |grad I|)",
+      "status": "measured", "verdict": "applies",
+      "scene": "ct_xct_h_iso",
+      "lever": "unrealvis.Band 0.70 1.00 0 1 0 grad",
+      "series": [
+        { "config": "ct_noband",        "frame_ms": 7.011, "gpu_ms": 6.367, "render_ms": 6.827, "fps": 142.6 },
+        { "config": "ct_band_isolate",  "frame_ms": 6.661, "gpu_ms": 6.070, "render_ms": 6.473, "fps": 150.1 },
+        { "config": "ct_band_colour",   "frame_ms": 6.872, "gpu_ms": 6.264, "render_ms": 6.692, "fps": 145.5 }
+      ],
+      "effect": { "session_A_frame_pct": -4.99, "session_A_gpu_pct": -4.66, "session_B_frame_pct": -5.54, "session_B_gpu_pct": -5.29, "cross_session_repeatability_pct": 0.56 },
+      "headline": "La banda non costa: RISPARMIA ~5 % (0,37 ms su 7,0). Un materiale Masked che scarta frammenti fuori banda ne ombreggia di meno.",
+      "corrects": "sec:defectcase dice 'entro il rumore' -- sbagliato di SEGNO. L'effetto e' ~10x la dispersione fra ripetizioni e sopravvive a un riavvio completo.",
+      "scope_limit": "0,37 ms e' un effetto collaterale, non una leva. Il risparmio come leva resta mestiere del LiDAR.",
+      "source": "SS costo della banda sul CT (28 lug)",
+      "evidence": "source/Saved/Telemetry/ct_{noband,band_isolate,band_colour}[_r2]_20260728_*.csv"
+    },
+    {
+      "regime": "NaniteSurface", "opt_index": null, "opt_name": "Clip plane (cutaway)",
+      "status": "not_measured", "verdict": null,
+      "note": "Costo mai misurato: PlaneCenter era solo un parametro materiale senza console command. unrealvis.CtPlane esiste ora. -> checklist Blocco 2 #8.",
+      "source": "SS costo della banda sul CT, coda"
+    },
+
+    {
+      "regime": "PointCloud", "opt_index": 19, "opt_name": "Frustum Culling",
+      "status": "measured", "verdict": "applies",
+      "scene": "lidar_ahn5_street",
+      "lever": "bUseFrustumCulling sul componente (NON r.FrustumCull: il point cloud testa il frustum dentro l'octree)",
+      "setup_note": "r.LidarPointBudget 30.000.000 = budget NON vincolante, quindi si legge il puro effetto della selezione",
+      "baseline":  { "config": "frustum OFF", "frame_ms": 32.55, "gpu_ms": 21.87, "render_cpu_ms": 31.55, "data_kept": 29219684, "nodes": 8826, "draws": 17697, "prims_k": 116881.5 },
+      "optimized": { "config": "frustum ON",  "frame_ms": 11.01, "gpu_ms": 3.79,  "render_cpu_ms": 3.78,  "data_kept": 3317607,  "nodes": 690,  "draws": 1422,  "prims_k": 13273.2 },
+      "ratio": { "frame": 2.96, "render_cpu": 8.3, "gpu": 5.8 },
+      "data_removed_pct": 88.65,
+      "control_cell": { "scene": "lidar_ahn5_overview", "frame_ms_on": 42.91, "frame_ms_off": 42.03, "delta_pct": -2.1, "verdict": "inert_here", "note": "Visible Points, nodi, draws e primitive IDENTICI cifra per cifra: dall'alto e' gia' tutto dentro il tronco di vista." },
+      "headline": "La STESSA ottimizzazione, sullo STESSO dataset, con le STESSE impostazioni: 2,96x in una posa, ZERO in un'altra. E' un effetto di interazione, non un effetto medio.",
+      "paper_use": "Il payoff della tassonomia nella sua forma piu' stretta: 'quale ottimizzazione morde in quale regime' dimostrato DENTRO un solo dataset. Riportare '+196 %' senza dire la posa sarebbe privo di significato -- ed e' esattamente il difetto della Table 2 del vecchio paper.",
+      "prediction_registered_before": "street: Visible Points -≥50 %; overview: delta ~ 0. Misurato: -88,65 % e ~0.",
+      "mechanism_note": "Il risparmio e' prevalentemente di SUBMISSION: con frustum OFF a livello strada la GPU non paga per intero la geometria fuori schermo (21,87 vs 32,14 in overview) ma la CPU si' (31,55 vs 42,68). Coerente con '1 draw call per nodo'.",
+      "source": "SS C.3",
+      "evidence": "data/evidence/2026-07-24_lidar-prime-misure/"
+    },
+    {
+      "regime": "PointCloud", "opt_index": 20, "opt_name": "Distance Culling",
+      "status": "measured", "verdict": "applies",
+      "scene": "lidar_grid9",
+      "lever": "unrealvis.LidarMaxDrawDistance <uu>",
+      "series": [
+        { "cull_uu": 0,      "frame_ms": 57.82, "gpu_ms": 47.26, "render_cpu_ms": 57.46, "game_ms": 3.12, "draw_calls": 12653, "prims_k": 182608.6, "visible_points": 45665160 },
+        { "cull_uu": 200000, "frame_ms": 57.60, "gpu_ms": 47.60, "draw_calls": 12653, "prims_k": 182608.6, "visible_points": 45665160 },
+        { "cull_uu": 165000, "frame_ms": 48.59, "gpu_ms": 40.39, "draw_calls": 10412, "prims_k": 150352.0, "visible_points": 45665160 },
+        { "cull_uu": 140000, "frame_ms": 47.82, "gpu_ms": 40.22, "draw_calls": 10412, "prims_k": 150352.0, "visible_points": 45665160 },
+        { "cull_uu": 115000, "frame_ms": 41.08, "gpu_ms": 34.54, "draw_calls": 8743,  "prims_k": 122424.5, "visible_points": 45665160 },
+        { "cull_uu": 100000, "frame_ms": 39.03, "gpu_ms": 32.54, "draw_calls": 8743,  "prims_k": 122424.5, "visible_points": 45665160 },
+        { "cull_uu": 50000,  "frame_ms": 9.75,  "gpu_ms": 3.98,  "render_cpu_ms": 9.42, "game_ms": 2.10, "draw_calls": 690, "prims_k": 13273.3, "visible_points": 45665160 },
+        { "cull_uu": 20000,  "frame_ms": 5.39,  "gpu_ms": 4.63,  "draw_calls": 0, "prims_k": 0.0027, "visible_points": 45665160, "screen": "NERO" }
+      ],
+      "ratio": { "frame": 5.93, "draw_calls": 18.3, "prims": 13.8 },
+      "headline": "Morde forte: 57,82 -> 9,75 ms = 5,93x. Ma Visible Points NON cambia MAI, nemmeno di un punto -- 45.665.160 in tutte e otto le righe, compresa quella con lo SCHERMO NERO.",
+      "mechanism": "Due sottosistemi senza canale fra loro: il distance culling e' lato renderer (FSceneVisibility scarta la primitiva), il selettore di LOD e' lato plugin (FLidarPointCloudLODManager::ProcessLOD itera su TUTTI i RegisteredProxies senza consultare la visibilita' decisa dal renderer). Si risparmia rasterizzazione e submission, NON CPU di selezione ne' memoria: 5,93x su un asse e 1,00x sull'altro, nello stesso frame.",
+      "paper_use": "E' la risposta a R1.2 con un numero: l'ottimizzazione nativa del motore e quella nativa del dominio funzionano entrambe e si ignorano a vicenda.",
+      "telemetry_defect": "A 20.000 uu lo schermo e' completamente nero e il pannello riporta Visible Points 45.665.160. La metrica che l'utente guarda per decidere non misura cio' che vede -> il pannello DEVE mostrare Draw Calls e Prims accanto a Visible Points (checklist Blocco 1 #5).",
+      "source": "SS E.2",
+      "evidence": "data/evidence/2026-07-25_lidar_distance/"
+    },
+    {
+      "regime": "PointCloud", "opt_index": 9, "opt_name": "Level Of Detail (LOD)", "variant": "MaxDepth (troncamento)",
+      "status": "measured", "verdict": "applies",
+      "scene": "lidar_ahn5_street",
+      "lever": "MaxDepth per-componente (limite di discesa nell'octree)",
+      "series": [
+        { "max_depth": -1, "frame_ms": 9.43, "visible_points": 3317607, "nodes": 690, "draw_calls": 690, "prims_k": 13273.2 },
+        { "max_depth": 6,  "frame_ms": 9.01, "visible_points": 3317399, "nodes": 689, "draw_calls": 689, "prims_k": 13272.4 },
+        { "max_depth": 4,  "frame_ms": 6.66, "visible_points": 1033053, "nodes": 66,  "draw_calls": 66,  "prims_k": 4135.0, "render_cpu_ms": 2.51 },
+        { "max_depth": 0,  "frame_ms": 6.09, "visible_points": 18183,   "nodes": 1,   "draw_calls": 1,   "prims_k": 75.4,   "render_cpu_ms": 2.44 }
+      ],
+      "ratio": { "frame": 1.48, "points": 182.4, "draw_calls": 689 },
+      "headline": "Togliere il 99,45 % dei punti compra il 48 % di frame. Il collo NON e' il numero di punti.",
+      "mechanism": "Il troncamento dell'octree scambia SUBMISSION per OVERDRAW: nodi piu' grossolani = splat piu' grandi, la copertura di schermo non cala. Draw resta 2,51 -> 2,44 ms mentre le draw call passano da 66 a 1.",
+      "amdahl_for_regime": { "frame_floor_ms": 6.09, "max_attackable_pct": 32, "max_ratio": 1.48, "note": "Tetto a priori per l'intero regime: nessuna ottimizzazione lato dato puo' superarlo a parita' di copertura di schermo. Spiega da un'angolazione indipendente la sublinearita' di SS F.4." },
+      "source": "SS G.3",
+      "evidence": "data/evidence/2026-07-25_lod-point-cloud/"
+    },
+    {
+      "regime": "PointCloud", "opt_index": 9, "opt_name": "Level Of Detail (LOD)", "variant": "ScreenCenterImportance (allocazione)",
+      "status": "measured", "verdict": "allocation_zero_cost",
+      "scene": "lidar_ahn5_street",
+      "lever": "r.LidarScreenCenterImportance 5",
+      "precondition": "Budget VINCOLANTE, verificato non assunto: r.LidarPointBudget 2.000.000 -> Visible Points 1.999.904,88 = 99,995 % del tetto. A budget non saturo (SS G.1) il parametro e' inerte perche' cambia solo l'ordine di una fila che non viene mai tagliata.",
+      "baseline":  { "config": "Gb0 base", "frame_ms": 7.63, "visible_points": 1999904.88, "nodes": 227, "draw_calls": 227, "draws": 495, "prims_k": 8002.4 },
+      "optimized": { "config": "Gb3 SC 5",  "frame_ms": 7.60, "visible_points": 1999985.88, "nodes": 508, "draw_calls": 508, "draws": 1057, "prims_k": 8002.7 },
+      "delta": { "frame_pct": -0.4, "points_pct": 0.004, "prims_pct": 0.004, "nodes_pct": 124 },
+      "headline": "Costo invariante entro lo 0,4 % su ogni metrica di lavoro, e la struttura della selezione RADDOPPIA. Comportamento definitorio di un'ottimizzazione di ALLOCAZIONE, misurato.",
+      "mechanism": "Lerp che estrapola: punteggio = Size x (5*Dot - 4). A FOV 90 il bordo sta a Dot ~0,707 -> tutti i nodi periferici vanno a punteggio negativo e sono serviti per ultimi. Il budget si riempie con nodi piu' profondi verso il centro, e i nodi profondi contengono meno punti ciascuno: da qui 227 -> 508.",
+      "paper_use": "E' il PRECEDENTE NATIVO del whisker e lo legittima: il motore possiede gia' un dispositivo di allocazione della fedelta', solo che la sua nozione di importanza e' la posizione sullo schermo. UnrealVis ne contribuisce un secondo con la stessa forma e un'importanza che il motore non puo' avere, perche' non conosce il dato.",
+      "limit": "La differenza visiva a schermo intero e' reale ma sottile. Per la figura serve un A/B ritagliato sui bordi, non i due frame interi. La prova quantitativa non dipende dall'occhio: 227 -> 508 nodi a punti costanti.",
+      "source": "SS G.5",
+      "evidence": "data/evidence/2026-07-25_lod-point-cloud/"
+    },
+    {
+      "regime": "PointCloud", "opt_index": 9, "opt_name": "Level Of Detail (LOD)", "variant": "BaseLODImportance",
+      "status": "measured", "verdict": "inert_here",
+      "scene": "lidar_ahn5_street",
+      "measurement": { "visible_points_all_configs": 1999904.88, "nodes_all_configs": 227, "note": "identici alla seconda cifra decimale su 0,1 / 0 / 1: non solo lo stesso NUMERO di nodi, la stessa selezione." },
+      "anomaly": { "config": "Gb2 BaseLOD 1", "frame_ms": 8.48, "vs_baseline_pct": 11.1, "handling": "SOPRA la soglia di rumore ma con tutti i contatori di carico identici alla cifra -> non puo' essere un effetto del parametro. Si riporta e si dice che serve una ripetizione. Ricaduta metodologica: Average=Max=Min sui CONTATORI non garantisce stabilita' sul FRAME TIME." },
+      "mechanism": "Il parametro entra solo nel ramo Depth == MinDepth: agisce esclusivamente sui nodi radice. Con 3 nuvole vicine e inquadrate, quei nodi entrano nella selezione in qualunque ordine.",
+      "headline": "Inerte per una precondizione DIVERSA da quella di G.1: non 'il budget non vincola' ma 'i nodi che il parametro tocca sarebbero selezionati comunque'.",
+      "source": "SS G.6"
+    },
+    {
+      "regime": "PointCloud", "opt_index": null, "opt_name": "Fidelity band (whisker, elevazione Z)",
+      "status": "measured", "verdict": "applies",
+      "scene": "lidar_ahn5_street",
+      "lever": "unrealvis.LidarBand <p_min> <p_max> 0 0 1 (mappatura a percentili)",
+      "series": [
+        { "band": "clear",     "visible_points": 3317607, "kept_pct": 100.0, "nodes": 690, "frame_ms": 9.03, "draws": 1470, "prims_k": 13276.8 },
+        { "band": "p0-p50",    "visible_points": 1617593, "kept_pct": 48.8,  "nodes": 424, "frame_ms": 7.31, "draws": 937,  "prims_k": 6476.7 },
+        { "band": "p0-p25",    "visible_points": 816498,  "kept_pct": 24.6,  "nodes": 411, "frame_ms": 6.44, "draws": 911,  "prims_k": 3272.3 },
+        { "band": "p0-p10",    "visible_points": 307127,  "kept_pct": 9.3,   "nodes": 341, "frame_ms": 5.74, "draws": 771,  "prims_k": 1234.8 },
+        { "band": "p90-p100",  "visible_points": 335732,  "kept_pct": 10.1,  "nodes": 302, "frame_ms": 6.07, "draws": 693,  "prims_k": 1349.2 }
+      ],
+      "ratio": { "frame": 1.57, "points": 10.8, "prims": 10.7 },
+      "headline": "La larghezza della banda E' la frazione di dato tenuta (scarto dal nominale < 1,5 punti percentuali). Il guadagno e' SUBLINEARE: punti -10,8x, frame -1,57x.",
+      "allocation_pair": { "note": "p90-p100 e p0-p10 costano LO STESSO (6,07 vs 5,74 ms, dentro il rumore) e mostrano contenuto OPPOSTO: tetti e facciate contro suolo e acqua. E' SS4-bis dimostrata in due immagini, senza argomentare." },
+      "superseded_series": { "mapping": "lineare", "why_falsified": "la banda 0-0,5 teneva il 99,7 % dei punti e la 0,5-1 lo 0,03 %: meta' corsa del whisker non faceva nulla. Z e' fortemente asimmetrico e un singolo campanile fissa il massimo. Il limite generalizza a B-factor e |I-iso|.", "source": "SS F.1, SS F.2" },
+      "measurement_traps": [
+        "(a) Transitorio di ricostruzione: le prime letture davano 8,40/8,54 ms, PIU' del baseline con un decimo dei punti. ExecuteActionOnAllPoints marca bRenderDataDirty su ogni nodo. Criterio adottato: una cella vale solo con Average=Max=Min sui contatori RHI.",
+        "(b) GetNumVisiblePoints() e' stale subito dopo il toggle: il log diceva 100 % mentre lo schermo mostrava 307.127 punti. Il numero a schermo era giusto, quello nel log no."
+      ],
+      "source": "SS F.4",
+      "evidence": "data/evidence/2026-07-25_lidar_band/"
+    },
+    {
+      "regime": "PointCloud", "opt_index": null, "opt_name": "Banda vs budget uniforme, A PARI PUNTI",
+      "status": "measured", "verdict": "applies",
+      "scene": "lidar_ahn5_street",
+      "comparison": [
+        { "config": "A - banda p90-p100",      "visible_points": 335732, "nodes": 302, "draws": 693, "prims_k": 1349.2, "frame_ms": 5.73, "game_ms": 2.11, "render_cpu_ms": 3.26, "rhit_ms": 3.93, "gpu_ms": 4.55 },
+        { "config": "B - r.LidarPointBudget 335732", "visible_points": 335597, "nodes": 34, "draws": 157, "prims_k": 1348.7, "frame_ms": 8.11, "game_ms": 2.15, "render_cpu_ms": 2.56, "rhit_ms": 5.08, "gpu_ms": 5.37 }
+      ],
+      "parity_check": { "points_pct": -0.04, "prims_pct": -0.04 },
+      "ratio": { "frame": 1.42 },
+      "headline": "A pari punti e pari primitive la banda costa 1,42x MENO del dial nativo del motore. Il risultato atteso era 'stesso costo, contenuto diverso': e' invece stesso contenuto-quantita', costo diverso E contenuto diverso.",
+      "mechanism": "Il budget uniforme NON dirada: alloca ai nodi vicini a LOD grossolano (34 nodi contro 302) -> splat enormi -> overdraw. B ha 4,4x MENO draw call di A ed e' il 42 % piu' lento. Meno draw call non significa piu' veloce.",
+      "confound_declared": "A e B differiscono anche per la DIMENSIONE degli splat, perche' il livello di LOD la determina. Non e' un difetto del confronto -- e' il meccanismo con cui il budget uniforme paga -- ma va scritto, o il 1,42x si legge come se venisse dal numero di punti.",
+      "paper_use": "E' il claim piu' forte del whisker: converte il dispositivo da riduzione ad ALLOCAZIONE. ATTENZIONE: la misura complementare (punti DENTRO la banda prima/dopo il rialloco, a pari frame time) NON e' ancora stata fatta -- checklist Blocco 2 #7.",
+      "repeatability": { "config_A_readings_ms": [6.07, 5.73], "spread_pct": 5.9 },
+      "source": "SS F.6",
+      "evidence": "data/evidence/2026-07-25_lidar_band/"
+    },
+    {
+      "regime": "PointCloud", "opt_index": 22, "opt_name": "Occlusion Culling",
+      "status": "not_measured", "verdict": null,
+      "note": "Mai misurata sul point cloud. Il dispatch instrada su r.AllowOcclusionQueries (path non-Nanite). Cella vuota, e va detta vuota.",
+      "source": "OptimizationDispatch.cpp"
+    },
+    {
+      "regime": "PointCloud", "opt_index": 18, "opt_name": "Streaming Level / point budget",
+      "status": "measured", "verdict": "applies",
+      "scene": "lidar_ahn5_street",
+      "lever": "r.LidarPointBudget",
+      "series_street": [
+        { "budget": 1000000,  "visible_points": 999831,  "nodes": 91,  "frame_ms": 7.02, "gpu_ms": 5.03, "prims_k": 4002.1 },
+        { "budget": 10000000, "visible_points": 3317607, "nodes": 690, "frame_ms": 10.19, "gpu_ms": 3.3, "prims_k": 13273.2 },
+        { "budget": 30000000, "visible_points": 3317607, "nodes": 690, "frame_ms": 9.37, "gpu_ms": 3.5, "prims_k": 13273.2 }
+      ],
+      "headline": "A questa posa il budget e' INERTE fra 10 M e 30 M (stessa immagine, stesso costo): il vincolo non e' il budget, e' la selezione. Una manopola muove qualcosa solo quando e' il vincolo che sta legando -- stessa lezione del culling inerte sul molecolare, da due regimi opposti.",
+      "regime_switch": { "note": "In overview il collo si RIBALTA dentro lo stesso dataset: a 10 M Draw 3,57 vs GPU 12,22 (GPU-bound), a 30 M Draw 37,88 vs GPU 29,43 (render-thread-bound). Il point budget non e' solo qualita': e' un interruttore di regime.", "source": "SS C.1", "caveat": "SS C.1 e' presa nel VIEWPORT DELL'EDITOR con frame cappato a 60 FPS: non entra nel paper come numero, solo come struttura." },
+      "mechanism": "1 draw call per nodo dell'octree (79->79, 700->700, 8826->8826) e 4,00 primitive per punto in ogni riga.",
+      "source": "SS C.2, SS C.1",
+      "evidence": "data/evidence/2026-07-24_lidar-prime-misure/"
+    }
+  ],
+
+  "coverage": {
+    "cards_total": 23,
+    "regimes": 3,
+    "cells_total": 69,
+    "cells_measured": 14,
+    "cells_measured_superseded": 1,
+    "cells_partial": 1,
+    "cells_declared_not_measured": 5,
+    "note": "I 14 misurati non sono 14 letture: sono 14 serie da 2 a 8 configurazioni ciascuna, su 272 righe di tabella in Data_Numbers e 15 cartelle di evidenza versionata. Le celle NON misurate restano vuote per costruzione: il radar le dichiara, non le disegna.",
+    "unfillable_axis": "memory / RAM: mai misurata in nessun regime, in nessuna cella. Va tolta dagli assi o va misurata.",
+    "blind_axis": "submission (draws/prims) sul regime Molecular: contatori ciechi agli impostor (SS A.3.4). Va marcata 'blind', non 0."
+  }
+}

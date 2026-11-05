@@ -1,0 +1,89 @@
+{
+  "name": "XCT_H",
+  "iso": 17791.7,
+  "spread": 49693.72999999998,
+  "shape": [
+    24,
+    1013,
+    988
+  ],
+  "crop": [
+    303,
+    327
+  ],
+  "slices_total": 630,
+  "min_pore": 8,
+  "probe_step": 1.5,
+  "samples": 20000,
+  "void_components": 51985,
+  "exterior_voxels": 6965738,
+  "enclosed_components": 42572,
+  "pores": 3591,
+  "pore_voxels": 65870,
+  "material_voxels": 16918841,
+  "porosity": 0.003878193747306033,
+  "grad_p99": 29313.595703125,
+  "median_G_pore": 0.15994052588939667,
+  "median_G_exterior": 0.21243789792060852,
+  "vertices_pore": 2117,
+  "vertices_exterior": 8062,
+  "ambiguous": 0.49105,
+  "bands": [
+    {
+      "lo": 0.7,
+      "hi": 1.0,
+      "p_pore": 0.0,
+      "p_ext": 0.08236169684941702,
+      "enrichment": 0.0,
+      "purity": 0.0,
+      "selected": 664
+    },
+    {
+      "lo": 0.8,
+      "hi": 1.0,
+      "p_pore": 0.0,
+      "p_ext": 0.05953857603572314,
+      "enrichment": 0.0,
+      "purity": 0.0,
+      "selected": 480
+    },
+    {
+      "lo": 0.5,
+      "hi": 1.0,
+      "p_pore": 0.0004723665564478035,
+      "p_ext": 0.14276854378566112,
+      "enrichment": 0.003308617878438047,
+      "purity": 0.0008680555555555555,
+      "selected": 1152
+    },
+    {
+      "lo": 0.0,
+      "hi": 0.3,
+      "p_pore": 0.9343410486537553,
+      "p_ext": 0.7088811709253287,
+      "enrichment": 1.3180503122041254,
+      "purity": 0.25711685948264656,
+      "selected": 7693
+    },
+    {
+      "lo": 0.0,
+      "hi": 0.2,
+      "p_pore": 0.6991025035427492,
+      "p_ext": 0.4593153063755892,
+      "enrichment": 1.5220535737406544,
+      "purity": 0.2855489098977426,
+      "selected": 5183
+    },
+    {
+      "lo": 0.0,
+      "hi": 0.5,
+      "p_pore": 0.9995276334435522,
+      "p_ext": 0.8572314562143388,
+      "enrichment": 1.1659950485923771,
+      "purity": 0.2344078874487648,
+      "selected": 9027
+    }
+  ],
+  "threshold_sweep": [],
+  "enclosed_size_median": 1.0
+}

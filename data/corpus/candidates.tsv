@@ -1,0 +1,395 @@
+n	year	cit	venue	title	doi	found_by
+1	2018	1250	Journal of Chemical Theory and Computati	Tinker 8: Software Tools for Molecular Design	10.1021/acs.jctc.8b00529	Q03-molecular
+2	2006	939	Journal of Structural Biology	Visualizing density maps with UCSF Chimera	10.1016/j.jsb.2006.06.010	Q09-materials-tomography
+3	2007	906	Progress in Retinal and Eye Research	State-of-the-art retinal optical coherence tomography	10.1016/j.preteyeres.2007.07.005	Q09-materials-tomography
+4	2019	658	Nucleic Acids Research	HawkDock: a web server to predict and analyze the protein–protein complex based on computational docking and MM/GBSA	10.1093/nar/gkz397	Q03-molecular
+5	2010	657	Scalable Computing Practice and Experien	Programming Massively Parallel Processors. A Hands-on Approach	10.12694/scpe.v11i3.654	Q03-molecular
+6	2005	641	Ophthalmology	Three-dimensional Retinal Imaging with High-Speed Ultrahigh-Resolution Optical Coherence Tomography	10.1016/j.ophtha.2005.05.023	Q09-materials-tomography
+7	2013	494	Survey of Ophthalmology	Optical coherence tomography: Imaging of the choroid and beyond	10.1016/j.survophthal.2012.12.001	Q09-materials-tomography
+8	2006	410	IEEE Transactions on Visualization and C	Ambient Occlusion and Edge Cueing for Enhancing Real Time Molecular Visualization	10.1109/tvcg.2006.115	Q03-molecular
+9	2017	373	GigaScience	Laboratory x-ray micro-computed tomography: a user guideline for biological samples	10.1093/gigascience/gix027	Q09-materials-tomography
+10	1996	319	IEEE Transactions on Medical Imaging	An automatic registration method for frameless stereotaxy, image guided surgery, and enhanced reality visualization	10.1109/42.491415	Q09-materials-tomography
+11	2013	305	PLoS ONE	Game On, Science - How Video Game Technology May Help Biologists Tackle Visualization Challenges	10.1371/journal.pone.0057990	Q03-molecular
+12	2009	297	Anatomical Sciences Education	Web‐based interactive 3D visualization as a tool for improved anatomy learning	10.1002/ase.76	Q09-materials-tomography
+13	2011	283	Nature	Nanoscale chemical tomography of buried organic–inorganic interfaces in the chiton tooth	10.1038/nature09686	Q09-materials-tomography
+14	1998	268		Large Scale Terrain Visualization Using The Restricted Quadtree Triangulation		Q11-massive-outofcore
+15	2008	263	The American Journal of Sports Medicine	Anterior Cruciate Ligament Insertions on the Tibia and Femur and Their Relationships to Critical Bony Landmarks Using Hi	10.1177/0363546508319896	Q09-materials-tomography
+16	1996	259		Dynamic View-Dependent Simplification for Polygonal Models		Q06-lod-scivis|Q10-vr-scivis
+17	2004	245	IEEE Computer Graphics and Applications	Detailed 3D reconstruction of large-scale heritage sites with integrated techniques	10.1109/mcg.2004.1318815	Q11-massive-outofcore
+18	2003	237	Science	Untangling Desmosomal Knots with Electron Tomography	10.1126/science.1086957	Q09-materials-tomography
+19	1997	229	IEEE Transactions on Visualization and C	Adaptive real-time level-of-detail based rendering for polygonal models	10.1109/2945.597799	Q06-lod-scivis
+20	2008	216	Current Protocols in Bioinformatics	Using VMD: An Introductory Tutorial	10.1002/0471250953.bi0507s24	Q03-molecular
+21	2019	214	Science Robotics	AADS: Augmented autonomous driving simulation using data-driven algorithms	10.1126/scirobotics.aaw0863	Q02-engine-rendering-perf
+22	2001	200	International Endodontic Journal	A methodology for quantitative evaluation of root canal instrumentation using microcomputed tomography	10.1046/j.1365-2591.2001.00413.x	Q09-materials-tomography
+23	2010	196	Journal of Experimental Botany	The X-factor: visualizing undisturbed root architecture in soils using X-ray computed tomography	10.1093/jxb/erp386	Q09-materials-tomography
+24	2012	194	Proceedings of the National Academy of S	Direct three-dimensional visualization of membrane disruption by amyloid fibrils	10.1073/pnas.1206325109	Q09-materials-tomography
+25	2005	186	ACM Transactions on Graphics	Coupling water and smoke to thin deformable and rigid shells	10.1145/1073204.1073299	Q08-impostor
+26	2001	185	Computer Graphics Forum	Real-Time Cloud Rendering	10.1111/1467-8659.00500	Q08-impostor
+27	2016	184	Insights into Imaging	Cinematic rendering – an alternative to volume rendering for 3D computed tomography imaging	10.1007/s13244-016-0518-1	Q09-materials-tomography
+28	1991	181	PubMed	A software system for interactive and quantitative visualization of multidimensional biomedical images.		Q09-materials-tomography
+29	2017	178	EMBO Reports	Visualization of cytosolic ribosomes on the surface of mitochondria by electron cryo‐tomography	10.15252/embr.201744261	Q09-materials-tomography
+30	2022	176	Protein Science	<scp>ArtiaX</scp> : An electron tomography toolbox for the interactive handling of s <scp>ub‐tomograms</scp> in <scp>UCS	10.1002/pro.4472	Q09-materials-tomography
+31	1996	173		Direct volume rendering with shading via three-dimensional textures	10.5555/236226.236229	Q05-volume
+32	1990	169	The Visual Computer	3D visualization of tomographic volume data using the generalized voxel model	10.1007/bf01902627	Q09-materials-tomography
+33	2007	169	The Visual Computer	Survey of semi-regular multiresolution models for interactive terrain rendering	10.1007/s00371-007-0163-2	Q11-massive-outofcore
+34	2017	166	ACM Transactions on Graphics	Avatar digitization from a single image for real-time rendering	10.1145/3130800.31310887	Q02-engine-rendering-perf
+35	2008	151	The Visual Computer	A single-pass GPU ray casting framework for interactive out-of-core rendering of massive volumetric datasets	10.1007/s00371-008-0261-9	Q05-volume
+36	2006	147	The Plant Cell	Visualizing Plant Development and Gene Expression in Three Dimensions Using Optical Projection Tomography	10.1105/tpc.106.043042	Q09-materials-tomography
+37	2020	146	Belgian journal of zoology	Soft tissue discrimination with contrast agents using micro-CT scanning	10.26496/bjz.2014.63	Q09-materials-tomography
+38	1998	133	Hypertension	Three-Dimensional Microcomputed Tomography of Renal Vasculature in Rats	10.1161/01.hyp.31.1.440	Q09-materials-tomography
+39	2012	133	IEEE Transactions on Visualization and C	Studying the Effects of Stereo, Head Tracking, and Field of Regard on a Small-Scale Spatial Judgment Task	10.1109/tvcg.2012.163	Q10-vr-scivis
+40	2010	132	Open MIND	Interactive SPH simulation and rendering on the GPU	10.5555/1921427.1921437	Q08-impostor
+41	2006	129	Marine Geophysical Research	Frontiers in Seafloor Mapping and Visualization	10.1007/s11001-005-0267-x	Q09-materials-tomography
+42	1993	127	IEEE Computer Graphics and Applications	Visualization of 3D ultrasound data	10.1109/38.252557	Q09-materials-tomography
+43	2025	126	Education Sciences	Virtual Reality, Augmented Reality, and Mixed Reality in Experiential Learning: Transforming Educational Paradigms	10.3390/educsci15030303	Q10-vr-scivis
+44	1996	118		Cube-4 -- A Scalable Architecture for Real-Time Volume Rendering		Q05-volume
+45	2016	114	Scientific Reports	Live volumetric (4D) visualization and guidance of in vivo human ophthalmic surgery with intraoperative optical coherenc	10.1038/srep31689	Q09-materials-tomography
+46	2012	113	World Journal of Urology	Touchless gesture user interface for interactive image visualization in urological surgery	10.1007/s00345-012-0879-0	Q09-materials-tomography
+47	2020	109	ACM Transactions on Graphics	Neural supersampling for real-time rendering	10.1145/3386569.3392376	Q02-engine-rendering-perf
+48	1991	109	ACM SIGGRAPH Computer Graphics	A coherent projection approach for direct volume rendering	10.1145/127719.122758	Q05-volume
+49	1995	108	International Journal of Oral and Maxill	Advances in interactive craniofacial surgery planning by 3D simulation and visualization	10.1016/s0901-5027(05)80872-0	Q09-materials-tomography
+50	2015	103	Computer Graphics Forum	State‐of‐the‐Art in GPU‐Based Large‐Scale Volume Visualization	10.1111/cgf.12605	Q11-massive-outofcore
+51	2017	101	IEEE Transactions on Visualization and C	MR360: Mixed Reality Rendering for 360° Panoramic Videos	10.1109/tvcg.2017.2657178	Q02-engine-rendering-perf
+52	2004	100	Computers & Graphics	Layered point clouds: a simple and efficient multiresolution structure for distributing and rendering gigantic point-sam	10.1016/j.cag.2004.08.010	Q04-pointcloud|Q07-culling
+53	2000	97	University of North Texas Digital Librar	Using High-Speed WANs and Network Data Caches to Enable Remote and Distributed Visualization	10.5555/370049.370397	Q11-massive-outofcore
+54	2001	95		Interactive Sampling and Rendering for Complex and Procedural Geometry	10.2312/egwr/egwr01/151-162	Q07-culling
+55	2018	94	IEEE Transactions on Visualization and C	A Generative Model for Volume Rendering	10.1109/tvcg.2018.2816059	Q05-volume
+56	2001	92	IEEE Transactions on Visualization and C	Efficient conservative visibility culling using the prioritized-layered projection algorithm	10.1109/2945.965350	Q07-culling
+57	2006	91	IEEE Transactions on Visualization and C	CAVE and fishtank virtual-reality displays: a qualitative and quantitative comparison	10.1109/tvcg.2006.42	Q10-vr-scivis
+58	2005	89	Chemistry Education Research and Practic	Molecular visualization in chemistry education: the role of multidisciplinary collaboration	10.1039/b5rp90005k	Q03-molecular
+59	2003	87	ACM Transactions on Graphics	Sequential point trees	10.1145/882262.882321	Q04-pointcloud
+60	2009	83	IEEE Transactions on Visualization and C	Mapping High-Fidelity Volume Rendering for Medical Imaging to CPU, GPU and Many-Core Architectures	10.1109/tvcg.2009.164	Q05-volume
+61	2015	82	Ophthalmology	Volume-Rendering Optical Coherence Tomography Angiography of Macular Telangiectasia Type 2	10.1016/j.ophtha.2015.07.025	Q09-materials-tomography
+62	2006	80	IEEE Transactions on Visualization and C	Full Body Virtual Autopsies using a State-of-the-art Volume Rendering Pipeline	10.1109/tvcg.2006.146	Q11-massive-outofcore
+63	2019	78	JAMA Surgery	Comparison of Cinematic Rendering and Computed Tomography for Speed and Comprehension of Surgical Anatomy	10.1001/jamasurg.2019.1168	Q09-materials-tomography
+64	1999	77	Computers & Graphics	OpenGL-assisted occlusion culling for large polygonal models	10.1016/s0097-8493(99)00090-4	Q07-culling
+65	2004	76	Computers & Graphics	Advanced techniques for high-quality multi-resolution volume rendering	10.1016/j.cag.2003.10.018	Q05-volume|Q07-culling
+66	1994	72		Differential volume rendering: a fast volume visualization technique for flow animation	10.5555/951087.951122	Q05-volume
+67	2013	71	Optics Express	Occlusion culling for computer generated hologram based on ray-wavefront conversion	10.1364/oe.21.021811	Q07-culling
+68	2008	67	Computers & Graphics	Processing and interactive editing of huge point clouds from 3D scanners	10.1016/j.cag.2008.01.010	Q04-pointcloud|Q11-massive-outofcore
+69	2004	67	eScholarship (California Digital Library	High-Quality Lighting and Efficient Pre-Integration for Volume Rendering		Q05-volume
+70	2011	67	Journal of Anatomy	Visualization of 3D osteon morphology by synchrotron radiation micro‐CT	10.1111/j.1469-7580.2011.01398.x	Q09-materials-tomography
+71	2012	66	The Visual Computer	An efficient multi-resolution framework for high quality interactive rendering of massive point clouds using multi-way k	10.1007/s00371-012-0675-2	Q04-pointcloud|Q11-massive-outofcore
+72	2011	65	American Journal of Roentgenology	Breast Ultrasound Tomography Versus MRI for Clinical Display of Anatomy and Tumor Rendering: Preliminary Results	10.2214/ajr.11.6910	Q09-materials-tomography
+73	2001	63		Iterative x-ray/ct registration using accelerated volume rendering		Q05-volume
+74	2011	62	Journal of Computational Chemistry	GPU‐accelerated atom and dynamic bond visualization using hyperballs: A unified algorithm for balls, sticks, and hyperbo	10.1002/jcc.21861	Q03-molecular
+75	2020	62	Journal of Chemical Education	Interactive 3D Visualization of Chemical Structure Diagrams Embedded in Text to Aid Spatial Learning Process of Students	10.1021/acs.jchemed.9b00690	Q03-molecular
+76	2000	62	Computer Graphics Forum	Integrating Occlusion Culling and Levels of Detail through Hardly‐Visible Sets	10.1111/1467-8659.00442	Q07-culling
+77	2002	62		Overview of Quadtree-based Terrain Triangulation and Visualization		Q11-massive-outofcore
+78	2013	61	Computers Environment and Urban Systems	Concepts and techniques for integration, analysis and visualization of massive 3D point clouds	10.1016/j.compenvurbsys.2013.07.004	Q04-pointcloud
+79	2004	61	Materials Characterization	Visualization of three-dimensional microstructures	10.1016/j.matchar.2004.10.002	Q09-materials-tomography
+80	2015	60	IEEE Transactions on Visualization and C	WAVE: Interactive Wave-based Sound Propagation for Virtual Environments	10.1109/tvcg.2015.2391858	Q02-engine-rendering-perf
+81	2003	60		Visibility-based prefetching for interactive out-of-core rendering	10.1109/pvg.2003.10002	Q11-massive-outofcore
+82	2008	59	Computer Graphics Forum	GPU‐based Fast Ray Casting for a Large Number of Metaballs	10.1111/j.1467-8659.2008.01132.x	Q08-impostor
+83	2014	56	Glycobiology	Three-dimensional representations of complex carbohydrates and polysaccharides--SweetUnityMol: A video game-based comput	10.1093/glycob/cwu133	Q03-molecular
+84	2016	55	Biochemistry and Molecular Biology Educa	An expanded framework for biomolecular visualization in the classroom: Learning goals and competencies	10.1002/bmb.20991	Q03-molecular
+85	2005	54	IEEE Transactions on Visualization and C	Quick-VDR: Out-of-Core View-Dependent Rendering of Gigantic Models	10.1109/tvcg.2005.64	Q07-culling
+86	2011	54	IEEE Transactions on Visualization and C	Interactive Multiscale Tensor Reconstruction for Multiresolution Volume Visualization	10.1109/tvcg.2011.214	Q11-massive-outofcore
+87	1991	53	Computer Graphics Forum	Inverse Displacement Mapping	10.1111/1467-8659.1020129	Q08-impostor
+88	2002	52	Computers in Biology and Medicine	Multi-generational analysis and visualization of the vascular tree in 3D micro-CT images	10.1016/s0010-4825(01)00034-8	Q09-materials-tomography
+89	2016	51	Biochemistry and Molecular Biology Educa	PyMOL mControl: Manipulating molecular visualization with mobile devices	10.1002/bmb.20987	Q03-molecular
+90	1995	51	Computer Physics Communications	MDScope — a visual computing environment for structural biology	10.1016/0010-4655(95)00045-h	Q03-molecular
+91	2013	50	Computer Graphics Forum	TAMRESH – Tensor Approximation Multiresolution Hierarchy for Interactive Volume Visualization	10.1111/cgf.12102	Q11-massive-outofcore
+92	2004	50	IEEE Computer Graphics and Applications	Detailed 3D reconstruction of large-scale heritage sites with integrated techniques	10.1109/mcg.2004.1297007	Q11-massive-outofcore
+93	2021	49	SN Computer Science	Colour Calibration of a Head Mounted Display for Colour Vision Research Using Virtual Reality	10.1007/s42979-021-00855-7	Q02-engine-rendering-perf
+94	2001	49		Integrating occlusion culling with view-dependent rendering	10.5555/601671.601730	Q07-culling
+95	2009	49	IEEE Transactions on Visualization and C	Exploring the Millennium Run - Scalable Rendering of Large-Scale Cosmological Datasets	10.1109/tvcg.2009.142	Q07-culling
+96	2016	49	Computers & Geosciences	ParaView visualization of Abaqus output on the mechanical deformation of complex microstructures	10.1016/j.cageo.2016.11.008	Q09-materials-tomography
+97	1998	48	Human Factors The Journal of the Human F	Frame of Reference Effects on Scientific Visualization Subtasks	10.1518/001872098779591403	Q10-vr-scivis
+98	2006	47		Instant points: fast rendering of unprocessed point clouds	10.5555/2386388.2386406	Q04-pointcloud
+99	2017	47	IEEE Transactions on Visualization and C	<i>SparseLeap</i>: Efficient Empty Space Skipping for Large-Scale Volume Rendering	10.1109/tvcg.2017.2744238	Q05-volume
+100	2011	47	IEEE Transactions on Visualization and C	Extinction-Based Shading and Illumination in GPU Volume Ray-Casting	10.1109/tvcg.2011.198	Q05-volume
+101	1996	47	IEEE Visualization	Fast perspective volume rendering with splatting by utilizing a ray-driven approach	10.5555/244979.245004	Q05-volume
+102	2004	47	Vision Modeling and Visualization	Fourier Volume Rendering on the GPU Using a Split-Stream-FFT		Q05-volume
+103	1997	47		A Formal Approach to Multiresolution Hypersurface Modeling	10.1007/978-3-642-60607-6_20	Q06-lod-scivis
+104	1998	47		Effective occlusion culling for the interactive display of arbitrary models		Q07-culling
+105	2017	46	World journal of chemical education	Avogadro Program for Chemistry Education: To What Extent can Molecular Visualization and Three-dimensional Simulations E	10.12691/wjce-5-4-4	Q03-molecular
+106	1997	46	IEEE Visualization	Interactive volume rendering for virtual colonoscopy	10.5555/266989.267115	Q05-volume
+107	2012	46	Computer Graphics Forum	Interactive Rendering of Materials and Biological Structures on Atomic and Nanoscopic Scale	10.1111/j.1467-8659.2012.03128.x	Q09-materials-tomography
+108	2011	45	Computers & Graphics	Out-of-core selection and editing of huge point clouds	10.1016/j.cag.2011.01.004	Q04-pointcloud
+109	2013	43	Computer Graphics Forum	Atomistic Visualization of Mesoscopic Whole‐Cell Simulations Using Ray‐Casted Instancing	10.1111/cgf.12197	Q03-molecular|Q08-impostor
+110	2002	43	IEEE Transactions on Medical Imaging	Volume rendering of segmented image objects	10.1109/tmi.2002.803088	Q05-volume
+111	2002	43	IEEE Visualization	A new object-order ray-casting algorithm	10.5555/602099.602130	Q05-volume
+112	2011	42	Briefings in Bioinformatics	GPU-powered tools boost molecular visualization	10.1093/bib/bbq089	Q03-molecular
+113	2018	42	Translational Vision Science & Technolog	High-Performance Virtual Reality Volume Rendering of Original Optical Coherence Tomography Point-Cloud Data Enhanced Wit	10.1167/tvst.7.4.2	Q05-volume
+114	2009	42	IEEE Transactions on Visualization and C	Volume Ray Casting with Peak Finding and Differential Sampling	10.1109/tvcg.2009.204	Q05-volume
+115	2021	42	Brazilian Oral Research	Cone-beam computed tomography cinematic rendering: clinical, teaching and research applications	10.1590/1807-3107bor-2021.vol35.0024	Q09-materials-tomography
+116	2008	41	IEEE Transactions on Visualization and C	Volume MLS Ray Casting	10.1109/tvcg.2008.186	Q05-volume
+117	2022	41	Photonics Research	High-speed rendering pipeline for polygon-based holograms	10.1364/prj.474158	Q07-culling
+118	2006	41	International Journal of Geographical In	Dynamic simplification and visualization of large maps	10.1080/13658810500390794	Q11-massive-outofcore
+119	2020	39	ISPRS Journal of Photogrammetry and Remo	Interactive dense point clouds in a game engine	10.1016/j.isprsjprs.2020.03.007	Q02-engine-rendering-perf
+120	1999	39	IEEE Transactions on Visualization and C	Adaptive projection operators in multiresolution scientific visualization	10.1109/2945.764874	Q06-lod-scivis
+121	2000	39	Radiographics	Virtual Labyrinthoscopy: Visualization of the Inner Ear with Interactive Direct Volume Rendering	10.1148/radiographics.20.2.g00mc11547	Q09-materials-tomography
+122	2007	38	Physics of The Earth and Planetary Inter	Scientific visualization of geophysical simulation data by the CAVE VR system with volume rendering	10.1016/j.pepi.2007.02.013	Q10-vr-scivis
+123	2024	37	ACM Transactions on Graphics	LetsGo: Large-Scale Garage Modeling and Rendering via LiDAR-Assisted Gaussian Primitives	10.1145/3687762	Q04-pointcloud
+124	2004	37		An Efficient Hybrid Shadow Rendering Algorithm	10.2312/egwr/egsr04/185-195	Q07-culling
+125	1991	36		Volume Rendering for Computational Fluid Dynamics: Initial Results		Q05-volume
+126	2007	36	IEEE Transactions on Information Technol	Real-Time Volume Rendering Visualization of Dual-Modality PET/CT Images With Interactive Fuzzy Thresholding Segmentation	10.1109/titb.2006.875669	Q09-materials-tomography
+127	1999	35	IEEE Transactions on Visualization and C	Dynamic scene occlusion culling	10.1109/2945.764866	Q07-culling
+128	2007	34	Computers & Graphics	Deferred blending: Image composition for single-pass point rendering	10.1016/j.cag.2006.11.012	Q07-culling
+129	2017	34	Journal of Geovisualization and Spatial 	GPU-Accelerated Rendering Methods to Visually Analyze Large-Scale Disaster Simulation Data	10.1007/s41651-017-0004-4	Q11-massive-outofcore
+130	2014	33	Computer Graphics Forum	Continuous Levels‐of‐Detail and Visual Abstraction for Seamless Molecular Visualization	10.1111/cgf.12349	Q03-molecular
+131	2001	33	Radiographics	Local and Remote Visualization Techniques for Interactive Direct Volume Rendering in Neuroradiology	10.1148/radiographics.21.6.g01nv241561	Q09-materials-tomography
+132	2011	33		Understanding multimodal deixis with gaze and gesture in conversational interfaces		Q10-vr-scivis
+133	2020	33	Multimedia Tools and Applications	Interactive WebVR visualization for online fire evacuation training	10.1007/s11042-020-08863-0	Q11-massive-outofcore
+134	2014	32	Lecture notes in geoinformation and cart	Out-of-Core Visualization of Classified 3D Point Clouds	10.1007/978-3-319-12181-9_14	Q04-pointcloud|Q11-massive-outofcore
+135	2018	31	Journal of Molecular Biology	Multiscale Molecular Visualization	10.1016/j.jmb.2018.09.004	Q03-molecular
+136	2019	30	arXiv (Cornell University)	Paracosm: A Language and Tool for Testing Autonomous Driving Systems	10.48550/arxiv.1902.01084	Q02-engine-rendering-perf
+137	2003	30	Bioinformatics	FPV: fast protein visualization using Java 3DTM	10.1093/bioinformatics/btg104	Q03-molecular
+138	2012	30	Transactions in GIS	Out‐of‐Core<scp>GPU</scp>‐based Change Detection in Massive 3<scp>D</scp>Point Clouds	10.1111/j.1467-9671.2012.01362.x	Q04-pointcloud
+139	2004	30	IEEE Computer Graphics and Applications	Feature article - dPVS: an occlusion culling system for massive dynamic environments	10.1109/mcg.2004.1274066	Q07-culling
+140	2010	30	Micron	Interactive 3D volume rendering in biomedical publications	10.1016/j.micron.2010.03.010	Q09-materials-tomography
+141	1999	30	Computers & Graphics	An interactive visualization and navigation tool for medical volume data	10.1016/s0097-8493(99)00033-3	Q11-massive-outofcore
+142	2009	29	BMC Structural Biology	ProteinShader: illustrative rendering of macromolecules	10.1186/1472-6807-9-19	Q03-molecular
+143	2014	29	Faraday Discussions	Density based visualization for molecular simulation	10.1039/c3fd00124e	Q03-molecular
+144	2016	29	Computers & Graphics	Single-picture reconstruction and rendering of trees for plausible vegetation synthesis	10.1016/j.cag.2016.03.005	Q04-pointcloud
+145	1995	29	IEEE Computer Graphics and Applications	Volume rendering of pool fire data	10.1109/38.391493	Q05-volume
+146	2000	29	IEEE Computer Graphics and Applications	Visualizing visualizations. User interfaces for managing and exploring scientific visualization data	10.1109/38.865874	Q11-massive-outofcore
+147	2016	28	ISPRS annals of the photogrammetry, remo	SEE-THROUGH IMAGING OF LASER-SCANNED 3D CULTURAL HERITAGE OBJECTS BASED ON STOCHASTIC RENDERING OF LARGE-SCALE POINT CLO	10.5194/isprs-annals-iii-5-73-2016	Q11-massive-outofcore
+148	2022	27	Frontiers in Molecular Biosciences	Stmol: A component for building interactive molecular visualizations within streamlit web-applications	10.3389/fmolb.2022.990846	Q03-molecular
+149	1996	27	IEEE Visualization	Fast stereo volume rendering	10.5555/244979.245000	Q05-volume
+150	2002	27	Journal of Intelligent & Robotic Systems	Occlusion Culling Algorithms: A Comprehensive Survey	10.1023/a:1021175220384	Q07-culling
+151	2002	27		Real-Time Cloud Rendering for Games		Q08-impostor
+152	2018	27	IEEE Transactions on Visualization and C	Interactive Visualization of 3D Histopathology in Native Resolution	10.1109/tvcg.2018.2864816	Q11-massive-outofcore
+153	2008	26	Computer Graphics Forum	GPU Accelerated Direct Volume Rendering on an Interactive Light Field Display	10.1111/j.1467-8659.2008.01120.x	Q05-volume
+154	2012	26	IEEE Transactions on Visualization and C	Octree Rasterization: Accelerating High-Quality Out-of-Core GPU Volume Rendering	10.1109/tvcg.2012.151	Q05-volume
+155	2014	26	Near Eastern Archaeology	Scientific Visualization, 3D Immersive Virtual Reality Environments, and Archaeology in Jordan and the Near East	10.5615/neareastarch.77.3.0228	Q10-vr-scivis
+156	2023	26	IEEE Transactions on Visualization and C	Interactive Volume Visualization via Multi-Resolution Hash Encoding Based Neural Representation	10.1109/tvcg.2023.3293121	Q11-massive-outofcore
+157	2020	25	ISPRS International Journal of Geo-Infor	Think Spatially With Game Engine	10.3390/ijgi9030159	Q02-engine-rendering-perf
+158	2008	25	Journal of Graphics Tools	Simple Empty-Space Removal for Interactive Volume Rendering	10.1080/2151237x.2008.10129258	Q05-volume
+159	2016	24	ACM Transactions on Graphics	Efficient GPU rendering of subdivision surfaces using adaptive quadtrees	10.1145/2897824.2925874	Q02-engine-rendering-perf
+160	2005	24		Identifying Planes in Point-Clouds for Efficient Hybrid Rendering		Q04-pointcloud
+161	1998	24	IEEE Transactions on Visualization and C	Adaptive projection operators in multiresolution scientific visualization	10.1109/2945.765328	Q06-lod-scivis
+162	2015	24	Computer Graphics Forum	A Survey of Real‐Time Crowd Rendering	10.1111/cgf.12774	Q07-culling
+163	2002	23	IEEE Visualization	Fast and reliable space leaping for interactive volume rendering	10.5555/602099.602129	Q05-volume
+164	2016	23	Journal of Anatomy	A method to quantify and visualize femoral head intraosseous arteries by micro‐CT	10.1111/joa.12475	Q09-materials-tomography
+165	2020	23	Advances in Engineering Software	Portable interactive visualization of large-scale simulations in geotechnical engineering using Unity3D	10.1016/j.advengsoft.2020.102838	Q11-massive-outofcore
+166	2012	23	Frontiers in Neuroinformatics	Visual Systems for Interactive Exploration and Mining of Large-Scale Neuroimaging Data Archives	10.3389/fninf.2012.00011	Q11-massive-outofcore
+167	2016	22	Gaming media and social effects	Game Engines for Urban Exploration: Bridging Science Narrative for Broader Participants	10.1007/978-981-10-1962-3_5	Q01-engine-scivis
+168	2016	22	ACM Transactions on Graphics	Real-time rendering on a power budget	10.1145/2897824.2925889	Q02-engine-rendering-perf
+169	2019	22	Graphical Models	Concepts and techniques for web-based visualization and processing of massive 3D point clouds with semantics	10.1016/j.gmod.2019.101036	Q04-pointcloud
+170	2001	22		Interaction in Virtual Reality		Q10-vr-scivis
+171	2007	22	Future Generation Computer Systems	Interactive videostreaming visualization on grids	10.1016/j.future.2007.03.006	Q11-massive-outofcore
+172	2011	21	Elsevier eBooks	GPU-Accelerated Computation and Interactive Display of Molecular Orbitals	10.1016/b978-0-12-384988-5.00001-2	Q03-molecular
+173	2005	21	Elsevier eBooks	Hardware-Accelerated Volume Rendering	10.1016/b978-012387582-2/50013-7	Q05-volume
+174	1994	21	IEEE Visualization	A distributed, parallel, interactive volume rendering package	10.5555/951087.951096	Q05-volume
+175	2000	21		Hierarchical levels of detail to accelerate the rendering of large static and dynamic polygonal environments		Q06-lod-scivis
+176	2004	21	Computers & Graphics	Occlusion Culling in OpenSG PLUS	10.1016/j.cag.2003.10.008	Q07-culling
+177	2004	21	ERef Bayreuth (University of Bayreuth)	Scalable Compression and Rendering of Textured Terrain Data		Q07-culling
+178	2019	20	Apress eBooks	Cinematic Rendering in UE4 with Real-Time Ray Tracing and Denoising	10.1007/978-1-4842-4427-2_19	Q02-engine-rendering-perf
+179	2022	20	Modelling—International Open Access Jour	Improving Mobile Game Performance with Basic Optimization Techniques in Unity	10.3390/modelling3020014	Q02-engine-rendering-perf
+180	2023	20	Computer Animation and Virtual Worlds	3D scanning digital models for virtual museums	10.1002/cav.2154	Q02-engine-rendering-perf
+181	2006	20	Biochemistry and Molecular Biology Educa	Screen capture on the fly: Combining molecular visualization and a tablet PC in the biochemistry lecture	10.1002/bmb.2006.49403401012	Q03-molecular
+182	2000	20		Volume Visualization and Volume Rendering Techniques	10.2312/egt.20001035	Q05-volume
+183	2010	20	IEEE Transactions on Visualization and C	Fast High-Quality Volume Ray Casting with Virtual Samplings	10.1109/tvcg.2010.155	Q05-volume
+184	2014	20	Computer Graphics Forum	RBF Volume Ray Casting on Multicore and Manycore CPUs	10.1111/cgf.12363	Q05-volume|Q08-impostor
+185	2000	20	Computer Graphics Forum	Directional Discretized Occluders for Accelerated Occlusion Culling	10.1111/1467-8659.00443	Q07-culling
+186	2006	20	The Visual Computer	Single-strips for fast interactive rendering	10.1007/s00371-006-0018-2	Q07-culling
+187	2016	20	ISPRS annals of the photogrammetry, remo	SEE-THROUGH IMAGING OF LASER-SCANNED 3D CULTURAL HERITAGE OBJECTS BASED ON STOCHASTIC RENDERING OF LARGE-SCALE POINT CLO	10.5194/isprsannals-iii-5-73-2016	Q11-massive-outofcore
+188	2018	19	International Journal of Geographical In	Supporting multi-resolution out-of-core rendering of massive LiDAR point clouds through non-redundant data structures	10.1080/13658816.2018.1549734	Q04-pointcloud|Q11-massive-outofcore
+189	1998	19	Computers & Graphics	Boundary cell-based acceleration for volume ray casting	10.1016/s0097-8493(98)00070-3	Q05-volume
+190	2003	19		Subjective Usefulness of CAVE and Fish Tank VR Display Systems for a Scientific Visualization Application	10.1109/vis.2003.10019	Q10-vr-scivis
+191	2008	19	The Journal of Supercomputing	A hierarchical component model for large parallel interactive applications	10.1007/s11227-008-0228-7	Q10-vr-scivis
+192	2017	18	ACM Transactions on Graphics	Shader components	10.1145/3072959.3073648	Q02-engine-rendering-perf
+193	2015	18	ACM Transactions on Graphics	A system for rapid, automatic shader level-of-detail	10.1145/2816795.2818104	Q02-engine-rendering-perf
+194	2014	18	IEEE Transactions on Visualization and C	Ligand Excluded Surface: A New Type of Molecular Surface	10.1109/tvcg.2014.2346404	Q03-molecular
+195	2020	18	Journal of Teaching and Learning	Teaching Biochemistry and Molecular Biology with Virtual Reality — Lesson Creation and Student Response	10.22329/jtl.v14i1.6234	Q03-molecular
+196	1995	18	Computer Graphics Forum	Three Architectures for Volume Rendering	10.1111/j.1467-8659.1995.cgf143_0111.x	Q05-volume
+197	1996	18		Parallel volume rendering of irregular grids		Q05-volume
+198	2002	18		Horizon occlusion culling for real-time rendering of hierarchical terrains	10.5555/602099.602162	Q07-culling
+199	2010	18	Journal of Computational Interdisciplina	An Architeture with Automatic Load Balancing for Real-Time Simulation and Visualization Systems	10.6062/jcis.2010.01.01.0023	Q10-vr-scivis
+200	2008	18	Synthesis lectures on computer graphics 	Real-Time Massive Model Rendering	10.2200/s00131ed1v01y200807cgr007	Q11-massive-outofcore
+201	2001	18	eScholarship (California Digital Library	Real-time out-of-core visualization of particle traces	10.5555/502125.502134	Q11-massive-outofcore
+202	2001	17	Theoretical Chemistry Accounts	Identification of molecular reactive sites with an interactive volume rendering tool	10.1007/s002140000225	Q03-molecular
+203	2008	17	Computers & Graphics	Fast vector quantization for efficient rendering of compressed point-clouds	10.1016/j.cag.2008.01.014	Q04-pointcloud
+204	1994	17		Parallel performance measures for volume ray casting	10.5555/951087.951124	Q05-volume
+205	2012	17	International Journal of Computer Assist	Fast reconstructed radiographs from octree-compressed volumetric data	10.1007/s11548-012-0783-5	Q08-impostor
+206	2001	17		Proceedings of the IEEE 2001 symposium on parallel and large-data visualization and graphics		Q08-impostor
+207	2020	17	IEEE Access	3D Viewpoint Estimation Based on Aesthetics	10.1109/access.2020.3001230	Q10-vr-scivis
+208	2019	16	Computers & Geosciences	An efficient dynamic volume rendering for large-scale meteorological data in a virtual globe	10.1016/j.cageo.2019.01.018	Q11-massive-outofcore
+209	2023	16	Computer Graphics Forum	State‐of‐the‐art in Large‐Scale Volume Visualization Beyond Structured Data	10.1111/cgf.14857	Q11-massive-outofcore
+210	2011	15	The MIT Press eBooks	Encoding Liveness: Performance and Real-Time Rendering in Machinima	10.7551/mitpress/9780262015332.003.0009	Q02-engine-rendering-perf
+211	2023	15	Virtual Reality	Rendering massive indoor point clouds in virtual reality	10.1007/s10055-023-00766-3	Q04-pointcloud
+212	2019	15	IEEE Transactions on Visualization and C	An Evaluation of Depth and Size Perception on a Spherical Fish Tank Virtual Reality Display	10.1109/tvcg.2019.2898742	Q10-vr-scivis
+213	2010	15	Journal of Computational Interdisciplina	An Architeture with Automatic Load Balancing for Real-Time Simulation and Visualization Systems	10.6062/jcis.2010.01.03.0023	Q10-vr-scivis
+214	2019	15	IEEE Transactions on Visualization and C	Interactive Visualization and On-Demand Processing of Large Volume Data: A Fully GPU-Based Out-of-Core Approach	10.1109/tvcg.2019.2912752	Q11-massive-outofcore
+215	2020	15	Computers & Geosciences	HiVision: Rapid visualization of large-scale spatial vector data	10.1016/j.cageo.2020.104665	Q11-massive-outofcore
+216	2024	14	Applied Sciences	Design of an Optical Physics Virtual Simulation System Based on Unreal Engine 5	10.3390/app14030955	Q02-engine-rendering-perf
+217	2008	14		Improved View Frustum Culling Technique for Real-Time Virtual Heritage Application		Q07-culling
+218	2020	14	Informatics in Medicine Unlocked	Automatic body segmentation for accelerated rendering of digitally reconstructed radiograph images	10.1016/j.imu.2020.100375	Q08-impostor
+219	2025	13	Automation in Construction	From comparison to integration: A workflow evaluation of 3D Gaussian splatting and LiDAR point cloud for modern architec	10.1016/j.autcon.2025.106509	Q04-pointcloud
+220	1997	13	Canada Human-Computer Communications Soc	Multiresolution BSP trees applied to terrain, transparency, and general objects	10.20380/gi1997.10	Q06-lod-scivis
+221	2000	13		A Parallel Splatting Algorithm With Occlusion Culling		Q07-culling
+222	2010	13	IEEE Transactions on Visualization and C	GPU-Based Ray-Casting of Spherical Functions Applied to High Angular Resolution Diffusion Imaging	10.1109/tvcg.2010.61	Q08-impostor
+223	2011	13	DROPS (Schloss Dagstuhl – Leibniz Center	Interactive Isocontouring of High-Order Surfaces	10.4230/dfu.vol2.sciviz.2011.276	Q08-impostor
+224	2017	13	Computer Graphics Forum	Interactive Large‐Scale Procedural Forest Construction and Visualization Based on Particle Flow Simulation	10.1111/cgf.13304	Q11-massive-outofcore
+225	2010	13	Computer Graphics Forum	Visualization of Large‐Scale Urban Models through Multi‐Level Relief Impostors	10.1111/j.1467-8659.2010.01757.x	Q11-massive-outofcore
+226	2023	11	Computer Graphics Forum	GPU‐Accelerated LOD Generation for Point Clouds	10.1111/cgf.14877	Q04-pointcloud
+227	2019	11	Computational Geosciences	HexaShrink, an exact scalable framework for hexahedral meshes with attributes and discontinuities: multiresolution rende	10.1007/s10596-019-9816-2	Q04-pointcloud
+228	1998	11	IEEE Concurrency	Ray casting on shared-memory architectures: memory-hierarchy considerations in volume rendering	10.1109/4434.656777	Q05-volume
+229	2021	11	IEEE Transactions on Visualization and C	Probabilistic Occlusion Culling using Confidence Maps for High-Quality Rendering of Large Particle Data	10.1109/tvcg.2021.3114788	Q07-culling
+230	2016	11	Advances in Engineering Software	Efficient GPU out-of-core visualization of large-scale CAD models with voxel representations	10.1016/j.advengsoft.2016.05.006	Q11-massive-outofcore
+231	2021	10	Frontiers in Marine Science	Using Gaming Technology to Explore and Visualize Management Impacts on Marine Ecosystems	10.3389/fmars.2021.619541	Q01-engine-scivis
+232	2013	10	International Journal of Smart Home	FDS Simulation High Rise Building Model for Unity 3D Game Engine	10.14257/ijsh.2013.7.5.26	Q02-engine-rendering-perf
+233	2004	10	Bulletin of the Korean Chemical Society	Development of a Gesture-Based Molecular Visualization Tool Based on Virtual Reality for Molecular Docking	10.5012/bkcs.2004.25.10.1571	Q03-molecular
+234	2024	10	Computers & Graphics	An immersive labeling method for large point clouds	10.1016/j.cag.2024.104101	Q04-pointcloud
+235	2018	10	Lecture notes in geoinformation and cart	Service-Oriented Processing and Analysis of Massive Point Clouds in Geoinformation Management	10.1007/978-3-319-72434-8_2	Q04-pointcloud
+236	2004	10	Computer Physics Communications	Scalable and portable visualization of large atomistic datasets	10.1016/j.cpc.2004.07.008	Q06-lod-scivis
+237	1996	10		Hierarchical Visibility Culling for Spline Models	10.20380/gi1996.17	Q07-culling
+238	2004	10	The Visual Computer	Occlusion culling and z-fail for soft shadow volume algorithms	10.1007/s00371-004-0254-2	Q07-culling
+239	2009	10	Computer Graphics Forum	Accelerating Volume Raycasting using Proxy Spheres	10.1111/j.1467-8659.2009.01466.x	Q08-impostor
+240	1998	10		Preliminary STAR TAP Tele-Immersion Experiments between Chicago and Singapore		Q10-vr-scivis
+241	1999	10	IEEE Computer Graphics and Applications	Large-scale mine visualization using VRML	10.1109/38.749121	Q11-massive-outofcore
+242	2022	9	IEEE Access	E-Render: Enabling UHD-Quality Cloud Gaming Through Edge Rendering	10.1109/access.2022.3187696	Q02-engine-rendering-perf
+243	2005	9	Brazilian Journal of Physics	Development and applications of three-dimensional gamma ray tomography system using ray casting volume rendering techniq	10.1590/s0103-97332005000500018	Q05-volume
+244	2010	9	High Performance Graphics	Space-time hierarchical occlusion culling for micropolygon rendering with motion blur	10.5555/1921479.1921482	Q07-culling
+245	2013	9	Computer Graphics Forum	Interactive Ray Casting of Geodesic Grids	10.1111/cgf.12135	Q08-impostor
+246	2020	8	Lancaster EPrints (Lancaster University)	A Cloud Gaming Framework for Dynamic Graphical Rendering Towards Achieving Distributed Game Engines		Q02-engine-rendering-perf
+247	2016	8	Journal of Molecular Graphics and Modell	Volume-rendering on a 3D hyperwall: A molecular visualization platform for research, education and outreach	10.1016/j.jmgm.2016.09.002	Q03-molecular
+248	2004	8	Future Generation Computer Systems	A prototype of distributed molecular visualization on computational grids	10.1016/j.future.2003.11.023	Q03-molecular
+249	2020	8	The international archives of the phot	VISUALIZATION OF POINT CLOUD MODELS IN MOBILE AUGMENTED REALITY USING CONTINUOUS LEVEL OF DETAIL METHOD	10.5194/isprs-archives-xliv-4-w1-2020-167-2020	Q04-pointcloud
+250	2006	8	The Visual Computer	Acceleration of direct volume rendering with programmable graphics hardware	10.1007/s00371-006-0084-5	Q05-volume
+251	2008	8		GLOD: A Geometric Level of Detail System at the OpenGL API Level		Q06-lod-scivis
+252	2018	8	IEEE Computer Graphics and Applications	2016 IEEE Scientific Visualization Contest Winner: Visual and Structural Analysis of Point-based Simulation Ensembles	10.1109/mcg.2017.3301120	Q06-lod-scivis
+253	2010	8		Topology-Caching for Dynamic Particle Volume Raycasting	10.2312/pe/vmv/vmv10/147-154	Q08-impostor
+254	2013	8	Digital Library (University of West Bohe	Screen Space Foam Rendering		Q08-impostor
+255	2015	7	Computers & Graphics	High quality illustrative effects for molecular rendering	10.1016/j.cag.2015.07.017	Q03-molecular
+256	2020	7	Computer Graphics Forum	Real Time Multiscale Rendering of Dense Dynamic Stackings	10.1111/cgf.14135	Q04-pointcloud
+257	1993	7	Computers & Graphics	Sample buffer: A progressive refinement ray-casting algorithm for volume rendering	10.1016/0097-8493(93)90076-l	Q05-volume
+258	2016	7		Masked software occlusion culling	10.5555/2977336.2977340	Q07-culling
+259	2007	7	Computer Animation and Virtual Worlds	Parallel strategies of occlusion culling on cluster of GPUs	10.1002/cav.170	Q07-culling
+260	1996	7		GRAMMY: High Performance Graphics Using Graphics Memories	10.1007/978-1-4471-1011-8_3	Q10-vr-scivis
+261	2004	7	Computer-Aided Design	Fidelity in visualizing large-scale simulations	10.1016/j.cad.2004.05.005	Q11-massive-outofcore
+262	2012	6	Future Internet	Virtual Astronaut for Scientific Visualization—A Prototype for Santa Maria Crater on Mars	10.3390/fi4041049	Q01-engine-scivis
+263	2022	6	Computer Animation and Virtual Worlds	High‐performance virtual globe GPU terrain rendering using game engine	10.1002/cav.2108	Q02-engine-rendering-perf
+264	2021	6	Frontiers in Virtual Reality	UnrealHaptics: Plugins for Advanced VR Interactions in Modern Game Engines	10.3389/frvir.2021.640470	Q02-engine-rendering-perf
+265	2021	6	The Visual Computer	High-performance adaptive texture streaming and rendering of large 3D cities	10.1007/s00371-021-02152-z	Q02-engine-rendering-perf
+266	2020	6	International Journal of Quantum Chemist	<scp>GridMol2</scp>.0: Implementation and application of linear‐scale quantum mechanics methods and molecular visualizat	10.1002/qua.26402	Q03-molecular
+267	2025	6	Bioinformatics	VTX: real-time high-performance molecular structure and dynamics visualization software	10.1093/bioinformatics/btaf295	Q03-molecular
+268	2019	6	The European Physical Journal Special To	Interactive visualization of biomolecules’ dynamic and complex properties	10.1140/epjst/e2019-800162-y	Q03-molecular
+269	2024	6	Proceedings of the ACM on Computer Graph	SimLOD: Simultaneous LOD Generation and Rendering for Point Clouds	10.1145/3651287	Q04-pointcloud
+270	2012	6	The international archives of the phot	POINT CLOUD VISUALIZATION IN AN OPEN SOURCE 3D GLOBE	10.5194/isprsarchives-xxxviii-5-w16-135-2011	Q04-pointcloud
+271	2016	6	Lecture notes in geoinformation and cart	Interactive and View-Dependent See-Through Lenses for Massive 3D Point Clouds	10.1007/978-3-319-25691-7_3	Q04-pointcloud
+272	2008	6		Real-Time Massive Model Rendering Synthesis Lectures on Computer Graphics and Animation		Q06-lod-scivis
+273	2017	6	IEEE Transactions on Visualization and C	Memory-Efficient On-the-Fly Voxelization and Rendering of Particle Data	10.1109/tvcg.2017.2656897	Q08-impostor
+274	1996	6	Eurographics	Doing It Right: Psychological Tests to Ensure the Quality of Scientific Visualization	10.1007/978-3-7091-7488-3_25	Q10-vr-scivis
+275	2022	5	Electronic Imaging	Data visualization of crime data using immersive virtual reality	10.2352/ei.2022.34.12.ervr-187	Q01-engine-scivis
+276	2015	5		Protein structure similarity based on multi-view images generated from 3D molecular visualization		Q03-molecular
+277	2012	5	Journal of Hunan University of Science &	WebGL based LiDAR point clouds visualization		Q04-pointcloud
+278	2017	5		Data Management and Visualization of Mobile Laser Scanning Point Cloud	10.13203/j.whugis20150386	Q04-pointcloud
+279	2013	5	International Journal of Image and Graph	AN IMPROVED VIEW FRUSTUM CULLING METHOD USING OCTREES FOR 3D REAL-TIME RENDERING	10.1142/s0219467813500095	Q07-culling
+280	2008	5		Interactive Rendering with LOD Control and Occlusion Culling Based on Polygon Hierarchies		Q07-culling
+281	2003	5	The Journal of Visualization and Compute	Time‐critical rendering algorithm with incorporation of LoD, visibility culling and object impostor	10.1002/vis.318	Q07-culling
+282	2001	5	Eurographics	Voxel Column Culling: Occlusion Culling for Large Terrain Models	10.1007/978-3-7091-6215-6_10	Q07-culling
+283	2001	5		Voxel Column Culling: Occlusion Culling for Large Terrain Models	10.2312/vissym/vissym01/085-094	Q07-culling
+284	2010	5		Interactive Image-Space Volume Visualization for Dynamic Particle Simulations		Q08-impostor
+285	2024	5	Frontiers in Marine Science	Dynamic typhoon visualization based on the integration of vector and scalar fields	10.3389/fmars.2024.1367702	Q08-impostor
+286	2002	5		A hardware-assisted hybrid rendering technique for interactive volume visualization	10.5555/584110.584131	Q11-massive-outofcore
+287	2025	4	Nucleic Acids Research	MolViewSpec: a Mol* extension for describing and sharing molecular visualizations	10.1093/nar/gkaf370	Q03-molecular
+288	2022	4	The Computer Journal	Interactive Visualization of Large Point Clouds Using an Autotuning Multiresolution Out-Of-Core Strategy	10.1093/comjnl/bxac179	Q04-pointcloud
+289	2016	4	Computer-Aided Design	Out-of-core real-time haptic interaction on very large models	10.1016/j.cad.2016.04.002	Q04-pointcloud
+290	2001	4		Visualization challenges for a new cyber-pharmaceutical computing paradigm	10.5555/502125.502127	Q06-lod-scivis
+291	2008	4	Scholarly Commons (University of the Pac	Time-Critical Distributed Visualization with Fault Tolerance		Q06-lod-scivis
+292	2011	4	Graphics Interface	Approximative occlusion culling using the hull tree		Q07-culling
+293	2020	4	arXiv (Cornell University)	Fast Differentiable Raycasting for Neural Rendering using Sphere-based Representations		Q08-impostor
+294	2012	4	Ultramicroscopy	Interactive visualization of APT data at full fidelity	10.1016/j.ultramic.2012.12.006	Q08-impostor
+295	2010	4	Purdue e-Pubs (Purdue University System)	Full CUDA Implementation Of GPGPU Recursive Ray-Tracing		Q08-impostor
+296	2023	4	arXiv (Cornell University)	Minimizing the Motion-to-Photon-delay (MPD) in Virtual Reality Systems	10.48550/arxiv.2301.10408	Q10-vr-scivis
+297	1999	4	Computers & Graphics	Advances in volume graphics	10.1016/s0097-8493(98)00117-4	Q10-vr-scivis
+298	2012	4	International Journal of Computer Scienc	Error Analysis Of 3d Polygonal Model:A Survey	10.5121/ijcses.2012.3205	Q10-vr-scivis
+299	2000	4	Computing in Science & Engineering	Rapid prototyping of virtual environments	10.1109/5992.841798	Q10-vr-scivis
+300	2024	3	Applied and Computational Engineering	Advanced techniques and high-performance computing optimization for real-time rendering	10.54254/2755-2721/90/2024melb0061	Q02-engine-rendering-perf
+301	2011	3	Computer Animation and Virtual Worlds	Photorealistic real‐time rendering of spherical raindrops with hierarchical reflective and refractive maps	10.1002/cav.421	Q02-engine-rendering-perf
+302	2011	3	F1000Research	MURCIA: Fast parallel solvent accessible surface area calculation on GPUs and application to drug discovery and molecula	10.7490/f1000research.1089512.1	Q03-molecular
+303	2021	3	Computer Graphics Forum	Rendering Point Clouds with Compute Shaders and Vertex Order Optimization	10.1111/cgf.14345	Q04-pointcloud
+304	2023	3	arXiv (Cornell University)	GPU-Accelerated LOD Generation for Point Clouds	10.48550/arxiv.2302.14801	Q04-pointcloud
+305	2018	3	The international archives of the phot	MANAGEMENT OF LARGE INDOOR POINT CLOUDS: AN INITIAL EXPLORATION	10.5194/isprs-archives-xlii-4-365-2018	Q04-pointcloud
+306	2022	3	The international archives of the phot	COMPUTING ARBITRARILY LARGE MESHES WITH LEVEL-OF-DETAIL SUPPORT FOR CESIUM 3D TILES	10.5194/isprs-archives-xlviii-2-w1-2022-109-2022	Q04-pointcloud
+307	2023	3	IEEE Transactions on Visualization and C	Fast Compressed Segmentation Volumes for Scientific Visualization	10.1109/tvcg.2023.3326573	Q06-lod-scivis
+308	2000	3	Purdue e-Pubs (Purdue University System)	Multi-dimensional and multi-resolution geometric data-structures for scientific visualization		Q06-lod-scivis
+309	2005	3	Journal of Visual Languages & Computing	Distributed visibility culling technique for complex scene rendering	10.1016/j.jvlc.2005.03.002	Q07-culling
+310	2025	3	Advances in economics, business and mana	Rendering Optimization of Building Information Models Based on Occlusion Culling	10.2991/978-94-6463-656-7_35	Q07-culling
+311	2002	3		Fast and Simple Occlusion Culling		Q07-culling
+312	2016	3	High Performance Graphics	Adaptive sampling for on-the-fly ray casting of particle-based fluids	10.5555/2977336.2977353	Q08-impostor
+313	2013	3	Journal of Graphics Tools	Improved Ray Casting of Procedural Distance Bounds	10.1080/2165347x.2015.1033069	Q08-impostor
+314	2021	3	Apress eBooks	Path Tracing RBF Particle Volumes	10.1007/978-1-4842-7185-8_44	Q08-impostor
+315	2023	3	Ocean-Land-Atmosphere Research	A Visual Analytics Framework for Ocean Scalar Volume Data	10.34133/olar.0014	Q08-impostor
+316	2002	3	Medicine & Science in Sports & Exercise	Virtual Reality and Elite Athletes	10.1097/00005768-200205001-01736	Q10-vr-scivis
+317	2023	3	Cognitive Robotics	Scientific visualization for advanced deep-sea exploration equipment and underwater automatic manipulation	10.1016/j.cogr.2023.08.001	Q10-vr-scivis
+318	1995	3	Eurographics	Virtual molecules, rendering speed, and image quality	10.1007/978-3-7091-9433-1_7	Q10-vr-scivis
+319	2005	3	Acta Simulata Systematica Sinica	A High Performance Object-Oriented Scene-Graph System		Q10-vr-scivis
+320	2016	3	Computer Animation and Virtual Worlds	An efficient GPU out‐of‐core framework for interactive rendering of large‐scale CAD models	10.1002/cav.1704	Q11-massive-outofcore
+321	2023	2	The Visual Computer	LVDIF: a framework for real-time interaction with large volume data	10.1007/s00371-023-02976-x	Q01-engine-scivis
+322	2025	2	Journal of Computer Sciences Institute	Comparative analysis of the performance of Unity and Unreal Engine	10.35784/jcsi.7298	Q02-engine-rendering-perf
+323	2019	2	Journal of Korea Game Society	Rendering Performance Evaluation of 3D Games with Interior Mapping	10.7583/jkgs.2019.19.6.49	Q02-engine-rendering-perf
+324	2024	2	Proceedings of the ACM on Computer Graph	FaceFolds: Meshed Radiance Manifolds for Efficient Volumetric Rendering of Dynamic Faces	10.1145/3651304	Q02-engine-rendering-perf
+325	2019	2	Journal of Advanced Mechanical Design Sy	A study on the auralization system using flexible rendering for virtual reality-based acoustic simulation	10.1299/jamdsm.2019jamdsm0094	Q02-engine-rendering-perf
+326	2022	2	arXiv (Cornell University)	Analyzing Performance Issues of Virtual Reality Applications	10.48550/arxiv.2211.02013	Q02-engine-rendering-perf
+327	2022	2	Journal of Computer-Aided Design & Compu	Rendering of Oblique Photography Point Clouds Based on C/S Architecture	10.3724/sp.j.1089.2022.19192	Q04-pointcloud
+328	2013	2	Applied Mechanics and Materials	A New Organization and Indexing Method of Multibeam Point Cloud Data in 3D Marine GIS	10.4028/www.scientific.net/amm.405-408.3053	Q04-pointcloud
+329	2001	2		Generation and Applications of a Multi-Resolution BSP Tree		Q06-lod-scivis
+330	2010	2	DROPS (Schloss Dagstuhl – Leibniz Center	CSG Operations of Arbitrary Primitives with Interval Arithmetic and Real-Time Ray Casting	10.4230/dfu.sciviz.2010.78	Q08-impostor
+331	2008	2	Journal of Jilin University	Cloud simulation and real-time rendering for flight simulation		Q08-impostor
+332	2005	2	arXiv (Cornell University)	Tutorial introduction to Virtual Reality: What possibility are offered to our field?	10.48550/arxiv.physics/0512066	Q10-vr-scivis
+333	1996	2		A Classification Scheme for Rendering Algorithms on Parallel Computers	10.1007/978-1-4471-1011-8_5	Q10-vr-scivis
+334	2015	2	Multimedia Systems	Cluster rendering on large high-resolution multi-displays using X3DOM and HTML	10.1007/s00530-015-0495-0	Q10-vr-scivis
+335	1999	2	Chinese Journal of Computers	MESH SIMPLIFICATION BASED ON NORMALS		Q10-vr-scivis
+336	2021	1		High-performance interactive scientific visualization with DatoViz via the Vulkan low-level GPU API	10.22541/au.162129047.76547134/v1	Q01-engine-scivis|Q02-engine-rendering-perf
+337	2023	1	arXiv (Cornell University)	Project Elements: A computational entity-component-system in a scene-graph pythonic framework, for a neural, geometric c	10.48550/arxiv.2302.07691	Q01-engine-scivis
+338	2024	1	International Journal of Advanced Comput	Design and Implementation of Style-Transfer Operations in a Game Engine	10.14569/ijacsa.2024.01508123	Q02-engine-rendering-perf
+339	2024	1	Scientific Reports	Learning to predict perceptual visibility of rendering deterioration in computer games	10.1038/s41598-024-78254-0	Q02-engine-rendering-perf
+340	2025	1	Науковий вісник НЛТУ України	Analysis the efficiency of programming tools for 3D rendering in video game development	10.36930/40350317	Q02-engine-rendering-perf
+341	2020	1	Virtual Reality & Intelligent Hardware	Two-phase real-time rendering method for realistic water refraction	10.1016/j.vrih.2019.12.005	Q02-engine-rendering-perf
+342	2025	1	Proceedings of the ACM on Computer Graph	Aokana: A GPU-Driven Voxel Rendering Framework for Open World Games	10.1145/3728299	Q02-engine-rendering-perf
+343	2021	1	arXiv (Cornell University)	Towards Large-Scale Rendering of Simulated Crops for Synthetic Ground\n Truth Generation on Modular Supercomputers	10.48550/arxiv.2110.14946	Q02-engine-rendering-perf
+344	2024	1	Journal of Digital Art Engineering and M	Synthetic Image Generation Using 3D Rendering Software and Object Detection Research : Focused on Pine Wilt Disease	10.29056/jdaem.2024.03.05	Q02-engine-rendering-perf
+345	2026	1	Zenodo (CERN European Organization for N	ChemView: A Browser-Based Molecular Visualization Tool	10.5281/zenodo.18685910	Q03-molecular
+346	2008	1	Journal of Nanoscience and Nanotechnolog	ProteinVista: A Fast Molecular Visualization System Using Microsoft Direct3D	10.1166/jnn.2008.ic78	Q03-molecular
+347	2014	1	Jisuanji gongcheng	In-core and Out-of-core Exchange Rendering Technique of Large-scale Point Cloud		Q04-pointcloud
+348	2025	1	IEEE Transactions on Visualization and C	Virtualized Point Cloud Rendering	10.1109/tvcg.2025.3562696	Q04-pointcloud
+349	2021	1	arXiv (Cornell University)	Rendering Point Clouds with Compute Shaders and Vertex Order\n Optimization	10.48550/arxiv.2104.07526	Q04-pointcloud
+350	2021	1	Eurographics	UnityPIC: Unity Point-Cloud Interactive Core	10.2312/pgv.20211044	Q04-pointcloud
+351	1997	1		Multiresolution modeling of curvilinear grids		Q06-lod-scivis
+352	2012	1	DOAJ (DOAJ: Directory of Open Access Jou	Automatic modeling and visual analysis of fluvial evolution in virtual environment	10.14042/j.cnki.32.1309.2012.02.003	Q06-lod-scivis
+353	2009	1		Real-Time Terrain Visualization with Hierarchical Structure		Q06-lod-scivis
+354	2009	1		Towards Scientific Applications for Interactive Ray Casting		Q08-impostor
+355	2012	1		An Interactive Concave Volume Clipping Method Based on GPU Ray Casting with Boolean Operation		Q08-impostor
+356	2020	1		Augmenting Image Warping-Based Remote Volume Rendering with Ray Tracing	10.36227/techrxiv.12568583	Q08-impostor
+357	2014	1	Advanced materials research	3D Cloud Simulation Technology in Flight Visual System	10.4028/www.scientific.net/amr.909.418	Q08-impostor
+358	2012	1	Jisuanji gongcheng	Simulation of Earth Atmosphere and 3D Volumetric Clouds Based on Graphics Processing Unit		Q08-impostor
+359	2019	1		Bridging Scientific Visualization and Unreal VR	10.1201/b21598-9	Q10-vr-scivis
+360	2003	1	Acta Simulata Systematica Sinica	Immersive Scientific Visualization with Realistic Geometry		Q10-vr-scivis
+361	2007	1		Poster: Analysis of Performance in Precise 3D Curve Input Tasks in Virtual Reality		Q10-vr-scivis
+362	2011	1	IGI Global eBooks	3D Interaction with Scientific Data Through Virtual Reality and Tangible Interfacing	10.4018/978-1-59904-777-5.ch007	Q10-vr-scivis
+363	2025	1	Research Square	A Comprehensive Evaluation Framework for Virtual Reality Applications in Biological Data Visualization: Metrics, Validat	10.21203/rs.3.rs-7132029/v1	Q10-vr-scivis
+364	2005	1	Jisuanji yingyong yanjiu	OpenGL-based Realistic Image Rendering Technique and Its Application		Q10-vr-scivis
+365	2011	1	International Journal of Advancements in	Design of a Multi-PC Parallel Rendering Architecture Based on Fast Ethernet	10.4156/ijact.vol3.issue11.34	Q10-vr-scivis
+366	2025	0	University of New Hampshire Scholars Rep	Focal Engine: Filling a Gap Between Game Engines and Big-Data Scientific Visualization Packages		Q01-engine-scivis
+367	2026	0	arXiv (Cornell University)	UnrealVis: A Testing Laboratory of Optimization Techniques in Unreal Engine for Scientific Visualization	10.48550/arxiv.2604.02980	Q01-engine-scivis|Q06-lod-scivis
+368	2026	0	arXiv (Cornell University)	UnrealVis: A Testing Laboratory of Optimization Techniques in Unreal Engine for Scientific Visualization		Q01-engine-scivis|Q06-lod-scivis
+369	2017	0	arXiv (Cornell University)	Virtual Astronaut for Scientific Visualization - A Prototype for Santa Maria Crater on Mars	10.48550/arxiv.1711.02629	Q01-engine-scivis
+370	2025	0	Applied Sciences	Moving Towards Large-Scale Particle Based Fluid Simulation in Unity 3D	10.3390/app15179706	Q01-engine-scivis
+371	2025	0	Advances in transdisciplinary engineerin	Efficient Real-Time Rendering and Optimization Using DirectX12 for Unreal Engine Graphics	10.3233/atde250803	Q02-engine-rendering-perf
+372	2022	0	DOAJ (DOAJ: Directory of Open Access Jou	Ray Tracing Checkerboard Rendering in Molecular Visualization	10.11896/jsjkx.210900126	Q03-molecular
+373	1998	0	ISTI Open Portal	Scientific Visualization based on Simplicial Complexes		Q06-lod-scivis
+374	2005	0		Importance-driven algorithms for scientific visualization		Q06-lod-scivis
+375	2023	0	arXiv (Cornell University)	Fast Compressed Segmentation Volumes for Scientific Visualization	10.48550/arxiv.2308.16619	Q06-lod-scivis
+376	2011	0		Data triage and visual analytics for scientific visualization		Q06-lod-scivis
+377	2005	0		Scientific visualization and data mining for massive scientific datasets		Q06-lod-scivis
+378	2025	0	arXiv (Cornell University)	3D Gaussian Particle Approximation of VDB Datasets: A Study for Scientific Visualization	10.48550/arxiv.2504.04857	Q06-lod-scivis
+379	2023	0	IEEE Computer Graphics and Applications	2022 IEEE Scientific Visualization Contest Winner: Multifield Analysis of Vorticity-Driven Lateral Spread in Wildfire En	10.1109/mcg.2023.3310298	Q06-lod-scivis
+380	2026	0	IEEE Computer Graphics and Applications	2025 IEEE Scientific Visualization Contest Winner: A Comprehensive Visual Exploration Tool for Multivariate Multi-Object	10.1109/mcg.2026.3678413	Q06-lod-scivis
+381	1998	0	ACM SIGBIO Newsletter	Recursive, object-oriented structures for molecular modeling	10.1145/294700.294701	Q06-lod-scivis
+382	2001	0	International Journal of Image and Graph	AN EFFICIENT AND SIMPLE QUAD EDGE CONVERSION OF POLYGONAL MAINFOLD OBJECTS	10.1142/s0219467801000165	Q06-lod-scivis
+383	2009	0	대한토목학회논문집 D	실시간 시각화를 위한 계측 구조 구축 기법 개발		Q06-lod-scivis
+384	2026	0	The Scientific Issues of Ternopil Volody	СИНЕРГІЯ ШТУЧНОГО ІНТЕЛЕКТУ ТА МАТЕРІАЛОЗНАВСТВА ПРИ СТВОРЕННІ ЗОБРАЖЕНЬ НАНОАРТ: ПЕРСПЕКТИВИ, ПРОБЛЕМИ ТА МОЖЛИВОСТІ		Q06-lod-scivis
+385	2003	0	ISTI Open Portal	Distributed oriented massive data management: progressive algorithms and data structures		Q06-lod-scivis
+386	2003	0		The Design & Implement of Resampling in Ray Casting Algorithm		Q08-impostor
+387	2012	0	Computer Technology and Development	Research of 3D Clouds Visualization Based on Volume Rendering		Q08-impostor
+388	2020	0	arXiv (Cornell University)	Augmenting Image Warping-Based Remote Volume Rendering with Ray Tracing	10.48550/arxiv.2006.14726	Q08-impostor
+389	2020	0		Augmenting Image Warping-Based Remote Volume Rendering with Ray Tracing	10.36227/techrxiv.12568583.v1	Q08-impostor
+390	2012	0	Computer Technology and Development	Three-Dimensional Flame Real-Time Rendering Based on Physical Model		Q08-impostor
+391	2025	0	arXiv (Cornell University)	SaLF: Sparse Local Fields for Multi-Sensor Rendering in Real-Time	10.48550/arxiv.2507.18713	Q08-impostor
+392	2026	0	Computer Animation and Virtual Worlds	Visualization and Evaluation of Biological Network Applications in Virtual Reality Environments	10.1002/cav.70170	Q10-vr-scivis
+393	2026	0		IMMERSIVE MEDIA SYNTHESIS AND VISUALIZATION INAUGMENTED AND VIRTUAL REALITY : ARCHITECTURES, METHODS, AND APPLICATIONS	10.58532/nbennurftivb1c6	Q10-vr-scivis
+394	2011	0	IGI Global eBooks	3D Interaction with Scientific Data Through Virtual Reality and Tangible Interfacing	10.4018/9781599047775.ch007	Q10-vr-scivis

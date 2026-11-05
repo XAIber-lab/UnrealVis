@@ -1,0 +1,6411 @@
+{
+ "meta": {
+  "retrieved": "2026-08-10",
+  "source": "OpenAlex",
+  "from_date": "1990-01-01",
+  "top_k_per_query": 40,
+  "queries": {
+   "Q01-engine-scivis": "(\"game engine\" OR \"game engines\" OR \"unreal engine\" OR \"unity3d\") AND \"scientific visualization\"",
+   "Q02-engine-rendering-perf": "(\"game engine\" OR \"unreal engine\") AND rendering AND performance",
+   "Q03-molecular": "\"molecular visualization\" AND (rendering OR GPU OR performance)",
+   "Q04-pointcloud": "\"point cloud\" AND rendering AND (\"level of detail\" OR culling OR \"out-of-core\")",
+   "Q05-volume": "\"volume rendering\" AND (\"empty space skipping\" OR acceleration OR \"ray casting\")",
+   "Q06-lod-scivis": "\"level of detail\" AND (\"scientific visualization\" OR \"large-scale visualization\")",
+   "Q07-culling": "(\"occlusion culling\" OR \"frustum culling\" OR \"visibility culling\") AND rendering",
+   "Q08-impostor": "(impostor OR impostors OR raycasting OR \"ray-casting\") AND (sphere OR spheres OR quadric OR particle) AND rendering",
+   "Q09-materials-tomography": "(\"micro-CT\" OR tomography OR microstructure) AND visualization AND (rendering OR interactive)",
+   "Q10-vr-scivis": "\"virtual reality\" AND \"scientific visualization\" AND (performance OR rendering)",
+   "Q11-massive-outofcore": "(\"out-of-core\" OR \"massive model\" OR \"large-scale\") AND rendering AND visualization AND interactive"
+  },
+  "hits_per_query": {
+   "Q01-engine-scivis": {
+    "total_hits": 12,
+    "kept": 12
+   },
+   "Q02-engine-rendering-perf": {
+    "total_hits": 171,
+    "kept": 40
+   },
+   "Q03-molecular": {
+    "total_hits": 124,
+    "kept": 40
+   },
+   "Q04-pointcloud": {
+    "total_hits": 87,
+    "kept": 40
+   },
+   "Q05-volume": {
+    "total_hits": 540,
+    "kept": 40
+   },
+   "Q06-lod-scivis": {
+    "total_hits": 34,
+    "kept": 34
+   },
+   "Q07-culling": {
+    "total_hits": 264,
+    "kept": 40
+   },
+   "Q08-impostor": {
+    "total_hits": 51,
+    "kept": 40
+   },
+   "Q09-materials-tomography": {
+    "total_hits": 2033,
+    "kept": 40
+   },
+   "Q10-vr-scivis": {
+    "total_hits": 63,
+    "kept": 40
+   },
+   "Q11-massive-outofcore": {
+    "total_hits": 290,
+    "kept": 40
+   }
+  },
+  "n_candidates_dedup": 394
+ },
+ "stats": {
+  "candidates": 394,
+  "included": 133,
+  "excluded": {
+   "EC1": 110,
+   "EC2": 81,
+   "EC3": 50,
+   "EC4": 20
+  },
+  "per_row": {
+   "IMPOSTOR": 17,
+   "ENGINE": 15,
+   "LOD": 16,
+   "SURVEY": 8,
+   "ESS": 5,
+   "INST": 7,
+   "POINTBUDGET": 26,
+   "OCCL": 20,
+   "STREAM": 13,
+   "TEXSTREAM": 2,
+   "FRUSTUM": 2,
+   "FIDELITY": 1,
+   "IMPORTANCE": 1
+  }
+ },
+ "records": [
+  {
+   "openalex": "https://openalex.org/W153460014",
+   "doi": "10.1021/acs.jctc.8b00529",
+   "title": "Tinker 8: Software Tools for Molecular Design",
+   "year": 2018,
+   "type": "article",
+   "venue": "Journal of Chemical Theory and Computation",
+   "cited_by": 1250,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 1,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2064140868",
+   "doi": "10.1016/j.jsb.2006.06.010",
+   "title": "Visualizing density maps with UCSF Chimera",
+   "year": 2006,
+   "type": "article",
+   "venue": "Journal of Structural Biology",
+   "cited_by": 939,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 2,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2000642633",
+   "doi": "10.1016/j.preteyeres.2007.07.005",
+   "title": "State-of-the-art retinal optical coherence tomography",
+   "year": 2007,
+   "type": "article",
+   "venue": "Progress in Retinal and Eye Research",
+   "cited_by": 906,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 3,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2945172910",
+   "doi": "10.1093/nar/gkz397",
+   "title": "HawkDock: a web server to predict and analyze the protein–protein complex based on computational docking and MM/GBSA",
+   "year": 2019,
+   "type": "article",
+   "venue": "Nucleic Acids Research",
+   "cited_by": 658,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 4,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2398736067",
+   "doi": "10.12694/scpe.v11i3.654",
+   "title": "Programming Massively Parallel Processors. A Hands-on Approach",
+   "year": 2010,
+   "type": "article",
+   "venue": "Scalable Computing Practice and Experience",
+   "cited_by": 657,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 5,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2069249829",
+   "doi": "10.1016/j.ophtha.2005.05.023",
+   "title": "Three-dimensional Retinal Imaging with High-Speed Ultrahigh-Resolution Optical Coherence Tomography",
+   "year": 2005,
+   "type": "article",
+   "venue": "Ophthalmology",
+   "cited_by": 641,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 6,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1968110820",
+   "doi": "10.1016/j.survophthal.2012.12.001",
+   "title": "Optical coherence tomography: Imaging of the choroid and beyond",
+   "year": 2013,
+   "type": "article",
+   "venue": "Survey of Ophthalmology",
+   "cited_by": 494,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 7,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2154069299",
+   "doi": "10.1109/tvcg.2006.115",
+   "title": "Ambient Occlusion and Edge Cueing for Enhancing Real Time Molecular Visualization",
+   "year": 2006,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 410,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 8,
+   "decision": "include",
+   "reason": "IC",
+   "row": "IMPOSTOR"
+  },
+  {
+   "openalex": "https://openalex.org/W2605380321",
+   "doi": "10.1093/gigascience/gix027",
+   "title": "Laboratory x-ray micro-computed tomography: a user guideline for biological samples",
+   "year": 2017,
+   "type": "article",
+   "venue": "GigaScience",
+   "cited_by": 373,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 9,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2118027260",
+   "doi": "10.1109/42.491415",
+   "title": "An automatic registration method for frameless stereotaxy, image guided surgery, and enhanced reality visualization",
+   "year": 1996,
+   "type": "article",
+   "venue": "IEEE Transactions on Medical Imaging",
+   "cited_by": 319,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 10,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2080993455",
+   "doi": "10.1371/journal.pone.0057990",
+   "title": "Game On, Science - How Video Game Technology May Help Biologists Tackle Visualization Challenges",
+   "year": 2013,
+   "type": "article",
+   "venue": "PLoS ONE",
+   "cited_by": 305,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 11,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ENGINE"
+  },
+  {
+   "openalex": "https://openalex.org/W1964397330",
+   "doi": "10.1002/ase.76",
+   "title": "Web‐based interactive 3D visualization as a tool for improved anatomy learning",
+   "year": 2009,
+   "type": "article",
+   "venue": "Anatomical Sciences Education",
+   "cited_by": 297,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 12,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2067516368",
+   "doi": "10.1038/nature09686",
+   "title": "Nanoscale chemical tomography of buried organic–inorganic interfaces in the chiton tooth",
+   "year": 2011,
+   "type": "article",
+   "venue": "Nature",
+   "cited_by": 283,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 13,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2099404391",
+   "doi": "",
+   "title": "Large Scale Terrain Visualization Using The Restricted Quadtree Triangulation",
+   "year": 1998,
+   "type": "article",
+   "venue": "",
+   "cited_by": 268,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 14,
+   "decision": "include",
+   "reason": "IC",
+   "row": "LOD"
+  },
+  {
+   "openalex": "https://openalex.org/W2156956485",
+   "doi": "10.1177/0363546508319896",
+   "title": "Anterior Cruciate Ligament Insertions on the Tibia and Femur and Their Relationships to Critical Bony Landmarks Using High-Resolution Volume-Rendering Computed Tomography",
+   "year": 2008,
+   "type": "article",
+   "venue": "The American Journal of Sports Medicine",
+   "cited_by": 263,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 15,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2150851531",
+   "doi": "",
+   "title": "Dynamic View-Dependent Simplification for Polygonal Models",
+   "year": 1996,
+   "type": "article",
+   "venue": "",
+   "cited_by": 259,
+   "found_by": [
+    "Q06-lod-scivis",
+    "Q10-vr-scivis"
+   ],
+   "n": 16,
+   "decision": "include",
+   "reason": "IC",
+   "row": "LOD"
+  },
+  {
+   "openalex": "https://openalex.org/W1992363158",
+   "doi": "10.1109/mcg.2004.1318815",
+   "title": "Detailed 3D reconstruction of large-scale heritage sites with integrated techniques",
+   "year": 2004,
+   "type": "article",
+   "venue": "IEEE Computer Graphics and Applications",
+   "cited_by": 245,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 17,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2039569400",
+   "doi": "10.1126/science.1086957",
+   "title": "Untangling Desmosomal Knots with Electron Tomography",
+   "year": 2003,
+   "type": "article",
+   "venue": "Science",
+   "cited_by": 237,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 18,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2163831005",
+   "doi": "10.1109/2945.597799",
+   "title": "Adaptive real-time level-of-detail based rendering for polygonal models",
+   "year": 1997,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 229,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 19,
+   "decision": "include",
+   "reason": "IC",
+   "row": "LOD"
+  },
+  {
+   "openalex": "https://openalex.org/W1538258919",
+   "doi": "10.1002/0471250953.bi0507s24",
+   "title": "Using VMD: An Introductory Tutorial",
+   "year": 2008,
+   "type": "article",
+   "venue": "Current Protocols in Bioinformatics",
+   "cited_by": 216,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 20,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2912798476",
+   "doi": "10.1126/scirobotics.aaw0863",
+   "title": "AADS: Augmented autonomous driving simulation using data-driven algorithms",
+   "year": 2019,
+   "type": "article",
+   "venue": "Science Robotics",
+   "cited_by": 214,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 21,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2050408409",
+   "doi": "10.1046/j.1365-2591.2001.00413.x",
+   "title": "A methodology for quantitative evaluation of root canal instrumentation using microcomputed tomography",
+   "year": 2001,
+   "type": "article",
+   "venue": "International Endodontic Journal",
+   "cited_by": 200,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 22,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2146700138",
+   "doi": "10.1093/jxb/erp386",
+   "title": "The X-factor: visualizing undisturbed root architecture in soils using X-ray computed tomography",
+   "year": 2010,
+   "type": "article",
+   "venue": "Journal of Experimental Botany",
+   "cited_by": 196,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 23,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2144617447",
+   "doi": "10.1073/pnas.1206325109",
+   "title": "Direct three-dimensional visualization of membrane disruption by amyloid fibrils",
+   "year": 2012,
+   "type": "article",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "cited_by": 194,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 24,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2092767817",
+   "doi": "10.1145/1073204.1073299",
+   "title": "Coupling water and smoke to thin deformable and rigid shells",
+   "year": 2005,
+   "type": "article",
+   "venue": "ACM Transactions on Graphics",
+   "cited_by": 186,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 25,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2031369959",
+   "doi": "10.1111/1467-8659.00500",
+   "title": "Real-Time Cloud Rendering",
+   "year": 2001,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 185,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 26,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2519546352",
+   "doi": "10.1007/s13244-016-0518-1",
+   "title": "Cinematic rendering – an alternative to volume rendering for 3D computed tomography imaging",
+   "year": 2016,
+   "type": "article",
+   "venue": "Insights into Imaging",
+   "cited_by": 184,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 27,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1536620394",
+   "doi": "",
+   "title": "A software system for interactive and quantitative visualization of multidimensional biomedical images.",
+   "year": 1991,
+   "type": "article",
+   "venue": "PubMed",
+   "cited_by": 181,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 28,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2749556515",
+   "doi": "10.15252/embr.201744261",
+   "title": "Visualization of cytosolic ribosomes on the surface of mitochondria by electron cryo‐tomography",
+   "year": 2017,
+   "type": "article",
+   "venue": "EMBO Reports",
+   "cited_by": 178,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 29,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4306630453",
+   "doi": "10.1002/pro.4472",
+   "title": "<scp>ArtiaX</scp> : An electron tomography toolbox for the interactive handling of s <scp>ub‐tomograms</scp> in <scp>UCSF ChimeraX</scp>",
+   "year": 2022,
+   "type": "article",
+   "venue": "Protein Science",
+   "cited_by": 176,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 30,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2153648842",
+   "doi": "10.5555/236226.236229",
+   "title": "Direct volume rendering with shading via three-dimensional textures",
+   "year": 1996,
+   "type": "article",
+   "venue": "",
+   "cited_by": 173,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 31,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2025364449",
+   "doi": "10.1007/bf01902627",
+   "title": "3D visualization of tomographic volume data using the generalized voxel model",
+   "year": 1990,
+   "type": "article",
+   "venue": "The Visual Computer",
+   "cited_by": 169,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 32,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1968003055",
+   "doi": "10.1007/s00371-007-0163-2",
+   "title": "Survey of semi-regular multiresolution models for interactive terrain rendering",
+   "year": 2007,
+   "type": "article",
+   "venue": "The Visual Computer",
+   "cited_by": 169,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 33,
+   "decision": "include",
+   "reason": "IC",
+   "row": "SURVEY"
+  },
+  {
+   "openalex": "https://openalex.org/W2769375465",
+   "doi": "10.1145/3130800.31310887",
+   "title": "Avatar digitization from a single image for real-time rendering",
+   "year": 2017,
+   "type": "article",
+   "venue": "ACM Transactions on Graphics",
+   "cited_by": 166,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 34,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1975899001",
+   "doi": "10.1007/s00371-008-0261-9",
+   "title": "A single-pass GPU ray casting framework for interactive out-of-core rendering of massive volumetric datasets",
+   "year": 2008,
+   "type": "article",
+   "venue": "The Visual Computer",
+   "cited_by": 151,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 35,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ESS"
+  },
+  {
+   "openalex": "https://openalex.org/W2143608338",
+   "doi": "10.1105/tpc.106.043042",
+   "title": "Visualizing Plant Development and Gene Expression in Three Dimensions Using Optical Projection Tomography",
+   "year": 2006,
+   "type": "article",
+   "venue": "The Plant Cell",
+   "cited_by": 147,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 36,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2234413609",
+   "doi": "10.26496/bjz.2014.63",
+   "title": "Soft tissue discrimination with contrast agents using micro-CT scanning",
+   "year": 2020,
+   "type": "article",
+   "venue": "Belgian journal of zoology",
+   "cited_by": 146,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 37,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2097853442",
+   "doi": "10.1161/01.hyp.31.1.440",
+   "title": "Three-Dimensional Microcomputed Tomography of Renal Vasculature in Rats",
+   "year": 1998,
+   "type": "article",
+   "venue": "Hypertension",
+   "cited_by": 133,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 38,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1984809712",
+   "doi": "10.1109/tvcg.2012.163",
+   "title": "Studying the Effects of Stereo, Head Tracking, and Field of Regard on a Small-Scale Spatial Judgment Task",
+   "year": 2012,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 133,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 39,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2009492417",
+   "doi": "10.5555/1921427.1921437",
+   "title": "Interactive SPH simulation and rendering on the GPU",
+   "year": 2010,
+   "type": "article",
+   "venue": "Open MIND",
+   "cited_by": 132,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 40,
+   "decision": "include",
+   "reason": "IC",
+   "row": "INST"
+  },
+  {
+   "openalex": "https://openalex.org/W2057729288",
+   "doi": "10.1007/s11001-005-0267-x",
+   "title": "Frontiers in Seafloor Mapping and Visualization",
+   "year": 2006,
+   "type": "article",
+   "venue": "Marine Geophysical Research",
+   "cited_by": 129,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 41,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1967729954",
+   "doi": "10.1109/38.252557",
+   "title": "Visualization of 3D ultrasound data",
+   "year": 1993,
+   "type": "article",
+   "venue": "IEEE Computer Graphics and Applications",
+   "cited_by": 127,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 42,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4408034572",
+   "doi": "10.3390/educsci15030303",
+   "title": "Virtual Reality, Augmented Reality, and Mixed Reality in Experiential Learning: Transforming Educational Paradigms",
+   "year": 2025,
+   "type": "article",
+   "venue": "Education Sciences",
+   "cited_by": 126,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 43,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2118237022",
+   "doi": "",
+   "title": "Cube-4 -- A Scalable Architecture for Real-Time Volume Rendering",
+   "year": 1996,
+   "type": "article",
+   "venue": "",
+   "cited_by": 118,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 44,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2507322297",
+   "doi": "10.1038/srep31689",
+   "title": "Live volumetric (4D) visualization and guidance of in vivo human ophthalmic surgery with intraoperative optical coherence tomography",
+   "year": 2016,
+   "type": "article",
+   "venue": "Scientific Reports",
+   "cited_by": 114,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 45,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2036047060",
+   "doi": "10.1007/s00345-012-0879-0",
+   "title": "Touchless gesture user interface for interactive image visualization in urological surgery",
+   "year": 2012,
+   "type": "article",
+   "venue": "World Journal of Urology",
+   "cited_by": 113,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 46,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3048388100",
+   "doi": "10.1145/3386569.3392376",
+   "title": "Neural supersampling for real-time rendering",
+   "year": 2020,
+   "type": "article",
+   "venue": "ACM Transactions on Graphics",
+   "cited_by": 109,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 47,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4250955658",
+   "doi": "10.1145/127719.122758",
+   "title": "A coherent projection approach for direct volume rendering",
+   "year": 1991,
+   "type": "article",
+   "venue": "ACM SIGGRAPH Computer Graphics",
+   "cited_by": 109,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 48,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2019748321",
+   "doi": "10.1016/s0901-5027(05)80872-0",
+   "title": "Advances in interactive craniofacial surgery planning by 3D simulation and visualization",
+   "year": 1995,
+   "type": "article",
+   "venue": "International Journal of Oral and Maxillofacial Surgery",
+   "cited_by": 108,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 49,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2145824320",
+   "doi": "10.1111/cgf.12605",
+   "title": "State‐of‐the‐Art in GPU‐Based Large‐Scale Volume Visualization",
+   "year": 2015,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 103,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 50,
+   "decision": "include",
+   "reason": "IC",
+   "row": "SURVEY"
+  },
+  {
+   "openalex": "https://openalex.org/W2582117893",
+   "doi": "10.1109/tvcg.2017.2657178",
+   "title": "MR360: Mixed Reality Rendering for 360° Panoramic Videos",
+   "year": 2017,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 101,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 51,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1977985650",
+   "doi": "10.1016/j.cag.2004.08.010",
+   "title": "Layered point clouds: a simple and efficient multiresolution structure for distributing and rendering gigantic point-sampled models",
+   "year": 2004,
+   "type": "article",
+   "venue": "Computers & Graphics",
+   "cited_by": 100,
+   "found_by": [
+    "Q04-pointcloud",
+    "Q07-culling"
+   ],
+   "n": 52,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W2096622545",
+   "doi": "10.5555/370049.370397",
+   "title": "Using High-Speed WANs and Network Data Caches to Enable Remote and Distributed Visualization",
+   "year": 2000,
+   "type": "article",
+   "venue": "University of North Texas Digital Library (University of North Texas)",
+   "cited_by": 97,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 53,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2152508418",
+   "doi": "10.2312/egwr/egwr01/151-162",
+   "title": "Interactive Sampling and Rendering for Complex and Procedural Geometry",
+   "year": 2001,
+   "type": "article",
+   "venue": "",
+   "cited_by": 95,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 54,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2766540679",
+   "doi": "10.1109/tvcg.2018.2816059",
+   "title": "A Generative Model for Volume Rendering",
+   "year": 2018,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 94,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 55,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2171678508",
+   "doi": "10.1109/2945.965350",
+   "title": "Efficient conservative visibility culling using the prioritized-layered projection algorithm",
+   "year": 2001,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 92,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 56,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W2157871561",
+   "doi": "10.1109/tvcg.2006.42",
+   "title": "CAVE and fishtank virtual-reality displays: a qualitative and quantitative comparison",
+   "year": 2006,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 91,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 57,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2073437653",
+   "doi": "10.1039/b5rp90005k",
+   "title": "Molecular visualization in chemistry education: the role of multidisciplinary collaboration",
+   "year": 2005,
+   "type": "article",
+   "venue": "Chemistry Education Research and Practice",
+   "cited_by": 89,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 58,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2997211793",
+   "doi": "10.1145/882262.882321",
+   "title": "Sequential point trees",
+   "year": 2003,
+   "type": "article",
+   "venue": "ACM Transactions on Graphics",
+   "cited_by": 87,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 59,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W2157144208",
+   "doi": "10.1109/tvcg.2009.164",
+   "title": "Mapping High-Fidelity Volume Rendering for Medical Imaging to CPU, GPU and Many-Core Architectures",
+   "year": 2009,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 83,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 60,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1851970134",
+   "doi": "10.1016/j.ophtha.2015.07.025",
+   "title": "Volume-Rendering Optical Coherence Tomography Angiography of Macular Telangiectasia Type 2",
+   "year": 2015,
+   "type": "article",
+   "venue": "Ophthalmology",
+   "cited_by": 82,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 61,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2168247174",
+   "doi": "10.1109/tvcg.2006.146",
+   "title": "Full Body Virtual Autopsies using a State-of-the-art Volume Rendering Pipeline",
+   "year": 2006,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 80,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 62,
+   "decision": "include",
+   "reason": "IC",
+   "row": "STREAM"
+  },
+  {
+   "openalex": "https://openalex.org/W2946953768",
+   "doi": "10.1001/jamasurg.2019.1168",
+   "title": "Comparison of Cinematic Rendering and Computed Tomography for Speed and Comprehension of Surgical Anatomy",
+   "year": 2019,
+   "type": "article",
+   "venue": "JAMA Surgery",
+   "cited_by": 78,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 63,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2060864182",
+   "doi": "10.1016/s0097-8493(99)00090-4",
+   "title": "OpenGL-assisted occlusion culling for large polygonal models",
+   "year": 1999,
+   "type": "article",
+   "venue": "Computers & Graphics",
+   "cited_by": 77,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 64,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W2125367789",
+   "doi": "10.1016/j.cag.2003.10.018",
+   "title": "Advanced techniques for high-quality multi-resolution volume rendering",
+   "year": 2004,
+   "type": "article",
+   "venue": "Computers & Graphics",
+   "cited_by": 76,
+   "found_by": [
+    "Q05-volume",
+    "Q07-culling"
+   ],
+   "n": 65,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1978073473",
+   "doi": "10.5555/951087.951122",
+   "title": "Differential volume rendering: a fast volume visualization technique for flow animation",
+   "year": 1994,
+   "type": "article",
+   "venue": "",
+   "cited_by": 72,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 66,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2006279769",
+   "doi": "10.1364/oe.21.021811",
+   "title": "Occlusion culling for computer generated hologram based on ray-wavefront conversion",
+   "year": 2013,
+   "type": "article",
+   "venue": "Optics Express",
+   "cited_by": 71,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 67,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1611652647",
+   "doi": "10.1016/j.cag.2008.01.010",
+   "title": "Processing and interactive editing of huge point clouds from 3D scanners",
+   "year": 2008,
+   "type": "article",
+   "venue": "Computers & Graphics",
+   "cited_by": 67,
+   "found_by": [
+    "Q04-pointcloud",
+    "Q11-massive-outofcore"
+   ],
+   "n": 68,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W2030099369",
+   "doi": "",
+   "title": "High-Quality Lighting and Efficient Pre-Integration for Volume Rendering",
+   "year": 2004,
+   "type": "article",
+   "venue": "eScholarship (California Digital Library)",
+   "cited_by": 67,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 69,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1907091025",
+   "doi": "10.1111/j.1469-7580.2011.01398.x",
+   "title": "Visualization of 3D osteon morphology by synchrotron radiation micro‐CT",
+   "year": 2011,
+   "type": "article",
+   "venue": "Journal of Anatomy",
+   "cited_by": 67,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 70,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2063681736",
+   "doi": "10.1007/s00371-012-0675-2",
+   "title": "An efficient multi-resolution framework for high quality interactive rendering of massive point clouds using multi-way kd-trees",
+   "year": 2012,
+   "type": "article",
+   "venue": "The Visual Computer",
+   "cited_by": 66,
+   "found_by": [
+    "Q04-pointcloud",
+    "Q11-massive-outofcore"
+   ],
+   "n": 71,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W2145793666",
+   "doi": "10.2214/ajr.11.6910",
+   "title": "Breast Ultrasound Tomography Versus MRI for Clinical Display of Anatomy and Tumor Rendering: Preliminary Results",
+   "year": 2011,
+   "type": "article",
+   "venue": "American Journal of Roentgenology",
+   "cited_by": 65,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 72,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W111468195",
+   "doi": "",
+   "title": "Iterative x-ray/ct registration using accelerated volume rendering",
+   "year": 2001,
+   "type": "article",
+   "venue": "",
+   "cited_by": 63,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 73,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2126364917",
+   "doi": "10.1002/jcc.21861",
+   "title": "GPU‐accelerated atom and dynamic bond visualization using hyperballs: A unified algorithm for balls, sticks, and hyperboloids",
+   "year": 2011,
+   "type": "article",
+   "venue": "Journal of Computational Chemistry",
+   "cited_by": 62,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 74,
+   "decision": "include",
+   "reason": "IC",
+   "row": "IMPOSTOR"
+  },
+  {
+   "openalex": "https://openalex.org/W3009572007",
+   "doi": "10.1021/acs.jchemed.9b00690",
+   "title": "Interactive 3D Visualization of Chemical Structure Diagrams Embedded in Text to Aid Spatial Learning Process of Students",
+   "year": 2020,
+   "type": "article",
+   "venue": "Journal of Chemical Education",
+   "cited_by": 62,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 75,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2113227050",
+   "doi": "10.1111/1467-8659.00442",
+   "title": "Integrating Occlusion Culling and Levels of Detail through Hardly‐Visible Sets",
+   "year": 2000,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 62,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 76,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W31507230",
+   "doi": "",
+   "title": "Overview of Quadtree-based Terrain Triangulation and Visualization",
+   "year": 2002,
+   "type": "article",
+   "venue": "",
+   "cited_by": 62,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 77,
+   "decision": "include",
+   "reason": "IC",
+   "row": "LOD"
+  },
+  {
+   "openalex": "https://openalex.org/W2034845925",
+   "doi": "10.1016/j.compenvurbsys.2013.07.004",
+   "title": "Concepts and techniques for integration, analysis and visualization of massive 3D point clouds",
+   "year": 2013,
+   "type": "article",
+   "venue": "Computers Environment and Urban Systems",
+   "cited_by": 61,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 78,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W1973388168",
+   "doi": "10.1016/j.matchar.2004.10.002",
+   "title": "Visualization of three-dimensional microstructures",
+   "year": 2004,
+   "type": "article",
+   "venue": "Materials Characterization",
+   "cited_by": 61,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 79,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1993716293",
+   "doi": "10.1109/tvcg.2015.2391858",
+   "title": "WAVE: Interactive Wave-based Sound Propagation for Virtual Environments",
+   "year": 2015,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 60,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 80,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1606623211",
+   "doi": "10.1109/pvg.2003.10002",
+   "title": "Visibility-based prefetching for interactive out-of-core rendering",
+   "year": 2003,
+   "type": "article",
+   "venue": "",
+   "cited_by": 60,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 81,
+   "decision": "include",
+   "reason": "IC",
+   "row": "STREAM"
+  },
+  {
+   "openalex": "https://openalex.org/W2125404364",
+   "doi": "10.1111/j.1467-8659.2008.01132.x",
+   "title": "GPU‐based Fast Ray Casting for a Large Number of Metaballs",
+   "year": 2008,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 59,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 82,
+   "decision": "include",
+   "reason": "IC",
+   "row": "IMPOSTOR"
+  },
+  {
+   "openalex": "https://openalex.org/W1993679992",
+   "doi": "10.1093/glycob/cwu133",
+   "title": "Three-dimensional representations of complex carbohydrates and polysaccharides--SweetUnityMol: A video game-based computer graphic software",
+   "year": 2014,
+   "type": "article",
+   "venue": "Glycobiology",
+   "cited_by": 56,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 83,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ENGINE"
+  },
+  {
+   "openalex": "https://openalex.org/W2509986776",
+   "doi": "10.1002/bmb.20991",
+   "title": "An expanded framework for biomolecular visualization in the classroom: Learning goals and competencies",
+   "year": 2016,
+   "type": "article",
+   "venue": "Biochemistry and Molecular Biology Education",
+   "cited_by": 55,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 84,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2103085691",
+   "doi": "10.1109/tvcg.2005.64",
+   "title": "Quick-VDR: Out-of-Core View-Dependent Rendering of Gigantic Models",
+   "year": 2005,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 54,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 85,
+   "decision": "include",
+   "reason": "IC",
+   "row": "STREAM"
+  },
+  {
+   "openalex": "https://openalex.org/W2100247557",
+   "doi": "10.1109/tvcg.2011.214",
+   "title": "Interactive Multiscale Tensor Reconstruction for Multiresolution Volume Visualization",
+   "year": 2011,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 54,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 86,
+   "decision": "include",
+   "reason": "IC",
+   "row": "STREAM"
+  },
+  {
+   "openalex": "https://openalex.org/W2107487516",
+   "doi": "10.1111/1467-8659.1020129",
+   "title": "Inverse Displacement Mapping",
+   "year": 1991,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 53,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 87,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2072774976",
+   "doi": "10.1016/s0010-4825(01)00034-8",
+   "title": "Multi-generational analysis and visualization of the vascular tree in 3D micro-CT images",
+   "year": 2002,
+   "type": "article",
+   "venue": "Computers in Biology and Medicine",
+   "cited_by": 52,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 88,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2423751324",
+   "doi": "10.1002/bmb.20987",
+   "title": "PyMOL mControl: Manipulating molecular visualization with mobile devices",
+   "year": 2016,
+   "type": "article",
+   "venue": "Biochemistry and Molecular Biology Education",
+   "cited_by": 51,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 89,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1982338804",
+   "doi": "10.1016/0010-4655(95)00045-h",
+   "title": "MDScope — a visual computing environment for structural biology",
+   "year": 1995,
+   "type": "article",
+   "venue": "Computer Physics Communications",
+   "cited_by": 51,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 90,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1969625450",
+   "doi": "10.1111/cgf.12102",
+   "title": "TAMRESH – Tensor Approximation Multiresolution Hierarchy for Interactive Volume Visualization",
+   "year": 2013,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 50,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 91,
+   "decision": "include",
+   "reason": "IC",
+   "row": "STREAM"
+  },
+  {
+   "openalex": "https://openalex.org/W4231501294",
+   "doi": "10.1109/mcg.2004.1297007",
+   "title": "Detailed 3D reconstruction of large-scale heritage sites with integrated techniques",
+   "year": 2004,
+   "type": "article",
+   "venue": "IEEE Computer Graphics and Applications",
+   "cited_by": 50,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 92,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3209814846",
+   "doi": "10.1007/s42979-021-00855-7",
+   "title": "Colour Calibration of a Head Mounted Display for Colour Vision Research Using Virtual Reality",
+   "year": 2021,
+   "type": "article",
+   "venue": "SN Computer Science",
+   "cited_by": 49,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 93,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2170968305",
+   "doi": "10.5555/601671.601730",
+   "title": "Integrating occlusion culling with view-dependent rendering",
+   "year": 2001,
+   "type": "article",
+   "venue": "",
+   "cited_by": 49,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 94,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W2122337603",
+   "doi": "10.1109/tvcg.2009.142",
+   "title": "Exploring the Millennium Run - Scalable Rendering of Large-Scale Cosmological Datasets",
+   "year": 2009,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 49,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 95,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2550563743",
+   "doi": "10.1016/j.cageo.2016.11.008",
+   "title": "ParaView visualization of Abaqus output on the mechanical deformation of complex microstructures",
+   "year": 2016,
+   "type": "article",
+   "venue": "Computers & Geosciences",
+   "cited_by": 49,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 96,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2104489707",
+   "doi": "10.1518/001872098779591403",
+   "title": "Frame of Reference Effects on Scientific Visualization Subtasks",
+   "year": 1998,
+   "type": "article",
+   "venue": "Human Factors The Journal of the Human Factors and Ergonomics Society",
+   "cited_by": 48,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 97,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1517583163",
+   "doi": "10.5555/2386388.2386406",
+   "title": "Instant points: fast rendering of unprocessed point clouds",
+   "year": 2006,
+   "type": "article",
+   "venue": "",
+   "cited_by": 47,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 98,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W2752101027",
+   "doi": "10.1109/tvcg.2017.2744238",
+   "title": "<i>SparseLeap</i>: Efficient Empty Space Skipping for Large-Scale Volume Rendering",
+   "year": 2017,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 47,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 99,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ESS"
+  },
+  {
+   "openalex": "https://openalex.org/W2110072667",
+   "doi": "10.1109/tvcg.2011.198",
+   "title": "Extinction-Based Shading and Illumination in GPU Volume Ray-Casting",
+   "year": 2011,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 47,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 100,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1976651297",
+   "doi": "10.5555/244979.245004",
+   "title": "Fast perspective volume rendering with splatting by utilizing a ray-driven approach",
+   "year": 1996,
+   "type": "article",
+   "venue": "IEEE Visualization",
+   "cited_by": 47,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 101,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2140856831",
+   "doi": "",
+   "title": "Fourier Volume Rendering on the GPU Using a Split-Stream-FFT",
+   "year": 2004,
+   "type": "article",
+   "venue": "Vision Modeling and Visualization",
+   "cited_by": 47,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 102,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1560789313",
+   "doi": "10.1007/978-3-642-60607-6_20",
+   "title": "A Formal Approach to Multiresolution Hypersurface Modeling",
+   "year": 1997,
+   "type": "book-chapter",
+   "venue": "",
+   "cited_by": 47,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 103,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1532081290",
+   "doi": "",
+   "title": "Effective occlusion culling for the interactive display of arbitrary models",
+   "year": 1998,
+   "type": "article",
+   "venue": "",
+   "cited_by": 47,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 104,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W2740009797",
+   "doi": "10.12691/wjce-5-4-4",
+   "title": "Avogadro Program for Chemistry Education: To What Extent can Molecular Visualization and Three-dimensional Simulations Enhance Meaningful Chemistry Learning?",
+   "year": 2017,
+   "type": "article",
+   "venue": "World journal of chemical education",
+   "cited_by": 46,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 105,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2155151793",
+   "doi": "10.5555/266989.267115",
+   "title": "Interactive volume rendering for virtual colonoscopy",
+   "year": 1997,
+   "type": "article",
+   "venue": "IEEE Visualization",
+   "cited_by": 46,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 106,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2093301923",
+   "doi": "10.1111/j.1467-8659.2012.03128.x",
+   "title": "Interactive Rendering of Materials and Biological Structures on Atomic and Nanoscopic Scale",
+   "year": 2012,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 46,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 107,
+   "decision": "include",
+   "reason": "IC",
+   "row": "IMPOSTOR"
+  },
+  {
+   "openalex": "https://openalex.org/W2004300598",
+   "doi": "10.1016/j.cag.2011.01.004",
+   "title": "Out-of-core selection and editing of huge point clouds",
+   "year": 2011,
+   "type": "article",
+   "venue": "Computers & Graphics",
+   "cited_by": 45,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 108,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W1949393069",
+   "doi": "10.1111/cgf.12197",
+   "title": "Atomistic Visualization of Mesoscopic Whole‐Cell Simulations Using Ray‐Casted Instancing",
+   "year": 2013,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 43,
+   "found_by": [
+    "Q03-molecular",
+    "Q08-impostor"
+   ],
+   "n": 109,
+   "decision": "include",
+   "reason": "IC",
+   "row": "IMPOSTOR"
+  },
+  {
+   "openalex": "https://openalex.org/W2160950563",
+   "doi": "10.1109/tmi.2002.803088",
+   "title": "Volume rendering of segmented image objects",
+   "year": 2002,
+   "type": "article",
+   "venue": "IEEE Transactions on Medical Imaging",
+   "cited_by": 43,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 110,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2096048786",
+   "doi": "10.5555/602099.602130",
+   "title": "A new object-order ray-casting algorithm",
+   "year": 2002,
+   "type": "article",
+   "venue": "IEEE Visualization",
+   "cited_by": 43,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 111,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1968334774",
+   "doi": "10.1093/bib/bbq089",
+   "title": "GPU-powered tools boost molecular visualization",
+   "year": 2011,
+   "type": "article",
+   "venue": "Briefings in Bioinformatics",
+   "cited_by": 42,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 112,
+   "decision": "include",
+   "reason": "IC",
+   "row": "SURVEY"
+  },
+  {
+   "openalex": "https://openalex.org/W2853199411",
+   "doi": "10.1167/tvst.7.4.2",
+   "title": "High-Performance Virtual Reality Volume Rendering of Original Optical Coherence Tomography Point-Cloud Data Enhanced With Real-Time Ray Casting",
+   "year": 2018,
+   "type": "article",
+   "venue": "Translational Vision Science & Technology",
+   "cited_by": 42,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 113,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2103652205",
+   "doi": "10.1109/tvcg.2009.204",
+   "title": "Volume Ray Casting with Peak Finding and Differential Sampling",
+   "year": 2009,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 42,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 114,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3130429510",
+   "doi": "10.1590/1807-3107bor-2021.vol35.0024",
+   "title": "Cone-beam computed tomography cinematic rendering: clinical, teaching and research applications",
+   "year": 2021,
+   "type": "article",
+   "venue": "Brazilian Oral Research",
+   "cited_by": 42,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 115,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2121976441",
+   "doi": "10.1109/tvcg.2008.186",
+   "title": "Volume MLS Ray Casting",
+   "year": 2008,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 41,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 116,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4311993031",
+   "doi": "10.1364/prj.474158",
+   "title": "High-speed rendering pipeline for polygon-based holograms",
+   "year": 2022,
+   "type": "article",
+   "venue": "Photonics Research",
+   "cited_by": 41,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 117,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2083930129",
+   "doi": "10.1080/13658810500390794",
+   "title": "Dynamic simplification and visualization of large maps",
+   "year": 2006,
+   "type": "article",
+   "venue": "International Journal of Geographical Information Systems",
+   "cited_by": 41,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 118,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3015948001",
+   "doi": "10.1016/j.isprsjprs.2020.03.007",
+   "title": "Interactive dense point clouds in a game engine",
+   "year": 2020,
+   "type": "article",
+   "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+   "cited_by": 39,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 119,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ENGINE"
+  },
+  {
+   "openalex": "https://openalex.org/W2131038462",
+   "doi": "10.1109/2945.764874",
+   "title": "Adaptive projection operators in multiresolution scientific visualization",
+   "year": 1999,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 39,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 120,
+   "decision": "include",
+   "reason": "IC",
+   "row": "LOD"
+  },
+  {
+   "openalex": "https://openalex.org/W2150285592",
+   "doi": "10.1148/radiographics.20.2.g00mc11547",
+   "title": "Virtual Labyrinthoscopy: Visualization of the Inner Ear with Interactive Direct Volume Rendering",
+   "year": 2000,
+   "type": "article",
+   "venue": "Radiographics",
+   "cited_by": 39,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 121,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1991082990",
+   "doi": "10.1016/j.pepi.2007.02.013",
+   "title": "Scientific visualization of geophysical simulation data by the CAVE VR system with volume rendering",
+   "year": 2007,
+   "type": "article",
+   "venue": "Physics of The Earth and Planetary Interiors",
+   "cited_by": 38,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 122,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4404525393",
+   "doi": "10.1145/3687762",
+   "title": "LetsGo: Large-Scale Garage Modeling and Rendering via LiDAR-Assisted Gaussian Primitives",
+   "year": 2024,
+   "type": "article",
+   "venue": "ACM Transactions on Graphics",
+   "cited_by": 37,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 123,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1586936721",
+   "doi": "10.2312/egwr/egsr04/185-195",
+   "title": "An Efficient Hybrid Shadow Rendering Algorithm",
+   "year": 2004,
+   "type": "article",
+   "venue": "",
+   "cited_by": 37,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 124,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W199172271",
+   "doi": "",
+   "title": "Volume Rendering for Computational Fluid Dynamics: Initial Results",
+   "year": 1991,
+   "type": "article",
+   "venue": "",
+   "cited_by": 36,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 125,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2115352014",
+   "doi": "10.1109/titb.2006.875669",
+   "title": "Real-Time Volume Rendering Visualization of Dual-Modality PET/CT Images With Interactive Fuzzy Thresholding Segmentation",
+   "year": 2007,
+   "type": "article",
+   "venue": "IEEE Transactions on Information Technology in Biomedicine",
+   "cited_by": 36,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 126,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2016573881",
+   "doi": "10.1109/2945.764866",
+   "title": "Dynamic scene occlusion culling",
+   "year": 1999,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 35,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 127,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W2019346180",
+   "doi": "10.1016/j.cag.2006.11.012",
+   "title": "Deferred blending: Image composition for single-pass point rendering",
+   "year": 2007,
+   "type": "article",
+   "venue": "Computers & Graphics",
+   "cited_by": 34,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 128,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2664338322",
+   "doi": "10.1007/s41651-017-0004-4",
+   "title": "GPU-Accelerated Rendering Methods to Visually Analyze Large-Scale Disaster Simulation Data",
+   "year": 2017,
+   "type": "article",
+   "venue": "Journal of Geovisualization and Spatial Analysis",
+   "cited_by": 34,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 129,
+   "decision": "include",
+   "reason": "IC",
+   "row": "INST"
+  },
+  {
+   "openalex": "https://openalex.org/W1854590789",
+   "doi": "10.1111/cgf.12349",
+   "title": "Continuous Levels‐of‐Detail and Visual Abstraction for Seamless Molecular Visualization",
+   "year": 2014,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 33,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 130,
+   "decision": "include",
+   "reason": "IC",
+   "row": "LOD"
+  },
+  {
+   "openalex": "https://openalex.org/W2092083125",
+   "doi": "10.1148/radiographics.21.6.g01nv241561",
+   "title": "Local and Remote Visualization Techniques for Interactive Direct Volume Rendering in Neuroradiology",
+   "year": 2001,
+   "type": "article",
+   "venue": "Radiographics",
+   "cited_by": 33,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 131,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1500777653",
+   "doi": "",
+   "title": "Understanding multimodal deixis with gaze and gesture in conversational interfaces",
+   "year": 2011,
+   "type": "article",
+   "venue": "",
+   "cited_by": 33,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 132,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3080230202",
+   "doi": "10.1007/s11042-020-08863-0",
+   "title": "Interactive WebVR visualization for online fire evacuation training",
+   "year": 2020,
+   "type": "article",
+   "venue": "Multimedia Tools and Applications",
+   "cited_by": 33,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 133,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W86177293",
+   "doi": "10.1007/978-3-319-12181-9_14",
+   "title": "Out-of-Core Visualization of Classified 3D Point Clouds",
+   "year": 2014,
+   "type": "book-chapter",
+   "venue": "Lecture notes in geoinformation and cartography",
+   "cited_by": 32,
+   "found_by": [
+    "Q04-pointcloud",
+    "Q11-massive-outofcore"
+   ],
+   "n": 134,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W2890964348",
+   "doi": "10.1016/j.jmb.2018.09.004",
+   "title": "Multiscale Molecular Visualization",
+   "year": 2018,
+   "type": "article",
+   "venue": "Journal of Molecular Biology",
+   "cited_by": 31,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 135,
+   "decision": "include",
+   "reason": "IC",
+   "row": "SURVEY"
+  },
+  {
+   "openalex": "https://openalex.org/W2913362569",
+   "doi": "10.48550/arxiv.1902.01084",
+   "title": "Paracosm: A Language and Tool for Testing Autonomous Driving Systems",
+   "year": 2019,
+   "type": "preprint",
+   "venue": "arXiv (Cornell University)",
+   "cited_by": 30,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 136,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2004160697",
+   "doi": "10.1093/bioinformatics/btg104",
+   "title": "FPV: fast protein visualization using Java 3DTM",
+   "year": 2003,
+   "type": "article",
+   "venue": "Bioinformatics",
+   "cited_by": 30,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 137,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1528639852",
+   "doi": "10.1111/j.1467-9671.2012.01362.x",
+   "title": "Out‐of‐Core<scp>GPU</scp>‐based Change Detection in Massive 3<scp>D</scp>Point Clouds",
+   "year": 2012,
+   "type": "article",
+   "venue": "Transactions in GIS",
+   "cited_by": 30,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 138,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2157681398",
+   "doi": "10.1109/mcg.2004.1274066",
+   "title": "Feature article - dPVS: an occlusion culling system for massive dynamic environments",
+   "year": 2004,
+   "type": "article",
+   "venue": "IEEE Computer Graphics and Applications",
+   "cited_by": 30,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 139,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W2083076841",
+   "doi": "10.1016/j.micron.2010.03.010",
+   "title": "Interactive 3D volume rendering in biomedical publications",
+   "year": 2010,
+   "type": "article",
+   "venue": "Micron",
+   "cited_by": 30,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 140,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2065076743",
+   "doi": "10.1016/s0097-8493(99)00033-3",
+   "title": "An interactive visualization and navigation tool for medical volume data",
+   "year": 1999,
+   "type": "article",
+   "venue": "Computers & Graphics",
+   "cited_by": 30,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 141,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2056901100",
+   "doi": "10.1186/1472-6807-9-19",
+   "title": "ProteinShader: illustrative rendering of macromolecules",
+   "year": 2009,
+   "type": "article",
+   "venue": "BMC Structural Biology",
+   "cited_by": 29,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 142,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2042956219",
+   "doi": "10.1039/c3fd00124e",
+   "title": "Density based visualization for molecular simulation",
+   "year": 2014,
+   "type": "article",
+   "venue": "Faraday Discussions",
+   "cited_by": 29,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 143,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2332779444",
+   "doi": "10.1016/j.cag.2016.03.005",
+   "title": "Single-picture reconstruction and rendering of trees for plausible vegetation synthesis",
+   "year": 2016,
+   "type": "article",
+   "venue": "Computers & Graphics",
+   "cited_by": 29,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 144,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1990145455",
+   "doi": "10.1109/38.391493",
+   "title": "Volume rendering of pool fire data",
+   "year": 1995,
+   "type": "article",
+   "venue": "IEEE Computer Graphics and Applications",
+   "cited_by": 29,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 145,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2090746914",
+   "doi": "10.1109/38.865874",
+   "title": "Visualizing visualizations. User interfaces for managing and exploring scientific visualization data",
+   "year": 2000,
+   "type": "article",
+   "venue": "IEEE Computer Graphics and Applications",
+   "cited_by": 29,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 146,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2461082808",
+   "doi": "10.5194/isprs-annals-iii-5-73-2016",
+   "title": "SEE-THROUGH IMAGING OF LASER-SCANNED 3D CULTURAL HERITAGE OBJECTS BASED ON STOCHASTIC RENDERING OF LARGE-SCALE POINT CLOUDS",
+   "year": 2016,
+   "type": "article",
+   "venue": "ISPRS annals of the photogrammetry, remote sensing and spatial information sciences",
+   "cited_by": 28,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 147,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W4296826847",
+   "doi": "10.3389/fmolb.2022.990846",
+   "title": "Stmol: A component for building interactive molecular visualizations within streamlit web-applications",
+   "year": 2022,
+   "type": "article",
+   "venue": "Frontiers in Molecular Biosciences",
+   "cited_by": 27,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 148,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2105109486",
+   "doi": "10.5555/244979.245000",
+   "title": "Fast stereo volume rendering",
+   "year": 1996,
+   "type": "article",
+   "venue": "IEEE Visualization",
+   "cited_by": 27,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 149,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1539604522",
+   "doi": "10.1023/a:1021175220384",
+   "title": "Occlusion Culling Algorithms: A Comprehensive Survey",
+   "year": 2002,
+   "type": "article",
+   "venue": "Journal of Intelligent & Robotic Systems",
+   "cited_by": 27,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 150,
+   "decision": "include",
+   "reason": "IC",
+   "row": "SURVEY"
+  },
+  {
+   "openalex": "https://openalex.org/W107200962",
+   "doi": "",
+   "title": "Real-Time Cloud Rendering for Games",
+   "year": 2002,
+   "type": "article",
+   "venue": "",
+   "cited_by": 27,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 151,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2905441667",
+   "doi": "10.1109/tvcg.2018.2864816",
+   "title": "Interactive Visualization of 3D Histopathology in Native Resolution",
+   "year": 2018,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 27,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 152,
+   "decision": "include",
+   "reason": "IC",
+   "row": "INST"
+  },
+  {
+   "openalex": "https://openalex.org/W2112594989",
+   "doi": "10.1111/j.1467-8659.2008.01120.x",
+   "title": "GPU Accelerated Direct Volume Rendering on an Interactive Light Field Display",
+   "year": 2008,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 26,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 153,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1966923097",
+   "doi": "10.1109/tvcg.2012.151",
+   "title": "Octree Rasterization: Accelerating High-Quality Out-of-Core GPU Volume Rendering",
+   "year": 2012,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 26,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 154,
+   "decision": "include",
+   "reason": "IC",
+   "row": "STREAM"
+  },
+  {
+   "openalex": "https://openalex.org/W2216183063",
+   "doi": "10.5615/neareastarch.77.3.0228",
+   "title": "Scientific Visualization, 3D Immersive Virtual Reality Environments, and Archaeology in Jordan and the Near East",
+   "year": 2014,
+   "type": "article",
+   "venue": "Near Eastern Archaeology",
+   "cited_by": 26,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 155,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4383503637",
+   "doi": "10.1109/tvcg.2023.3293121",
+   "title": "Interactive Volume Visualization via Multi-Resolution Hash Encoding Based Neural Representation",
+   "year": 2023,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 26,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 156,
+   "decision": "include",
+   "reason": "IC",
+   "row": "STREAM"
+  },
+  {
+   "openalex": "https://openalex.org/W3009566529",
+   "doi": "10.3390/ijgi9030159",
+   "title": "Think Spatially With Game Engine",
+   "year": 2020,
+   "type": "article",
+   "venue": "ISPRS International Journal of Geo-Information",
+   "cited_by": 25,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 157,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ENGINE"
+  },
+  {
+   "openalex": "https://openalex.org/W2089375079",
+   "doi": "10.1080/2151237x.2008.10129258",
+   "title": "Simple Empty-Space Removal for Interactive Volume Rendering",
+   "year": 2008,
+   "type": "article",
+   "venue": "Journal of Graphics Tools",
+   "cited_by": 25,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 158,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ESS"
+  },
+  {
+   "openalex": "https://openalex.org/W2340396372",
+   "doi": "10.1145/2897824.2925874",
+   "title": "Efficient GPU rendering of subdivision surfaces using adaptive quadtrees",
+   "year": 2016,
+   "type": "article",
+   "venue": "ACM Transactions on Graphics",
+   "cited_by": 24,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 159,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W135778093",
+   "doi": "",
+   "title": "Identifying Planes in Point-Clouds for Efficient Hybrid Rendering",
+   "year": 2005,
+   "type": "article",
+   "venue": "",
+   "cited_by": 24,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 160,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W2996975554",
+   "doi": "10.1109/2945.765328",
+   "title": "Adaptive projection operators in multiresolution scientific visualization",
+   "year": 1998,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 24,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 161,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2150218216",
+   "doi": "10.1111/cgf.12774",
+   "title": "A Survey of Real‐Time Crowd Rendering",
+   "year": 2015,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 24,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 162,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1984595605",
+   "doi": "10.5555/602099.602129",
+   "title": "Fast and reliable space leaping for interactive volume rendering",
+   "year": 2002,
+   "type": "article",
+   "venue": "IEEE Visualization",
+   "cited_by": 23,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 163,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ESS"
+  },
+  {
+   "openalex": "https://openalex.org/W2340412569",
+   "doi": "10.1111/joa.12475",
+   "title": "A method to quantify and visualize femoral head intraosseous arteries by micro‐CT",
+   "year": 2016,
+   "type": "article",
+   "venue": "Journal of Anatomy",
+   "cited_by": 23,
+   "found_by": [
+    "Q09-materials-tomography"
+   ],
+   "n": 164,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3035164836",
+   "doi": "10.1016/j.advengsoft.2020.102838",
+   "title": "Portable interactive visualization of large-scale simulations in geotechnical engineering using Unity3D",
+   "year": 2020,
+   "type": "article",
+   "venue": "Advances in Engineering Software",
+   "cited_by": 23,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 165,
+   "decision": "include",
+   "reason": "IC",
+   "row": "INST"
+  },
+  {
+   "openalex": "https://openalex.org/W1983366858",
+   "doi": "10.3389/fninf.2012.00011",
+   "title": "Visual Systems for Interactive Exploration and Mining of Large-Scale Neuroimaging Data Archives",
+   "year": 2012,
+   "type": "article",
+   "venue": "Frontiers in Neuroinformatics",
+   "cited_by": 23,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 166,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2531141000",
+   "doi": "10.1007/978-981-10-1962-3_5",
+   "title": "Game Engines for Urban Exploration: Bridging Science Narrative for Broader Participants",
+   "year": 2016,
+   "type": "book-chapter",
+   "venue": "Gaming media and social effects",
+   "cited_by": 22,
+   "found_by": [
+    "Q01-engine-scivis"
+   ],
+   "n": 167,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ENGINE"
+  },
+  {
+   "openalex": "https://openalex.org/W2465745391",
+   "doi": "10.1145/2897824.2925889",
+   "title": "Real-time rendering on a power budget",
+   "year": 2016,
+   "type": "article",
+   "venue": "ACM Transactions on Graphics",
+   "cited_by": 22,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 168,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2953379151",
+   "doi": "10.1016/j.gmod.2019.101036",
+   "title": "Concepts and techniques for web-based visualization and processing of massive 3D point clouds with semantics",
+   "year": 2019,
+   "type": "article",
+   "venue": "Graphical Models",
+   "cited_by": 22,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 169,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W1530850415",
+   "doi": "",
+   "title": "Interaction in Virtual Reality",
+   "year": 2001,
+   "type": "article",
+   "venue": "",
+   "cited_by": 22,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 170,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2026920836",
+   "doi": "10.1016/j.future.2007.03.006",
+   "title": "Interactive videostreaming visualization on grids",
+   "year": 2007,
+   "type": "article",
+   "venue": "Future Generation Computer Systems",
+   "cited_by": 22,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 171,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2482361190",
+   "doi": "10.1016/b978-0-12-384988-5.00001-2",
+   "title": "GPU-Accelerated Computation and Interactive Display of Molecular Orbitals",
+   "year": 2011,
+   "type": "book-chapter",
+   "venue": "Elsevier eBooks",
+   "cited_by": 21,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 172,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W58125256",
+   "doi": "10.1016/b978-012387582-2/50013-7",
+   "title": "Hardware-Accelerated Volume Rendering",
+   "year": 2005,
+   "type": "book-chapter",
+   "venue": "Elsevier eBooks",
+   "cited_by": 21,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 173,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2121287194",
+   "doi": "10.5555/951087.951096",
+   "title": "A distributed, parallel, interactive volume rendering package",
+   "year": 1994,
+   "type": "article",
+   "venue": "IEEE Visualization",
+   "cited_by": 21,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 174,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1533495888",
+   "doi": "",
+   "title": "Hierarchical levels of detail to accelerate the rendering of large static and dynamic polygonal environments",
+   "year": 2000,
+   "type": "article",
+   "venue": "",
+   "cited_by": 21,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 175,
+   "decision": "include",
+   "reason": "IC",
+   "row": "LOD"
+  },
+  {
+   "openalex": "https://openalex.org/W1967361776",
+   "doi": "10.1016/j.cag.2003.10.008",
+   "title": "Occlusion Culling in OpenSG PLUS",
+   "year": 2004,
+   "type": "article",
+   "venue": "Computers & Graphics",
+   "cited_by": 21,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 176,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W2127861276",
+   "doi": "",
+   "title": "Scalable Compression and Rendering of Textured Terrain Data",
+   "year": 2004,
+   "type": "article",
+   "venue": "ERef Bayreuth (University of Bayreuth)",
+   "cited_by": 21,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 177,
+   "decision": "include",
+   "reason": "IC",
+   "row": "TEXSTREAM"
+  },
+  {
+   "openalex": "https://openalex.org/W2916693424",
+   "doi": "10.1007/978-1-4842-4427-2_19",
+   "title": "Cinematic Rendering in UE4 with Real-Time Ray Tracing and Denoising",
+   "year": 2019,
+   "type": "book-chapter",
+   "venue": "Apress eBooks",
+   "cited_by": 20,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 178,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4220912546",
+   "doi": "10.3390/modelling3020014",
+   "title": "Improving Mobile Game Performance with Basic Optimization Techniques in Unity",
+   "year": 2022,
+   "type": "article",
+   "venue": "Modelling—International Open Access Journal of Modelling in Engineering Science",
+   "cited_by": 20,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 179,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4379507236",
+   "doi": "10.1002/cav.2154",
+   "title": "3D scanning digital models for virtual museums",
+   "year": 2023,
+   "type": "article",
+   "venue": "Computer Animation and Virtual Worlds",
+   "cited_by": 20,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 180,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2052951386",
+   "doi": "10.1002/bmb.2006.49403401012",
+   "title": "Screen capture on the fly: Combining molecular visualization and a tablet PC in the biochemistry lecture",
+   "year": 2006,
+   "type": "article",
+   "venue": "Biochemistry and Molecular Biology Education",
+   "cited_by": 20,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 181,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2095109164",
+   "doi": "10.2312/egt.20001035",
+   "title": "Volume Visualization and Volume Rendering Techniques",
+   "year": 2000,
+   "type": "article",
+   "venue": "",
+   "cited_by": 20,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 182,
+   "decision": "include",
+   "reason": "IC",
+   "row": "SURVEY"
+  },
+  {
+   "openalex": "https://openalex.org/W2158764709",
+   "doi": "10.1109/tvcg.2010.155",
+   "title": "Fast High-Quality Volume Ray Casting with Virtual Samplings",
+   "year": 2010,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 20,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 183,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2171111395",
+   "doi": "10.1111/cgf.12363",
+   "title": "RBF Volume Ray Casting on Multicore and Manycore CPUs",
+   "year": 2014,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 20,
+   "found_by": [
+    "Q05-volume",
+    "Q08-impostor"
+   ],
+   "n": 184,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2024283067",
+   "doi": "10.1111/1467-8659.00443",
+   "title": "Directional Discretized Occluders for Accelerated Occlusion Culling",
+   "year": 2000,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 20,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 185,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W1966454460",
+   "doi": "10.1007/s00371-006-0018-2",
+   "title": "Single-strips for fast interactive rendering",
+   "year": 2006,
+   "type": "article",
+   "venue": "The Visual Computer",
+   "cited_by": 20,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 186,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4238504085",
+   "doi": "10.5194/isprsannals-iii-5-73-2016",
+   "title": "SEE-THROUGH IMAGING OF LASER-SCANNED 3D CULTURAL HERITAGE OBJECTS BASED ON STOCHASTIC RENDERING OF LARGE-SCALE POINT CLOUDS",
+   "year": 2016,
+   "type": "article",
+   "venue": "ISPRS annals of the photogrammetry, remote sensing and spatial information sciences",
+   "cited_by": 20,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 187,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2902334490",
+   "doi": "10.1080/13658816.2018.1549734",
+   "title": "Supporting multi-resolution out-of-core rendering of massive LiDAR point clouds through non-redundant data structures",
+   "year": 2018,
+   "type": "article",
+   "venue": "International Journal of Geographical Information Systems",
+   "cited_by": 19,
+   "found_by": [
+    "Q04-pointcloud",
+    "Q11-massive-outofcore"
+   ],
+   "n": 188,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W2019765798",
+   "doi": "10.1016/s0097-8493(98)00070-3",
+   "title": "Boundary cell-based acceleration for volume ray casting",
+   "year": 1998,
+   "type": "article",
+   "venue": "Computers & Graphics",
+   "cited_by": 19,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 189,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ESS"
+  },
+  {
+   "openalex": "https://openalex.org/W1568775702",
+   "doi": "10.1109/vis.2003.10019",
+   "title": "Subjective Usefulness of CAVE and Fish Tank VR Display Systems for a Scientific Visualization Application",
+   "year": 2003,
+   "type": "article",
+   "venue": "",
+   "cited_by": 19,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 190,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2089981406",
+   "doi": "10.1007/s11227-008-0228-7",
+   "title": "A hierarchical component model for large parallel interactive applications",
+   "year": 2008,
+   "type": "article",
+   "venue": "The Journal of Supercomputing",
+   "cited_by": 19,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 191,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2737884257",
+   "doi": "10.1145/3072959.3073648",
+   "title": "Shader components",
+   "year": 2017,
+   "type": "article",
+   "venue": "ACM Transactions on Graphics",
+   "cited_by": 18,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 192,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2015951798",
+   "doi": "10.1145/2816795.2818104",
+   "title": "A system for rapid, automatic shader level-of-detail",
+   "year": 2015,
+   "type": "article",
+   "venue": "ACM Transactions on Graphics",
+   "cited_by": 18,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 193,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1969954768",
+   "doi": "10.1109/tvcg.2014.2346404",
+   "title": "Ligand Excluded Surface: A New Type of Molecular Surface",
+   "year": 2014,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 18,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 194,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3120615026",
+   "doi": "10.22329/jtl.v14i1.6234",
+   "title": "Teaching Biochemistry and Molecular Biology with Virtual Reality — Lesson Creation and Student Response",
+   "year": 2020,
+   "type": "article",
+   "venue": "Journal of Teaching and Learning",
+   "cited_by": 18,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 195,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2021770921",
+   "doi": "10.1111/j.1467-8659.1995.cgf143_0111.x",
+   "title": "Three Architectures for Volume Rendering",
+   "year": 1995,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 18,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 196,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2163836302",
+   "doi": "",
+   "title": "Parallel volume rendering of irregular grids",
+   "year": 1996,
+   "type": "article",
+   "venue": "",
+   "cited_by": 18,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 197,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2127193713",
+   "doi": "10.5555/602099.602162",
+   "title": "Horizon occlusion culling for real-time rendering of hierarchical terrains",
+   "year": 2002,
+   "type": "article",
+   "venue": "",
+   "cited_by": 18,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 198,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W2326629020",
+   "doi": "10.6062/jcis.2010.01.01.0023",
+   "title": "An Architeture with Automatic Load Balancing for Real-Time Simulation and Visualization Systems",
+   "year": 2010,
+   "type": "article",
+   "venue": "Journal of Computational Interdisciplinary Sciences",
+   "cited_by": 18,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 199,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4211214768",
+   "doi": "10.2200/s00131ed1v01y200807cgr007",
+   "title": "Real-Time Massive Model Rendering",
+   "year": 2008,
+   "type": "article",
+   "venue": "Synthesis lectures on computer graphics and animation",
+   "cited_by": 18,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 200,
+   "decision": "include",
+   "reason": "IC",
+   "row": "SURVEY"
+  },
+  {
+   "openalex": "https://openalex.org/W2545101337",
+   "doi": "10.5555/502125.502134",
+   "title": "Real-time out-of-core visualization of particle traces",
+   "year": 2001,
+   "type": "article",
+   "venue": "eScholarship (California Digital Library)",
+   "cited_by": 18,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 201,
+   "decision": "include",
+   "reason": "IC",
+   "row": "STREAM"
+  },
+  {
+   "openalex": "https://openalex.org/W2062756195",
+   "doi": "10.1007/s002140000225",
+   "title": "Identification of molecular reactive sites with an interactive volume rendering tool",
+   "year": 2001,
+   "type": "article",
+   "venue": "Theoretical Chemistry Accounts",
+   "cited_by": 17,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 202,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2069858170",
+   "doi": "10.1016/j.cag.2008.01.014",
+   "title": "Fast vector quantization for efficient rendering of compressed point-clouds",
+   "year": 2008,
+   "type": "article",
+   "venue": "Computers & Graphics",
+   "cited_by": 17,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 203,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W2112251789",
+   "doi": "10.5555/951087.951124",
+   "title": "Parallel performance measures for volume ray casting",
+   "year": 1994,
+   "type": "article",
+   "venue": "",
+   "cited_by": 17,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 204,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2164927428",
+   "doi": "10.1007/s11548-012-0783-5",
+   "title": "Fast reconstructed radiographs from octree-compressed volumetric data",
+   "year": 2012,
+   "type": "article",
+   "venue": "International Journal of Computer Assisted Radiology and Surgery",
+   "cited_by": 17,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 205,
+   "decision": "include",
+   "reason": "IC",
+   "row": "STREAM"
+  },
+  {
+   "openalex": "https://openalex.org/W1491827478",
+   "doi": "",
+   "title": "Proceedings of the IEEE 2001 symposium on parallel and large-data visualization and graphics",
+   "year": 2001,
+   "type": "article",
+   "venue": "",
+   "cited_by": 17,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 206,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3035444404",
+   "doi": "10.1109/access.2020.3001230",
+   "title": "3D Viewpoint Estimation Based on Aesthetics",
+   "year": 2020,
+   "type": "article",
+   "venue": "IEEE Access",
+   "cited_by": 17,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 207,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2913213323",
+   "doi": "10.1016/j.cageo.2019.01.018",
+   "title": "An efficient dynamic volume rendering for large-scale meteorological data in a virtual globe",
+   "year": 2019,
+   "type": "article",
+   "venue": "Computers & Geosciences",
+   "cited_by": 16,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 208,
+   "decision": "include",
+   "reason": "IC",
+   "row": "INST"
+  },
+  {
+   "openalex": "https://openalex.org/W4382469260",
+   "doi": "10.1111/cgf.14857",
+   "title": "State‐of‐the‐art in Large‐Scale Volume Visualization Beyond Structured Data",
+   "year": 2023,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 16,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 209,
+   "decision": "include",
+   "reason": "IC",
+   "row": "SURVEY"
+  },
+  {
+   "openalex": "https://openalex.org/W2154550906",
+   "doi": "10.7551/mitpress/9780262015332.003.0009",
+   "title": "Encoding Liveness: Performance and Real-Time Rendering in Machinima",
+   "year": 2011,
+   "type": "book-chapter",
+   "venue": "The MIT Press eBooks",
+   "cited_by": 15,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 210,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4322761164",
+   "doi": "10.1007/s10055-023-00766-3",
+   "title": "Rendering massive indoor point clouds in virtual reality",
+   "year": 2023,
+   "type": "article",
+   "venue": "Virtual Reality",
+   "cited_by": 15,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 211,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W2914053777",
+   "doi": "10.1109/tvcg.2019.2898742",
+   "title": "An Evaluation of Depth and Size Perception on a Spherical Fish Tank Virtual Reality Display",
+   "year": 2019,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 15,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 212,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4248663973",
+   "doi": "10.6062/jcis.2010.01.03.0023",
+   "title": "An Architeture with Automatic Load Balancing for Real-Time Simulation and Visualization Systems",
+   "year": 2010,
+   "type": "article",
+   "venue": "Journal of Computational Interdisciplinary Sciences",
+   "cited_by": 15,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 213,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2918999173",
+   "doi": "10.1109/tvcg.2019.2912752",
+   "title": "Interactive Visualization and On-Demand Processing of Large Volume Data: A Fully GPU-Based Out-of-Core Approach",
+   "year": 2019,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 15,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 214,
+   "decision": "include",
+   "reason": "IC",
+   "row": "STREAM"
+  },
+  {
+   "openalex": "https://openalex.org/W3031982504",
+   "doi": "10.1016/j.cageo.2020.104665",
+   "title": "HiVision: Rapid visualization of large-scale spatial vector data",
+   "year": 2020,
+   "type": "article",
+   "venue": "Computers & Geosciences",
+   "cited_by": 15,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 215,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4391131294",
+   "doi": "10.3390/app14030955",
+   "title": "Design of an Optical Physics Virtual Simulation System Based on Unreal Engine 5",
+   "year": 2024,
+   "type": "article",
+   "venue": "Applied Sciences",
+   "cited_by": 14,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 216,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ENGINE"
+  },
+  {
+   "openalex": "https://openalex.org/W119125638",
+   "doi": "",
+   "title": "Improved View Frustum Culling Technique for Real-Time Virtual Heritage Application",
+   "year": 2008,
+   "type": "article",
+   "venue": "",
+   "cited_by": 14,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 217,
+   "decision": "include",
+   "reason": "IC",
+   "row": "FRUSTUM"
+  },
+  {
+   "openalex": "https://openalex.org/W3034193661",
+   "doi": "10.1016/j.imu.2020.100375",
+   "title": "Automatic body segmentation for accelerated rendering of digitally reconstructed radiograph images",
+   "year": 2020,
+   "type": "article",
+   "venue": "Informatics in Medicine Unlocked",
+   "cited_by": 14,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 218,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4414089751",
+   "doi": "10.1016/j.autcon.2025.106509",
+   "title": "From comparison to integration: A workflow evaluation of 3D Gaussian splatting and LiDAR point cloud for modern architectural heritage",
+   "year": 2025,
+   "type": "article",
+   "venue": "Automation in Construction",
+   "cited_by": 13,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 219,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1538354154",
+   "doi": "10.20380/gi1997.10",
+   "title": "Multiresolution BSP trees applied to terrain, transparency, and general objects",
+   "year": 1997,
+   "type": "article",
+   "venue": "Canada Human-Computer Communications Society",
+   "cited_by": 13,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 220,
+   "decision": "include",
+   "reason": "IC",
+   "row": "LOD"
+  },
+  {
+   "openalex": "https://openalex.org/W101884687",
+   "doi": "",
+   "title": "A Parallel Splatting Algorithm With Occlusion Culling",
+   "year": 2000,
+   "type": "article",
+   "venue": "",
+   "cited_by": 13,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 221,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W2104345167",
+   "doi": "10.1109/tvcg.2010.61",
+   "title": "GPU-Based Ray-Casting of Spherical Functions Applied to High Angular Resolution Diffusion Imaging",
+   "year": 2010,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 13,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 222,
+   "decision": "include",
+   "reason": "IC",
+   "row": "IMPOSTOR"
+  },
+  {
+   "openalex": "https://openalex.org/W2184133317",
+   "doi": "10.4230/dfu.vol2.sciviz.2011.276",
+   "title": "Interactive Isocontouring of High-Order Surfaces",
+   "year": 2011,
+   "type": "book-chapter",
+   "venue": "DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)",
+   "cited_by": 13,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 223,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2763971005",
+   "doi": "10.1111/cgf.13304",
+   "title": "Interactive Large‐Scale Procedural Forest Construction and Visualization Based on Particle Flow Simulation",
+   "year": 2017,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 13,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 224,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2089332886",
+   "doi": "10.1111/j.1467-8659.2010.01757.x",
+   "title": "Visualization of Large‐Scale Urban Models through Multi‐Level Relief Impostors",
+   "year": 2010,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 13,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 225,
+   "decision": "include",
+   "reason": "IC",
+   "row": "IMPOSTOR"
+  },
+  {
+   "openalex": "https://openalex.org/W4385584161",
+   "doi": "10.1111/cgf.14877",
+   "title": "GPU‐Accelerated LOD Generation for Point Clouds",
+   "year": 2023,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 11,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 226,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W2896789951",
+   "doi": "10.1007/s10596-019-9816-2",
+   "title": "HexaShrink, an exact scalable framework for hexahedral meshes with attributes and discontinuities: multiresolution rendering and storage of geoscience models",
+   "year": 2019,
+   "type": "article",
+   "venue": "Computational Geosciences",
+   "cited_by": 11,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 227,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2053255208",
+   "doi": "10.1109/4434.656777",
+   "title": "Ray casting on shared-memory architectures: memory-hierarchy considerations in volume rendering",
+   "year": 1998,
+   "type": "article",
+   "venue": "IEEE Concurrency",
+   "cited_by": 11,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 228,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3203383150",
+   "doi": "10.1109/tvcg.2021.3114788",
+   "title": "Probabilistic Occlusion Culling using Confidence Maps for High-Quality Rendering of Large Particle Data",
+   "year": 2021,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 11,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 229,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W2403943719",
+   "doi": "10.1016/j.advengsoft.2016.05.006",
+   "title": "Efficient GPU out-of-core visualization of large-scale CAD models with voxel representations",
+   "year": 2016,
+   "type": "article",
+   "venue": "Advances in Engineering Software",
+   "cited_by": 11,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 230,
+   "decision": "include",
+   "reason": "IC",
+   "row": "STREAM"
+  },
+  {
+   "openalex": "https://openalex.org/W3135222938",
+   "doi": "10.3389/fmars.2021.619541",
+   "title": "Using Gaming Technology to Explore and Visualize Management Impacts on Marine Ecosystems",
+   "year": 2021,
+   "type": "article",
+   "venue": "Frontiers in Marine Science",
+   "cited_by": 10,
+   "found_by": [
+    "Q01-engine-scivis"
+   ],
+   "n": 231,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ENGINE"
+  },
+  {
+   "openalex": "https://openalex.org/W2158528799",
+   "doi": "10.14257/ijsh.2013.7.5.26",
+   "title": "FDS Simulation High Rise Building Model for Unity 3D Game Engine",
+   "year": 2013,
+   "type": "article",
+   "venue": "International Journal of Smart Home",
+   "cited_by": 10,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 232,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ENGINE"
+  },
+  {
+   "openalex": "https://openalex.org/W242663719",
+   "doi": "10.5012/bkcs.2004.25.10.1571",
+   "title": "Development of a Gesture-Based Molecular Visualization Tool Based on Virtual Reality for Molecular Docking",
+   "year": 2004,
+   "type": "article",
+   "venue": "Bulletin of the Korean Chemical Society",
+   "cited_by": 10,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 233,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4403154479",
+   "doi": "10.1016/j.cag.2024.104101",
+   "title": "An immersive labeling method for large point clouds",
+   "year": 2024,
+   "type": "article",
+   "venue": "Computers & Graphics",
+   "cited_by": 10,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 234,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2810744310",
+   "doi": "10.1007/978-3-319-72434-8_2",
+   "title": "Service-Oriented Processing and Analysis of Massive Point Clouds in Geoinformation Management",
+   "year": 2018,
+   "type": "book-chapter",
+   "venue": "Lecture notes in geoinformation and cartography",
+   "cited_by": 10,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 235,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2139152887",
+   "doi": "10.1016/j.cpc.2004.07.008",
+   "title": "Scalable and portable visualization of large atomistic datasets",
+   "year": 2004,
+   "type": "article",
+   "venue": "Computer Physics Communications",
+   "cited_by": 10,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 236,
+   "decision": "include",
+   "reason": "IC",
+   "row": "LOD"
+  },
+  {
+   "openalex": "https://openalex.org/W41969842",
+   "doi": "10.20380/gi1996.17",
+   "title": "Hierarchical Visibility Culling for Spline Models",
+   "year": 1996,
+   "type": "article",
+   "venue": "",
+   "cited_by": 10,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 237,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W2124391372",
+   "doi": "10.1007/s00371-004-0254-2",
+   "title": "Occlusion culling and z-fail for soft shadow volume algorithms",
+   "year": 2004,
+   "type": "article",
+   "venue": "The Visual Computer",
+   "cited_by": 10,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 238,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1998180971",
+   "doi": "10.1111/j.1467-8659.2009.01466.x",
+   "title": "Accelerating Volume Raycasting using Proxy Spheres",
+   "year": 2009,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 10,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 239,
+   "decision": "include",
+   "reason": "IC",
+   "row": "IMPOSTOR"
+  },
+  {
+   "openalex": "https://openalex.org/W1113499",
+   "doi": "",
+   "title": "Preliminary STAR TAP Tele-Immersion Experiments between Chicago and Singapore",
+   "year": 1998,
+   "type": "article",
+   "venue": "",
+   "cited_by": 10,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 240,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2002974294",
+   "doi": "10.1109/38.749121",
+   "title": "Large-scale mine visualization using VRML",
+   "year": 1999,
+   "type": "article",
+   "venue": "IEEE Computer Graphics and Applications",
+   "cited_by": 10,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 241,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4285251364",
+   "doi": "10.1109/access.2022.3187696",
+   "title": "E-Render: Enabling UHD-Quality Cloud Gaming Through Edge Rendering",
+   "year": 2022,
+   "type": "article",
+   "venue": "IEEE Access",
+   "cited_by": 9,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 242,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2155566607",
+   "doi": "10.1590/s0103-97332005000500018",
+   "title": "Development and applications of three-dimensional gamma ray tomography system using ray casting volume rendering techniques",
+   "year": 2005,
+   "type": "article",
+   "venue": "Brazilian Journal of Physics",
+   "cited_by": 9,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 243,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2041702631",
+   "doi": "10.5555/1921479.1921482",
+   "title": "Space-time hierarchical occlusion culling for micropolygon rendering with motion blur",
+   "year": 2010,
+   "type": "article",
+   "venue": "High Performance Graphics",
+   "cited_by": 9,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 244,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2158142242",
+   "doi": "10.1111/cgf.12135",
+   "title": "Interactive Ray Casting of Geodesic Grids",
+   "year": 2013,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 9,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 245,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3030713817",
+   "doi": "",
+   "title": "A Cloud Gaming Framework for Dynamic Graphical Rendering Towards Achieving Distributed Game Engines",
+   "year": 2020,
+   "type": "article",
+   "venue": "Lancaster EPrints (Lancaster University)",
+   "cited_by": 8,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 246,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2517800278",
+   "doi": "10.1016/j.jmgm.2016.09.002",
+   "title": "Volume-rendering on a 3D hyperwall: A molecular visualization platform for research, education and outreach",
+   "year": 2016,
+   "type": "article",
+   "venue": "Journal of Molecular Graphics and Modelling",
+   "cited_by": 8,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 247,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1994946735",
+   "doi": "10.1016/j.future.2003.11.023",
+   "title": "A prototype of distributed molecular visualization on computational grids",
+   "year": 2004,
+   "type": "article",
+   "venue": "Future Generation Computer Systems",
+   "cited_by": 8,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 248,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3083124990",
+   "doi": "10.5194/isprs-archives-xliv-4-w1-2020-167-2020",
+   "title": "VISUALIZATION OF POINT CLOUD MODELS IN MOBILE AUGMENTED REALITY USING CONTINUOUS LEVEL OF DETAIL METHOD",
+   "year": 2020,
+   "type": "article",
+   "venue": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
+   "cited_by": 8,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 249,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W2122130105",
+   "doi": "10.1007/s00371-006-0084-5",
+   "title": "Acceleration of direct volume rendering with programmable graphics hardware",
+   "year": 2006,
+   "type": "article",
+   "venue": "The Visual Computer",
+   "cited_by": 8,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 250,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1529711821",
+   "doi": "",
+   "title": "GLOD: A Geometric Level of Detail System at the OpenGL API Level",
+   "year": 2008,
+   "type": "article",
+   "venue": "",
+   "cited_by": 8,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 251,
+   "decision": "include",
+   "reason": "IC",
+   "row": "LOD"
+  },
+  {
+   "openalex": "https://openalex.org/W2806796493",
+   "doi": "10.1109/mcg.2017.3301120",
+   "title": "2016 IEEE Scientific Visualization Contest Winner: Visual and Structural Analysis of Point-based Simulation Ensembles",
+   "year": 2018,
+   "type": "article",
+   "venue": "IEEE Computer Graphics and Applications",
+   "cited_by": 8,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 252,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1511862995",
+   "doi": "10.2312/pe/vmv/vmv10/147-154",
+   "title": "Topology-Caching for Dynamic Particle Volume Raycasting",
+   "year": 2010,
+   "type": "article",
+   "venue": "",
+   "cited_by": 8,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 253,
+   "decision": "include",
+   "reason": "IC",
+   "row": "IMPOSTOR"
+  },
+  {
+   "openalex": "https://openalex.org/W2397441410",
+   "doi": "",
+   "title": "Screen Space Foam Rendering",
+   "year": 2013,
+   "type": "article",
+   "venue": "Digital Library (University of West Bohemia)",
+   "cited_by": 8,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 254,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2196152712",
+   "doi": "10.1016/j.cag.2015.07.017",
+   "title": "High quality illustrative effects for molecular rendering",
+   "year": 2015,
+   "type": "article",
+   "venue": "Computers & Graphics",
+   "cited_by": 7,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 255,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3108899874",
+   "doi": "10.1111/cgf.14135",
+   "title": "Real Time Multiscale Rendering of Dense Dynamic Stackings",
+   "year": 2020,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 7,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 256,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W2077461005",
+   "doi": "10.1016/0097-8493(93)90076-l",
+   "title": "Sample buffer: A progressive refinement ray-casting algorithm for volume rendering",
+   "year": 1993,
+   "type": "article",
+   "venue": "Computers & Graphics",
+   "cited_by": 7,
+   "found_by": [
+    "Q05-volume"
+   ],
+   "n": 257,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2507543978",
+   "doi": "10.5555/2977336.2977340",
+   "title": "Masked software occlusion culling",
+   "year": 2016,
+   "type": "article",
+   "venue": "",
+   "cited_by": 7,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 258,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W2034917917",
+   "doi": "10.1002/cav.170",
+   "title": "Parallel strategies of occlusion culling on cluster of GPUs",
+   "year": 2007,
+   "type": "article",
+   "venue": "Computer Animation and Virtual Worlds",
+   "cited_by": 7,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 259,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W1589943868",
+   "doi": "10.1007/978-1-4471-1011-8_3",
+   "title": "GRAMMY: High Performance Graphics Using Graphics Memories",
+   "year": 1996,
+   "type": "book-chapter",
+   "venue": "",
+   "cited_by": 7,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 260,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2080621164",
+   "doi": "10.1016/j.cad.2004.05.005",
+   "title": "Fidelity in visualizing large-scale simulations",
+   "year": 2004,
+   "type": "article",
+   "venue": "Computer-Aided Design",
+   "cited_by": 7,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 261,
+   "decision": "include",
+   "reason": "IC",
+   "row": "FIDELITY"
+  },
+  {
+   "openalex": "https://openalex.org/W2963102132",
+   "doi": "10.3390/fi4041049",
+   "title": "Virtual Astronaut for Scientific Visualization—A Prototype for Santa Maria Crater on Mars",
+   "year": 2012,
+   "type": "article",
+   "venue": "Future Internet",
+   "cited_by": 6,
+   "found_by": [
+    "Q01-engine-scivis"
+   ],
+   "n": 262,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ENGINE"
+  },
+  {
+   "openalex": "https://openalex.org/W4291003333",
+   "doi": "10.1002/cav.2108",
+   "title": "High‐performance virtual globe GPU terrain rendering using game engine",
+   "year": 2022,
+   "type": "article",
+   "venue": "Computer Animation and Virtual Worlds",
+   "cited_by": 6,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 263,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ENGINE"
+  },
+  {
+   "openalex": "https://openalex.org/W3153055258",
+   "doi": "10.3389/frvir.2021.640470",
+   "title": "UnrealHaptics: Plugins for Advanced VR Interactions in Modern Game Engines",
+   "year": 2021,
+   "type": "article",
+   "venue": "Frontiers in Virtual Reality",
+   "cited_by": 6,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 264,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3166675785",
+   "doi": "10.1007/s00371-021-02152-z",
+   "title": "High-performance adaptive texture streaming and rendering of large 3D cities",
+   "year": 2021,
+   "type": "article",
+   "venue": "The Visual Computer",
+   "cited_by": 6,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 265,
+   "decision": "include",
+   "reason": "IC",
+   "row": "TEXSTREAM"
+  },
+  {
+   "openalex": "https://openalex.org/W3082857482",
+   "doi": "10.1002/qua.26402",
+   "title": "<scp>GridMol2</scp>.0: Implementation and application of linear‐scale quantum mechanics methods and molecular visualization",
+   "year": 2020,
+   "type": "article",
+   "venue": "International Journal of Quantum Chemistry",
+   "cited_by": 6,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 266,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4410313413",
+   "doi": "10.1093/bioinformatics/btaf295",
+   "title": "VTX: real-time high-performance molecular structure and dynamics visualization software",
+   "year": 2025,
+   "type": "article",
+   "venue": "Bioinformatics",
+   "cited_by": 6,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 267,
+   "decision": "include",
+   "reason": "IC",
+   "row": "IMPOSTOR"
+  },
+  {
+   "openalex": "https://openalex.org/W2922038865",
+   "doi": "10.1140/epjst/e2019-800162-y",
+   "title": "Interactive visualization of biomolecules’ dynamic and complex properties",
+   "year": 2019,
+   "type": "article",
+   "venue": "The European Physical Journal Special Topics",
+   "cited_by": 6,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 268,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4396853007",
+   "doi": "10.1145/3651287",
+   "title": "SimLOD: Simultaneous LOD Generation and Rendering for Point Clouds",
+   "year": 2024,
+   "type": "article",
+   "venue": "Proceedings of the ACM on Computer Graphics and Interactive Techniques",
+   "cited_by": 6,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 269,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W1998781207",
+   "doi": "10.5194/isprsarchives-xxxviii-5-w16-135-2011",
+   "title": "POINT CLOUD VISUALIZATION IN AN OPEN SOURCE 3D GLOBE",
+   "year": 2012,
+   "type": "article",
+   "venue": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
+   "cited_by": 6,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 270,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W2533221241",
+   "doi": "10.1007/978-3-319-25691-7_3",
+   "title": "Interactive and View-Dependent See-Through Lenses for Massive 3D Point Clouds",
+   "year": 2016,
+   "type": "book-chapter",
+   "venue": "Lecture notes in geoinformation and cartography",
+   "cited_by": 6,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 271,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W2184235958",
+   "doi": "",
+   "title": "Real-Time Massive Model Rendering Synthesis Lectures on Computer Graphics and Animation",
+   "year": 2008,
+   "type": "article",
+   "venue": "",
+   "cited_by": 6,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 272,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2584115792",
+   "doi": "10.1109/tvcg.2017.2656897",
+   "title": "Memory-Efficient On-the-Fly Voxelization and Rendering of Particle Data",
+   "year": 2017,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 6,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 273,
+   "decision": "include",
+   "reason": "IC",
+   "row": "IMPOSTOR"
+  },
+  {
+   "openalex": "https://openalex.org/W1569643955",
+   "doi": "10.1007/978-3-7091-7488-3_25",
+   "title": "Doing It Right: Psychological Tests to Ensure the Quality of Scientific Visualization",
+   "year": 1996,
+   "type": "book-chapter",
+   "venue": "Eurographics",
+   "cited_by": 6,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 274,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4226239062",
+   "doi": "10.2352/ei.2022.34.12.ervr-187",
+   "title": "Data visualization of crime data using immersive virtual reality",
+   "year": 2022,
+   "type": "article",
+   "venue": "Electronic Imaging",
+   "cited_by": 5,
+   "found_by": [
+    "Q01-engine-scivis"
+   ],
+   "n": 275,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1562243078",
+   "doi": "",
+   "title": "Protein structure similarity based on multi-view images generated from 3D molecular visualization",
+   "year": 2015,
+   "type": "article",
+   "venue": "",
+   "cited_by": 5,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 276,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2353997439",
+   "doi": "",
+   "title": "WebGL based LiDAR point clouds visualization",
+   "year": 2012,
+   "type": "article",
+   "venue": "Journal of Hunan University of Science & Technology",
+   "cited_by": 5,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 277,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W3125575800",
+   "doi": "10.13203/j.whugis20150386",
+   "title": "Data Management and Visualization of Mobile Laser Scanning Point Cloud",
+   "year": 2017,
+   "type": "article",
+   "venue": "",
+   "cited_by": 5,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 278,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2024304003",
+   "doi": "10.1142/s0219467813500095",
+   "title": "AN IMPROVED VIEW FRUSTUM CULLING METHOD USING OCTREES FOR 3D REAL-TIME RENDERING",
+   "year": 2013,
+   "type": "article",
+   "venue": "International Journal of Image and Graphics",
+   "cited_by": 5,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 279,
+   "decision": "include",
+   "reason": "IC",
+   "row": "FRUSTUM"
+  },
+  {
+   "openalex": "https://openalex.org/W2132721737",
+   "doi": "",
+   "title": "Interactive Rendering with LOD Control and Occlusion Culling Based on Polygon Hierarchies",
+   "year": 2008,
+   "type": "article",
+   "venue": "",
+   "cited_by": 5,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 280,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W2021900566",
+   "doi": "10.1002/vis.318",
+   "title": "Time‐critical rendering algorithm with incorporation of LoD, visibility culling and object impostor",
+   "year": 2003,
+   "type": "article",
+   "venue": "The Journal of Visualization and Computer Animation",
+   "cited_by": 5,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 281,
+   "decision": "include",
+   "reason": "IC",
+   "row": "LOD"
+  },
+  {
+   "openalex": "https://openalex.org/W4233004493",
+   "doi": "10.1007/978-3-7091-6215-6_10",
+   "title": "Voxel Column Culling: Occlusion Culling for Large Terrain Models",
+   "year": 2001,
+   "type": "book-chapter",
+   "venue": "Eurographics",
+   "cited_by": 5,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 282,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W262030973",
+   "doi": "10.2312/vissym/vissym01/085-094",
+   "title": "Voxel Column Culling: Occlusion Culling for Large Terrain Models",
+   "year": 2001,
+   "type": "article",
+   "venue": "",
+   "cited_by": 5,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 283,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2284871597",
+   "doi": "",
+   "title": "Interactive Image-Space Volume Visualization for Dynamic Particle Simulations",
+   "year": 2010,
+   "type": "article",
+   "venue": "",
+   "cited_by": 5,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 284,
+   "decision": "include",
+   "reason": "IC",
+   "row": "IMPOSTOR"
+  },
+  {
+   "openalex": "https://openalex.org/W4392756248",
+   "doi": "10.3389/fmars.2024.1367702",
+   "title": "Dynamic typhoon visualization based on the integration of vector and scalar fields",
+   "year": 2024,
+   "type": "article",
+   "venue": "Frontiers in Marine Science",
+   "cited_by": 5,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 285,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2115958141",
+   "doi": "10.5555/584110.584131",
+   "title": "A hardware-assisted hybrid rendering technique for interactive volume visualization",
+   "year": 2002,
+   "type": "article",
+   "venue": "",
+   "cited_by": 5,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 286,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4410105614",
+   "doi": "10.1093/nar/gkaf370",
+   "title": "MolViewSpec: a Mol* extension for describing and sharing molecular visualizations",
+   "year": 2025,
+   "type": "article",
+   "venue": "Nucleic Acids Research",
+   "cited_by": 4,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 287,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4312072357",
+   "doi": "10.1093/comjnl/bxac179",
+   "title": "Interactive Visualization of Large Point Clouds Using an Autotuning Multiresolution Out-Of-Core Strategy",
+   "year": 2022,
+   "type": "article",
+   "venue": "The Computer Journal",
+   "cited_by": 4,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 288,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W2315501387",
+   "doi": "10.1016/j.cad.2016.04.002",
+   "title": "Out-of-core real-time haptic interaction on very large models",
+   "year": 2016,
+   "type": "article",
+   "venue": "Computer-Aided Design",
+   "cited_by": 4,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 289,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2056684966",
+   "doi": "10.5555/502125.502127",
+   "title": "Visualization challenges for a new cyber-pharmaceutical computing paradigm",
+   "year": 2001,
+   "type": "article",
+   "venue": "",
+   "cited_by": 4,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 290,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2163670591",
+   "doi": "",
+   "title": "Time-Critical Distributed Visualization with Fault Tolerance",
+   "year": 2008,
+   "type": "article",
+   "venue": "Scholarly Commons (University of the Pacific)",
+   "cited_by": 4,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 291,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W159981457",
+   "doi": "",
+   "title": "Approximative occlusion culling using the hull tree",
+   "year": 2011,
+   "type": "article",
+   "venue": "Graphics Interface",
+   "cited_by": 4,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 292,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W3017383502",
+   "doi": "",
+   "title": "Fast Differentiable Raycasting for Neural Rendering using Sphere-based Representations",
+   "year": 2020,
+   "type": "preprint",
+   "venue": "arXiv (Cornell University)",
+   "cited_by": 4,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 293,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1992753683",
+   "doi": "10.1016/j.ultramic.2012.12.006",
+   "title": "Interactive visualization of APT data at full fidelity",
+   "year": 2012,
+   "type": "article",
+   "venue": "Ultramicroscopy",
+   "cited_by": 4,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 294,
+   "decision": "include",
+   "reason": "IC",
+   "row": "INST"
+  },
+  {
+   "openalex": "https://openalex.org/W1561437144",
+   "doi": "",
+   "title": "Full CUDA Implementation Of GPGPU Recursive Ray-Tracing",
+   "year": 2010,
+   "type": "article",
+   "venue": "Purdue e-Pubs (Purdue University System)",
+   "cited_by": 4,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 295,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4318239200",
+   "doi": "10.48550/arxiv.2301.10408",
+   "title": "Minimizing the Motion-to-Photon-delay (MPD) in Virtual Reality Systems",
+   "year": 2023,
+   "type": "preprint",
+   "venue": "arXiv (Cornell University)",
+   "cited_by": 4,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 296,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1993306532",
+   "doi": "10.1016/s0097-8493(98)00117-4",
+   "title": "Advances in volume graphics",
+   "year": 1999,
+   "type": "article",
+   "venue": "Computers & Graphics",
+   "cited_by": 4,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 297,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2333626801",
+   "doi": "10.5121/ijcses.2012.3205",
+   "title": "Error Analysis Of 3d Polygonal Model:A Survey",
+   "year": 2012,
+   "type": "article",
+   "venue": "International Journal of Computer Science & Engineering Survey",
+   "cited_by": 4,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 298,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1982352837",
+   "doi": "10.1109/5992.841798",
+   "title": "Rapid prototyping of virtual environments",
+   "year": 2000,
+   "type": "article",
+   "venue": "Computing in Science & Engineering",
+   "cited_by": 4,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 299,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4401919264",
+   "doi": "10.54254/2755-2721/90/2024melb0061",
+   "title": "Advanced techniques and high-performance computing optimization for real-time rendering",
+   "year": 2024,
+   "type": "article",
+   "venue": "Applied and Computational Engineering",
+   "cited_by": 3,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 300,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1914817134",
+   "doi": "10.1002/cav.421",
+   "title": "Photorealistic real‐time rendering of spherical raindrops with hierarchical reflective and refractive maps",
+   "year": 2011,
+   "type": "article",
+   "venue": "Computer Animation and Virtual Worlds",
+   "cited_by": 3,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 301,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1728224997",
+   "doi": "10.7490/f1000research.1089512.1",
+   "title": "MURCIA: Fast parallel solvent accessible surface area calculation on GPUs and application to drug discovery and molecular visualization",
+   "year": 2011,
+   "type": "article",
+   "venue": "F1000Research",
+   "cited_by": 3,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 302,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3156176414",
+   "doi": "10.1111/cgf.14345",
+   "title": "Rendering Point Clouds with Compute Shaders and Vertex Order Optimization",
+   "year": 2021,
+   "type": "article",
+   "venue": "Computer Graphics Forum",
+   "cited_by": 3,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 303,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W4322760885",
+   "doi": "10.48550/arxiv.2302.14801",
+   "title": "GPU-Accelerated LOD Generation for Point Clouds",
+   "year": 2023,
+   "type": "preprint",
+   "venue": "arXiv (Cornell University)",
+   "cited_by": 3,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 304,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2890084027",
+   "doi": "10.5194/isprs-archives-xlii-4-365-2018",
+   "title": "MANAGEMENT OF LARGE INDOOR POINT CLOUDS: AN INITIAL EXPLORATION",
+   "year": 2018,
+   "type": "article",
+   "venue": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
+   "cited_by": 3,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 305,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4311878195",
+   "doi": "10.5194/isprs-archives-xlviii-2-w1-2022-109-2022",
+   "title": "COMPUTING ARBITRARILY LARGE MESHES WITH LEVEL-OF-DETAIL SUPPORT FOR CESIUM 3D TILES",
+   "year": 2022,
+   "type": "article",
+   "venue": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
+   "cited_by": 3,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 306,
+   "decision": "include",
+   "reason": "IC",
+   "row": "LOD"
+  },
+  {
+   "openalex": "https://openalex.org/W4387891535",
+   "doi": "10.1109/tvcg.2023.3326573",
+   "title": "Fast Compressed Segmentation Volumes for Scientific Visualization",
+   "year": 2023,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 3,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 307,
+   "decision": "include",
+   "reason": "IC",
+   "row": "STREAM"
+  },
+  {
+   "openalex": "https://openalex.org/W1597359311",
+   "doi": "",
+   "title": "Multi-dimensional and multi-resolution geometric data-structures for scientific visualization",
+   "year": 2000,
+   "type": "article",
+   "venue": "Purdue e-Pubs (Purdue University System)",
+   "cited_by": 3,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 308,
+   "decision": "include",
+   "reason": "IC",
+   "row": "LOD"
+  },
+  {
+   "openalex": "https://openalex.org/W1998989211",
+   "doi": "10.1016/j.jvlc.2005.03.002",
+   "title": "Distributed visibility culling technique for complex scene rendering",
+   "year": 2005,
+   "type": "article",
+   "venue": "Journal of Visual Languages & Computing",
+   "cited_by": 3,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 309,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W4408017052",
+   "doi": "10.2991/978-94-6463-656-7_35",
+   "title": "Rendering Optimization of Building Information Models Based on Occlusion Culling",
+   "year": 2025,
+   "type": "book-chapter",
+   "venue": "Advances in economics, business and management research/Advances in Economics, Business and Management Research",
+   "cited_by": 3,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 310,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W165486560",
+   "doi": "",
+   "title": "Fast and Simple Occlusion Culling",
+   "year": 2002,
+   "type": "article",
+   "venue": "",
+   "cited_by": 3,
+   "found_by": [
+    "Q07-culling"
+   ],
+   "n": 311,
+   "decision": "include",
+   "reason": "IC",
+   "row": "OCCL"
+  },
+  {
+   "openalex": "https://openalex.org/W2516525466",
+   "doi": "10.5555/2977336.2977353",
+   "title": "Adaptive sampling for on-the-fly ray casting of particle-based fluids",
+   "year": 2016,
+   "type": "article",
+   "venue": "High Performance Graphics",
+   "cited_by": 3,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 312,
+   "decision": "include",
+   "reason": "IC",
+   "row": "IMPOSTOR"
+  },
+  {
+   "openalex": "https://openalex.org/W1583639810",
+   "doi": "10.1080/2165347x.2015.1033069",
+   "title": "Improved Ray Casting of Procedural Distance Bounds",
+   "year": 2013,
+   "type": "article",
+   "venue": "Journal of Graphics Tools",
+   "cited_by": 3,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 313,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3195537939",
+   "doi": "10.1007/978-1-4842-7185-8_44",
+   "title": "Path Tracing RBF Particle Volumes",
+   "year": 2021,
+   "type": "book-chapter",
+   "venue": "Apress eBooks",
+   "cited_by": 3,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 314,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4379794738",
+   "doi": "10.34133/olar.0014",
+   "title": "A Visual Analytics Framework for Ocean Scalar Volume Data",
+   "year": 2023,
+   "type": "article",
+   "venue": "Ocean-Land-Atmosphere Research",
+   "cited_by": 3,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 315,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2092512849",
+   "doi": "10.1097/00005768-200205001-01736",
+   "title": "Virtual Reality and Elite Athletes",
+   "year": 2002,
+   "type": "article",
+   "venue": "Medicine & Science in Sports & Exercise",
+   "cited_by": 3,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 316,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4385605486",
+   "doi": "10.1016/j.cogr.2023.08.001",
+   "title": "Scientific visualization for advanced deep-sea exploration equipment and underwater automatic manipulation",
+   "year": 2023,
+   "type": "article",
+   "venue": "Cognitive Robotics",
+   "cited_by": 3,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 317,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1697309027",
+   "doi": "10.1007/978-3-7091-9433-1_7",
+   "title": "Virtual molecules, rendering speed, and image quality",
+   "year": 1995,
+   "type": "book-chapter",
+   "venue": "Eurographics",
+   "cited_by": 3,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 318,
+   "decision": "include",
+   "reason": "IC",
+   "row": "IMPOSTOR"
+  },
+  {
+   "openalex": "https://openalex.org/W2394323785",
+   "doi": "",
+   "title": "A High Performance Object-Oriented Scene-Graph System",
+   "year": 2005,
+   "type": "article",
+   "venue": "Acta Simulata Systematica Sinica",
+   "cited_by": 3,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 319,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2346577611",
+   "doi": "10.1002/cav.1704",
+   "title": "An efficient GPU out‐of‐core framework for interactive rendering of large‐scale CAD models",
+   "year": 2016,
+   "type": "article",
+   "venue": "Computer Animation and Virtual Worlds",
+   "cited_by": 3,
+   "found_by": [
+    "Q11-massive-outofcore"
+   ],
+   "n": 320,
+   "decision": "include",
+   "reason": "IC",
+   "row": "STREAM"
+  },
+  {
+   "openalex": "https://openalex.org/W4383905075",
+   "doi": "10.1007/s00371-023-02976-x",
+   "title": "LVDIF: a framework for real-time interaction with large volume data",
+   "year": 2023,
+   "type": "article",
+   "venue": "The Visual Computer",
+   "cited_by": 2,
+   "found_by": [
+    "Q01-engine-scivis"
+   ],
+   "n": 321,
+   "decision": "include",
+   "reason": "IC",
+   "row": "INST"
+  },
+  {
+   "openalex": "https://openalex.org/W4411839630",
+   "doi": "10.35784/jcsi.7298",
+   "title": "Comparative analysis of the performance of Unity and Unreal Engine",
+   "year": 2025,
+   "type": "article",
+   "venue": "Journal of Computer Sciences Institute",
+   "cited_by": 2,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 322,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4285754163",
+   "doi": "10.7583/jkgs.2019.19.6.49",
+   "title": "Rendering Performance Evaluation of 3D Games with Interior Mapping",
+   "year": 2019,
+   "type": "article",
+   "venue": "Journal of Korea Game Society",
+   "cited_by": 2,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 323,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4395065255",
+   "doi": "10.1145/3651304",
+   "title": "FaceFolds: Meshed Radiance Manifolds for Efficient Volumetric Rendering of Dynamic Faces",
+   "year": 2024,
+   "type": "article",
+   "venue": "Proceedings of the ACM on Computer Graphics and Interactive Techniques",
+   "cited_by": 2,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 324,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2995268193",
+   "doi": "10.1299/jamdsm.2019jamdsm0094",
+   "title": "A study on the auralization system using flexible rendering for virtual reality-based acoustic simulation",
+   "year": 2019,
+   "type": "article",
+   "venue": "Journal of Advanced Mechanical Design Systems and Manufacturing",
+   "cited_by": 2,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 325,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4308245243",
+   "doi": "10.48550/arxiv.2211.02013",
+   "title": "Analyzing Performance Issues of Virtual Reality Applications",
+   "year": 2022,
+   "type": "preprint",
+   "venue": "arXiv (Cornell University)",
+   "cited_by": 2,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 326,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4313231805",
+   "doi": "10.3724/sp.j.1089.2022.19192",
+   "title": "Rendering of Oblique Photography Point Clouds Based on C/S Architecture",
+   "year": 2022,
+   "type": "article",
+   "venue": "Journal of Computer-Aided Design & Computer Graphics",
+   "cited_by": 2,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 327,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W2247651089",
+   "doi": "10.4028/www.scientific.net/amm.405-408.3053",
+   "title": "A New Organization and Indexing Method of Multibeam Point Cloud Data in 3D Marine GIS",
+   "year": 2013,
+   "type": "article",
+   "venue": "Applied Mechanics and Materials",
+   "cited_by": 2,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 328,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2348930259",
+   "doi": "",
+   "title": "Generation and Applications of a Multi-Resolution BSP Tree",
+   "year": 2001,
+   "type": "article",
+   "venue": "",
+   "cited_by": 2,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 329,
+   "decision": "include",
+   "reason": "IC",
+   "row": "LOD"
+  },
+  {
+   "openalex": "https://openalex.org/W1529411340",
+   "doi": "10.4230/dfu.sciviz.2010.78",
+   "title": "CSG Operations of Arbitrary Primitives with Interval Arithmetic and Real-Time Ray Casting",
+   "year": 2010,
+   "type": "book-chapter",
+   "venue": "DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)",
+   "cited_by": 2,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 330,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2352555072",
+   "doi": "",
+   "title": "Cloud simulation and real-time rendering for flight simulation",
+   "year": 2008,
+   "type": "article",
+   "venue": "Journal of Jilin University",
+   "cited_by": 2,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 331,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2592829508",
+   "doi": "10.48550/arxiv.physics/0512066",
+   "title": "Tutorial introduction to Virtual Reality: What possibility are offered to our field?",
+   "year": 2005,
+   "type": "preprint",
+   "venue": "arXiv (Cornell University)",
+   "cited_by": 2,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 332,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W85511116",
+   "doi": "10.1007/978-1-4471-1011-8_5",
+   "title": "A Classification Scheme for Rendering Algorithms on Parallel Computers",
+   "year": 1996,
+   "type": "book-chapter",
+   "venue": "",
+   "cited_by": 2,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 333,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2179241978",
+   "doi": "10.1007/s00530-015-0495-0",
+   "title": "Cluster rendering on large high-resolution multi-displays using X3DOM and HTML",
+   "year": 2015,
+   "type": "article",
+   "venue": "Multimedia Systems",
+   "cited_by": 2,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 334,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2358655813",
+   "doi": "",
+   "title": "MESH SIMPLIFICATION BASED ON NORMALS",
+   "year": 1999,
+   "type": "article",
+   "venue": "Chinese Journal of Computers",
+   "cited_by": 2,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 335,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3194192655",
+   "doi": "10.22541/au.162129047.76547134/v1",
+   "title": "High-performance interactive scientific visualization with DatoViz via the Vulkan low-level GPU API",
+   "year": 2021,
+   "type": "preprint",
+   "venue": "",
+   "cited_by": 1,
+   "found_by": [
+    "Q01-engine-scivis",
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 336,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ENGINE"
+  },
+  {
+   "openalex": "https://openalex.org/W4321174957",
+   "doi": "10.48550/arxiv.2302.07691",
+   "title": "Project Elements: A computational entity-component-system in a scene-graph pythonic framework, for a neural, geometric computer graphics curriculum",
+   "year": 2023,
+   "type": "preprint",
+   "venue": "arXiv (Cornell University)",
+   "cited_by": 1,
+   "found_by": [
+    "Q01-engine-scivis"
+   ],
+   "n": 337,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4402318217",
+   "doi": "10.14569/ijacsa.2024.01508123",
+   "title": "Design and Implementation of Style-Transfer Operations in a Game Engine",
+   "year": 2024,
+   "type": "article",
+   "venue": "International Journal of Advanced Computer Science and Applications",
+   "cited_by": 1,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 338,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4404334431",
+   "doi": "10.1038/s41598-024-78254-0",
+   "title": "Learning to predict perceptual visibility of rendering deterioration in computer games",
+   "year": 2024,
+   "type": "article",
+   "venue": "Scientific Reports",
+   "cited_by": 1,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 339,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4411972702",
+   "doi": "10.36930/40350317",
+   "title": "Analysis the efficiency of programming tools for 3D rendering in video game development",
+   "year": 2025,
+   "type": "article",
+   "venue": "Науковий вісник НЛТУ України",
+   "cited_by": 1,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 340,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3034339221",
+   "doi": "10.1016/j.vrih.2019.12.005",
+   "title": "Two-phase real-time rendering method for realistic water refraction",
+   "year": 2020,
+   "type": "article",
+   "venue": "Virtual Reality & Intelligent Hardware",
+   "cited_by": 1,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 341,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4410617745",
+   "doi": "10.1145/3728299",
+   "title": "Aokana: A GPU-Driven Voxel Rendering Framework for Open World Games",
+   "year": 2025,
+   "type": "article",
+   "venue": "Proceedings of the ACM on Computer Graphics and Interactive Techniques",
+   "cited_by": 1,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 342,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4286891054",
+   "doi": "10.48550/arxiv.2110.14946",
+   "title": "Towards Large-Scale Rendering of Simulated Crops for Synthetic Ground\\n Truth Generation on Modular Supercomputers",
+   "year": 2021,
+   "type": "preprint",
+   "venue": "arXiv (Cornell University)",
+   "cited_by": 1,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 343,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4393313071",
+   "doi": "10.29056/jdaem.2024.03.05",
+   "title": "Synthetic Image Generation Using 3D Rendering Software and Object Detection Research : Focused on Pine Wilt Disease",
+   "year": 2024,
+   "type": "article",
+   "venue": "Journal of Digital Art Engineering and Multimedia",
+   "cited_by": 1,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 344,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W7130444139",
+   "doi": "10.5281/zenodo.18685910",
+   "title": "ChemView: A Browser-Based Molecular Visualization Tool",
+   "year": 2026,
+   "type": "article",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "cited_by": 1,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 345,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2010728429",
+   "doi": "10.1166/jnn.2008.ic78",
+   "title": "ProteinVista: A Fast Molecular Visualization System Using Microsoft Direct3D",
+   "year": 2008,
+   "type": "article",
+   "venue": "Journal of Nanoscience and Nanotechnology",
+   "cited_by": 1,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 346,
+   "decision": "include",
+   "reason": "IC",
+   "row": "IMPOSTOR"
+  },
+  {
+   "openalex": "https://openalex.org/W2364961690",
+   "doi": "",
+   "title": "In-core and Out-of-core Exchange Rendering Technique of Large-scale Point Cloud",
+   "year": 2014,
+   "type": "article",
+   "venue": "Jisuanji gongcheng",
+   "cited_by": 1,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 347,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W4409641030",
+   "doi": "10.1109/tvcg.2025.3562696",
+   "title": "Virtualized Point Cloud Rendering",
+   "year": 2025,
+   "type": "article",
+   "venue": "IEEE Transactions on Visualization and Computer Graphics",
+   "cited_by": 1,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 348,
+   "decision": "include",
+   "reason": "IC",
+   "row": "POINTBUDGET"
+  },
+  {
+   "openalex": "https://openalex.org/W4287210967",
+   "doi": "10.48550/arxiv.2104.07526",
+   "title": "Rendering Point Clouds with Compute Shaders and Vertex Order\\n Optimization",
+   "year": 2021,
+   "type": "preprint",
+   "venue": "arXiv (Cornell University)",
+   "cited_by": 1,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 349,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3192304319",
+   "doi": "10.2312/pgv.20211044",
+   "title": "UnityPIC: Unity Point-Cloud Interactive Core",
+   "year": 2021,
+   "type": "article",
+   "venue": "Eurographics",
+   "cited_by": 1,
+   "found_by": [
+    "Q04-pointcloud"
+   ],
+   "n": 350,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ENGINE"
+  },
+  {
+   "openalex": "https://openalex.org/W164820607",
+   "doi": "",
+   "title": "Multiresolution modeling of curvilinear grids",
+   "year": 1997,
+   "type": "article",
+   "venue": "",
+   "cited_by": 1,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 351,
+   "decision": "include",
+   "reason": "IC",
+   "row": "LOD"
+  },
+  {
+   "openalex": "https://openalex.org/W2375512411",
+   "doi": "10.14042/j.cnki.32.1309.2012.02.003",
+   "title": "Automatic modeling and visual analysis of fluvial evolution in virtual environment",
+   "year": 2012,
+   "type": "article",
+   "venue": "DOAJ (DOAJ: Directory of Open Access Journals)",
+   "cited_by": 1,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 352,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W910967968",
+   "doi": "",
+   "title": "Real-Time Terrain Visualization with Hierarchical Structure",
+   "year": 2009,
+   "type": "article",
+   "venue": "",
+   "cited_by": 1,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 353,
+   "decision": "include",
+   "reason": "IC",
+   "row": "LOD"
+  },
+  {
+   "openalex": "https://openalex.org/W78313762",
+   "doi": "",
+   "title": "Towards Scientific Applications for Interactive Ray Casting",
+   "year": 2009,
+   "type": "article",
+   "venue": "",
+   "cited_by": 1,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 354,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2274965400",
+   "doi": "",
+   "title": "An Interactive Concave Volume Clipping Method Based on GPU Ray Casting with Boolean Operation",
+   "year": 2012,
+   "type": "article",
+   "venue": "",
+   "cited_by": 1,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 355,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4239752742",
+   "doi": "10.36227/techrxiv.12568583",
+   "title": "Augmenting Image Warping-Based Remote Volume Rendering with Ray Tracing",
+   "year": 2020,
+   "type": "preprint",
+   "venue": "",
+   "cited_by": 1,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 356,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2081985354",
+   "doi": "10.4028/www.scientific.net/amr.909.418",
+   "title": "3D Cloud Simulation Technology in Flight Visual System",
+   "year": 2014,
+   "type": "article",
+   "venue": "Advanced materials research",
+   "cited_by": 1,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 357,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2360215281",
+   "doi": "",
+   "title": "Simulation of Earth Atmosphere and 3D Volumetric Clouds Based on Graphics Processing Unit",
+   "year": 2012,
+   "type": "article",
+   "venue": "Jisuanji gongcheng",
+   "cited_by": 1,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 358,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2956483926",
+   "doi": "10.1201/b21598-9",
+   "title": "Bridging Scientific Visualization and Unreal VR",
+   "year": 2019,
+   "type": "book-chapter",
+   "venue": "",
+   "cited_by": 1,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 359,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ENGINE"
+  },
+  {
+   "openalex": "https://openalex.org/W2382465810",
+   "doi": "",
+   "title": "Immersive Scientific Visualization with Realistic Geometry",
+   "year": 2003,
+   "type": "article",
+   "venue": "Acta Simulata Systematica Sinica",
+   "cited_by": 1,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 360,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1867374850",
+   "doi": "",
+   "title": "Poster: Analysis of Performance in Precise 3D Curve Input Tasks in Virtual Reality",
+   "year": 2007,
+   "type": "article",
+   "venue": "",
+   "cited_by": 1,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 361,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2503755798",
+   "doi": "10.4018/978-1-59904-777-5.ch007",
+   "title": "3D Interaction with Scientific Data Through Virtual Reality and Tangible Interfacing",
+   "year": 2011,
+   "type": "book-chapter",
+   "venue": "IGI Global eBooks",
+   "cited_by": 1,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 362,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4412479747",
+   "doi": "10.21203/rs.3.rs-7132029/v1",
+   "title": "A Comprehensive Evaluation Framework for Virtual Reality Applications in Biological Data Visualization: Metrics, Validation, and Expert Assessment",
+   "year": 2025,
+   "type": "preprint",
+   "venue": "Research Square",
+   "cited_by": 1,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 363,
+   "decision": "exclude",
+   "reason": "EC1",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2376987446",
+   "doi": "",
+   "title": "OpenGL-based Realistic Image Rendering Technique and Its Application",
+   "year": 2005,
+   "type": "article",
+   "venue": "Jisuanji yingyong yanjiu",
+   "cited_by": 1,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 364,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2333118807",
+   "doi": "10.4156/ijact.vol3.issue11.34",
+   "title": "Design of a Multi-PC Parallel Rendering Architecture Based on Fast Ethernet",
+   "year": 2011,
+   "type": "article",
+   "venue": "International Journal of Advancements in Computing Technology",
+   "cited_by": 1,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 365,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W7126284021",
+   "doi": "",
+   "title": "Focal Engine: Filling a Gap Between Game Engines and Big-Data Scientific Visualization Packages",
+   "year": 2025,
+   "type": "article",
+   "venue": "University of New Hampshire Scholars Repository (University of New Hampshire at Manchester)",
+   "cited_by": 0,
+   "found_by": [
+    "Q01-engine-scivis"
+   ],
+   "n": 366,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ENGINE"
+  },
+  {
+   "openalex": "https://openalex.org/W7150942850",
+   "doi": "10.48550/arxiv.2604.02980",
+   "title": "UnrealVis: A Testing Laboratory of Optimization Techniques in Unreal Engine for Scientific Visualization",
+   "year": 2026,
+   "type": "preprint",
+   "venue": "arXiv (Cornell University)",
+   "cited_by": 0,
+   "found_by": [
+    "Q01-engine-scivis",
+    "Q06-lod-scivis"
+   ],
+   "n": 367,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W7151673278",
+   "doi": "",
+   "title": "UnrealVis: A Testing Laboratory of Optimization Techniques in Unreal Engine for Scientific Visualization",
+   "year": 2026,
+   "type": "preprint",
+   "venue": "arXiv (Cornell University)",
+   "cited_by": 0,
+   "found_by": [
+    "Q01-engine-scivis",
+    "Q06-lod-scivis"
+   ],
+   "n": 368,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W1970022641",
+   "doi": "10.48550/arxiv.1711.02629",
+   "title": "Virtual Astronaut for Scientific Visualization - A Prototype for Santa Maria Crater on Mars",
+   "year": 2017,
+   "type": "preprint",
+   "venue": "arXiv (Cornell University)",
+   "cited_by": 0,
+   "found_by": [
+    "Q01-engine-scivis"
+   ],
+   "n": 369,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4413991246",
+   "doi": "10.3390/app15179706",
+   "title": "Moving Towards Large-Scale Particle Based Fluid Simulation in Unity 3D",
+   "year": 2025,
+   "type": "article",
+   "venue": "Applied Sciences",
+   "cited_by": 0,
+   "found_by": [
+    "Q01-engine-scivis"
+   ],
+   "n": 370,
+   "decision": "include",
+   "reason": "IC",
+   "row": "ENGINE"
+  },
+  {
+   "openalex": "https://openalex.org/W4414778082",
+   "doi": "10.3233/atde250803",
+   "title": "Efficient Real-Time Rendering and Optimization Using DirectX12 for Unreal Engine Graphics",
+   "year": 2025,
+   "type": "book-chapter",
+   "venue": "Advances in transdisciplinary engineering",
+   "cited_by": 0,
+   "found_by": [
+    "Q02-engine-rendering-perf"
+   ],
+   "n": 371,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4281774837",
+   "doi": "10.11896/jsjkx.210900126",
+   "title": "Ray Tracing Checkerboard Rendering in Molecular Visualization",
+   "year": 2022,
+   "type": "article",
+   "venue": "DOAJ (DOAJ: Directory of Open Access Journals)",
+   "cited_by": 0,
+   "found_by": [
+    "Q03-molecular"
+   ],
+   "n": 372,
+   "decision": "include",
+   "reason": "IC",
+   "row": "IMPOSTOR"
+  },
+  {
+   "openalex": "https://openalex.org/W7132363988",
+   "doi": "",
+   "title": "Scientific Visualization based on Simplicial Complexes",
+   "year": 1998,
+   "type": "article",
+   "venue": "ISTI Open Portal",
+   "cited_by": 0,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 373,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2429499556",
+   "doi": "",
+   "title": "Importance-driven algorithms for scientific visualization",
+   "year": 2005,
+   "type": "article",
+   "venue": "",
+   "cited_by": 0,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 374,
+   "decision": "include",
+   "reason": "IC",
+   "row": "IMPORTANCE"
+  },
+  {
+   "openalex": "https://openalex.org/W4386384634",
+   "doi": "10.48550/arxiv.2308.16619",
+   "title": "Fast Compressed Segmentation Volumes for Scientific Visualization",
+   "year": 2023,
+   "type": "preprint",
+   "venue": "arXiv (Cornell University)",
+   "cited_by": 0,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 375,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2263418175",
+   "doi": "",
+   "title": "Data triage and visual analytics for scientific visualization",
+   "year": 2011,
+   "type": "article",
+   "venue": "",
+   "cited_by": 0,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 376,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2286319502",
+   "doi": "",
+   "title": "Scientific visualization and data mining for massive scientific datasets",
+   "year": 2005,
+   "type": "article",
+   "venue": "",
+   "cited_by": 0,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 377,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4416117674",
+   "doi": "10.48550/arxiv.2504.04857",
+   "title": "3D Gaussian Particle Approximation of VDB Datasets: A Study for Scientific Visualization",
+   "year": 2025,
+   "type": "preprint",
+   "venue": "arXiv (Cornell University)",
+   "cited_by": 0,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 378,
+   "decision": "include",
+   "reason": "IC",
+   "row": "IMPOSTOR"
+  },
+  {
+   "openalex": "https://openalex.org/W4386282430",
+   "doi": "10.1109/mcg.2023.3310298",
+   "title": "2022 IEEE Scientific Visualization Contest Winner: Multifield Analysis of Vorticity-Driven Lateral Spread in Wildfire Ensembles",
+   "year": 2023,
+   "type": "article",
+   "venue": "IEEE Computer Graphics and Applications",
+   "cited_by": 0,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 379,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W7153322991",
+   "doi": "10.1109/mcg.2026.3678413",
+   "title": "2025 IEEE Scientific Visualization Contest Winner: A Comprehensive Visual Exploration Tool for Multivariate Multi-Objective Optimization of Aluminum Alloy Compositions",
+   "year": 2026,
+   "type": "article",
+   "venue": "IEEE Computer Graphics and Applications",
+   "cited_by": 0,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 380,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2027129772",
+   "doi": "10.1145/294700.294701",
+   "title": "Recursive, object-oriented structures for molecular modeling",
+   "year": 1998,
+   "type": "article",
+   "venue": "ACM SIGBIO Newsletter",
+   "cited_by": 0,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 381,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2043820734",
+   "doi": "10.1142/s0219467801000165",
+   "title": "AN EFFICIENT AND SIMPLE QUAD EDGE CONVERSION OF POLYGONAL MAINFOLD OBJECTS",
+   "year": 2001,
+   "type": "article",
+   "venue": "International Journal of Image and Graphics",
+   "cited_by": 0,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 382,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2117241250",
+   "doi": "",
+   "title": "실시간 시각화를 위한 계측 구조 구축 기법 개발",
+   "year": 2009,
+   "type": "article",
+   "venue": "대한토목학회논문집 D",
+   "cited_by": 0,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 383,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W7159923817",
+   "doi": "",
+   "title": "СИНЕРГІЯ ШТУЧНОГО ІНТЕЛЕКТУ ТА МАТЕРІАЛОЗНАВСТВА ПРИ СТВОРЕННІ ЗОБРАЖЕНЬ НАНОАРТ: ПЕРСПЕКТИВИ, ПРОБЛЕМИ ТА МОЖЛИВОСТІ",
+   "year": 2026,
+   "type": "article",
+   "venue": "The Scientific Issues of Ternopil Volodymyr Hnatiuk National Pedagogical University Series pedagogy",
+   "cited_by": 0,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 384,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W7132302708",
+   "doi": "",
+   "title": "Distributed oriented massive data management: progressive algorithms and data structures",
+   "year": 2003,
+   "type": "article",
+   "venue": "ISTI Open Portal",
+   "cited_by": 0,
+   "found_by": [
+    "Q06-lod-scivis"
+   ],
+   "n": 385,
+   "decision": "exclude",
+   "reason": "EC3",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2374759247",
+   "doi": "",
+   "title": "The Design & Implement of Resampling in Ray Casting Algorithm",
+   "year": 2003,
+   "type": "article",
+   "venue": "",
+   "cited_by": 0,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 386,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2354541924",
+   "doi": "",
+   "title": "Research of 3D Clouds Visualization Based on Volume Rendering",
+   "year": 2012,
+   "type": "article",
+   "venue": "Computer Technology and Development",
+   "cited_by": 0,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 387,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4287751795",
+   "doi": "10.48550/arxiv.2006.14726",
+   "title": "Augmenting Image Warping-Based Remote Volume Rendering with Ray Tracing",
+   "year": 2020,
+   "type": "preprint",
+   "venue": "arXiv (Cornell University)",
+   "cited_by": 0,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 388,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W3038089581",
+   "doi": "10.36227/techrxiv.12568583.v1",
+   "title": "Augmenting Image Warping-Based Remote Volume Rendering with Ray Tracing",
+   "year": 2020,
+   "type": "preprint",
+   "venue": "",
+   "cited_by": 0,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 389,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W2372814472",
+   "doi": "",
+   "title": "Three-Dimensional Flame Real-Time Rendering Based on Physical Model",
+   "year": 2012,
+   "type": "article",
+   "venue": "Computer Technology and Development",
+   "cited_by": 0,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 390,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4417262460",
+   "doi": "10.48550/arxiv.2507.18713",
+   "title": "SaLF: Sparse Local Fields for Multi-Sensor Rendering in Real-Time",
+   "year": 2025,
+   "type": "preprint",
+   "venue": "arXiv (Cornell University)",
+   "cited_by": 0,
+   "found_by": [
+    "Q08-impostor"
+   ],
+   "n": 391,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W7172387876",
+   "doi": "10.1002/cav.70170",
+   "title": "Visualization and Evaluation of Biological Network Applications in Virtual Reality Environments",
+   "year": 2026,
+   "type": "article",
+   "venue": "Computer Animation and Virtual Worlds",
+   "cited_by": 0,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 392,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W7167265931",
+   "doi": "10.58532/nbennurftivb1c6",
+   "title": "IMMERSIVE MEDIA SYNTHESIS AND VISUALIZATION INAUGMENTED AND VIRTUAL REALITY : ARCHITECTURES, METHODS, AND APPLICATIONS",
+   "year": 2026,
+   "type": "book-chapter",
+   "venue": "",
+   "cited_by": 0,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 393,
+   "decision": "exclude",
+   "reason": "EC2",
+   "row": ""
+  },
+  {
+   "openalex": "https://openalex.org/W4244530075",
+   "doi": "10.4018/9781599047775.ch007",
+   "title": "3D Interaction with Scientific Data Through Virtual Reality and Tangible Interfacing",
+   "year": 2011,
+   "type": "book-chapter",
+   "venue": "IGI Global eBooks",
+   "cited_by": 0,
+   "found_by": [
+    "Q10-vr-scivis"
+   ],
+   "n": 394,
+   "decision": "exclude",
+   "reason": "EC4",
+   "row": ""
+  }
+ ]
+}

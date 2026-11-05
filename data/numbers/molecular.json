@@ -1,0 +1,44 @@
+{
+  "3J3Q": {
+    "file_bytes_gzip": 49604059,
+    "file_bytes_uncompressed": 241803672,
+    "atoms_parsed": 2440800,
+    "parse_seconds": 2.723,
+    "atoms_per_second": 896306,
+    "uncompressed_MB_per_second": 88.8,
+    "impostor_instance_buffer_bytes": 39052800,
+    "staticmesh_instance_buffer_bytes": 156211200,
+    "staticmesh_triangles": {
+      "low (icosphere, 80 tris)": 195264000,
+      "UE default sphere (~768 tris)": 1874534400
+    }
+  },
+  "3J3Y": {
+    "file_bytes_gzip": 43904370,
+    "file_bytes_uncompressed": 209388174,
+    "atoms_parsed": 2116800,
+    "parse_seconds": 2.396,
+    "atoms_per_second": 883554,
+    "uncompressed_MB_per_second": 87.4,
+    "impostor_instance_buffer_bytes": 33868800,
+    "staticmesh_instance_buffer_bytes": 135475200,
+    "staticmesh_triangles": {
+      "low (icosphere, 80 tris)": 169344000,
+      "UE default sphere (~768 tris)": 1625702400
+    }
+  },
+  "8B0X": {
+    "file_bytes_gzip": 4026015,
+    "file_bytes_uncompressed": 19126141,
+    "atoms_parsed": 151507,
+    "parse_seconds": 0.236,
+    "atoms_per_second": 642946,
+    "uncompressed_MB_per_second": 81.2,
+    "impostor_instance_buffer_bytes": 2424112,
+    "staticmesh_instance_buffer_bytes": 9696448,
+    "staticmesh_triangles": {
+      "low (icosphere, 80 tris)": 12120560,
+      "UE default sphere (~768 tris)": 116357376
+    }
+  }
+}

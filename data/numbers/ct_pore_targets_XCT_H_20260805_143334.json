@@ -1,0 +1,45 @@
+{
+  "name": "XCT_H",
+  "generated": "2026-08-05T14:33:34",
+  "iso": 17791.7,
+  "slices_total": 630,
+  "crop": [
+    219,
+    411
+  ],
+  "min_pore": 2000,
+  "material_bbox_min_zyx": [
+    219.0,
+    28.0,
+    3.0
+  ],
+  "material_bbox_max_zyx": [
+    410.0,
+    985.0,
+    960.0
+  ],
+  "material_bbox_span_zyx": [
+    191.0,
+    957.0,
+    957.0
+  ],
+  "candidates": 1,
+  "targets": [
+    {
+      "label": 12671,
+      "voxels": 2209,
+      "equivalent_diameter_voxels": 16.15842516364837,
+      "centroid_voxel_zyx": [
+        303.70212765957444,
+        150.6731552738796,
+        287.7849705749208
+      ],
+      "fraction_xyz": [
+        0.2975809514889455,
+        0.1281851152287143,
+        0.44346663696112276
+      ],
+      "diameter_frac_of_x_span": 0.016884456806320138
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+row	origin	year	title	doi
+ENGINE	search	2012	Virtual Astronaut for Scientific Visualization—A Prototype for Santa Maria Crater on Mars	10.3390/fi4041049
+ENGINE	seed	2012	Chisel: a next-generation visualization system	
+ENGINE	search+seed	2013	Game On, Science - How Video Game Technology May Help Biologists Tackle Visualization Challenges	10.1371/journal.pone.0057990
+ENGINE	search	2013	FDS Simulation High Rise Building Model for Unity 3D Game Engine	10.14257/ijsh.2013.7.5.26
+ENGINE	search	2014	Three-dimensional representations of complex carbohydrates and polysaccharides--SweetUnityMol: A video game-ba	10.1093/glycob/cwu133
+ENGINE	seed	2015	Immersive visualization for materials science data analysis	
+ENGINE	search	2016	Game Engines for Urban Exploration: Bridging Science Narrative for Broader Participants	10.1007/978-981-10-1962-3_5
+ENGINE	seed	2017	Virtual reality toolset for material science: NOMAD VR tools	10.1007/978-3-319-60922-5_25
+ENGINE	search	2019	Bridging Scientific Visualization and Unreal VR	10.1201/b21598-9
+ENGINE	seed	2019	GEARS: game-engine-assisted research platform for scientific computing in VR	10.1016/j.softx.2019.01.009
+ENGINE	seed	2019	NOMAD VR: multiplatform virtual reality viewer for chemistry simulations	10.1016/j.cpc.2018.11.013
+ENGINE	search	2020	Interactive dense point clouds in a game engine	10.1016/j.isprsjprs.2020.03.007
+ENGINE	search	2020	Think Spatially With Game Engine	10.3390/ijgi9030159
+ENGINE	seed	2020	Using Unreal Engine to visualize a cosmological volume	10.3390/universe6100168
+ENGINE	seed	2020	Visualizing biomolecular electrostatics in virtual reality with UnityMol-APBS	10.1002/pro.3773
+ENGINE	seed	2020	Immersive visualization with game engines	
+ENGINE	search	2021	Using Gaming Technology to Explore and Visualize Management Impacts on Marine Ecosystems	10.3389/fmars.2021.619541
+ENGINE	search	2021	High-performance interactive scientific visualization with DatoViz via the Vulkan low-level GPU API	10.22541/au.162129047.76547134/v1
+ENGINE	search	2021	UnityPIC: Unity Point-Cloud Interactive Core	10.2312/pgv.20211044
+ENGINE	search	2022	High‐performance virtual globe GPU terrain rendering using game engine	10.1002/cav.2108
+ENGINE	seed	2023	LVDIF: a framework for real-time interaction with large volume data	
+ENGINE	seed	2023	Design and evaluation of a virtual reality environment for scientific data	
+ENGINE	search	2024	Design of an Optical Physics Virtual Simulation System Based on Unreal Engine 5	10.3390/app14030955
+ENGINE	seed	2024	Acceleration of chimera hologram rendering with Unreal Engine	
+ENGINE	search	2025	Focal Engine: Filling a Gap Between Game Engines and Big-Data Scientific Visualization Packages	
+ENGINE	search	2025	Moving Towards Large-Scale Particle Based Fluid Simulation in Unity 3D	10.3390/app15179706
+SURVEY	search	2000	Volume Visualization and Volume Rendering Techniques	10.2312/egt.20001035
+SURVEY	search	2002	Occlusion Culling Algorithms: A Comprehensive Survey	10.1023/a:1021175220384
+SURVEY	search	2007	Survey of semi-regular multiresolution models for interactive terrain rendering	10.1007/s00371-007-0163-2
+SURVEY	search	2008	Real-Time Massive Model Rendering	10.2200/s00131ed1v01y200807cgr007
+SURVEY	search	2011	GPU-powered tools boost molecular visualization	10.1093/bib/bbq089
+SURVEY	seed	2013	Hardware-accelerated interactive data visualization for neuroscience	
+SURVEY	search	2015	State‐of‐the‐Art in GPU‐Based Large‐Scale Volume Visualization	10.1111/cgf.12605
+SURVEY	seed	2017	Visualization of biomolecular structures: state of the art revisited	10.1111/cgf.13072
+SURVEY	search	2018	Multiscale Molecular Visualization	10.1016/j.jmb.2018.09.004
+SURVEY	seed	2020	On evaluating runtime performance of interactive visualizations	10.1109/tvcg.2019.2898435
+SURVEY	search	2023	State‐of‐the‐art in Large‐Scale Volume Visualization Beyond Structured Data	10.1111/cgf.14857
+SURVEY	seed	2023	State of the art of molecular visualization in immersive virtual environments	10.1111/cgf.14738
+SURVEY	seed	2024	Game engines for immersive visualization	10.1162/pres_a_00416
+LOD	search	1996	Dynamic View-Dependent Simplification for Polygonal Models	
+LOD	search	1997	Adaptive real-time level-of-detail based rendering for polygonal models	10.1109/2945.597799
+LOD	seed	1997	Multiresolution modeling: survey and future opportunities	
+LOD	search	1998	Large Scale Terrain Visualization Using The Restricted Quadtree Triangulation	
+LOD	search	1999	Adaptive projection operators in multiresolution scientific visualization	10.1109/2945.764874
+LOD	search	2002	Overview of Quadtree-based Terrain Triangulation and Visualization	
+LOD	seed	2002	Rendering massive terrains using chunked level of detail control	
+NANITE	seed	2023	Nanite virtualized geometry, analysis and application	
+FRUSTUM	search	2008	Improved View Frustum Culling Technique for Real-Time Virtual Heritage Application	
+FRUSTUM	search	2013	AN IMPROVED VIEW FRUSTUM CULLING METHOD USING OCTREES FOR 3D REAL-TIME RENDERING	10.1142/s0219467813500095
+OCCL	search	1998	Effective occlusion culling for the interactive display of arbitrary models	
+OCCL	search	1999	OpenGL-assisted occlusion culling for large polygonal models	10.1016/s0097-8493(99)00090-4
+OCCL	search	2000	Integrating Occlusion Culling and Levels of Detail through Hardly‐Visible Sets	10.1111/1467-8659.00442
+OCCL	search	2001	Efficient conservative visibility culling using the prioritized-layered projection algorithm	10.1109/2945.965350
+OCCL	search	2001	Integrating occlusion culling with view-dependent rendering	10.5555/601671.601730
+OCCL	seed	2003	A survey of visibility for walkthrough applications	10.1109/tvcg.2003.1207447
+OCCL	seed	2008	CHC++: coherent hierarchical culling revisited	10.1111/j.1467-8659.2008.01119.x
+OCCL	seed	2010	Coherent culling and shading for large molecular dynamics visualization	10.1111/j.1467-8659.2009.01698.x
+DIST	seed	1993	Adaptive display algorithm for interactive frame rates during visualization of complex virtual environments	10.1145/166117.166149
+INST	search	2010	Interactive SPH simulation and rendering on the GPU	10.5555/1921427.1921437
+INST	seed	2015	cellVIEW: a tool for illustrative and multi-scale rendering of large biomolecular datasets	10.2312/vcbm.20151209
+INST	search	2017	GPU-Accelerated Rendering Methods to Visually Analyze Large-Scale Disaster Simulation Data	10.1007/s41651-017-0004-4
+INST	search	2018	Interactive Visualization of 3D Histopathology in Native Resolution	10.1109/tvcg.2018.2864816
+INST	search	2019	An efficient dynamic volume rendering for large-scale meteorological data in a virtual globe	10.1016/j.cageo.2019.01.018
+INST	search	2020	Portable interactive visualization of large-scale simulations in geotechnical engineering using Unity3D	10.1016/j.advengsoft.2020.102838
+IMPOSTOR	search	2006	Ambient Occlusion and Edge Cueing for Enhancing Real Time Molecular Visualization	10.1109/tvcg.2006.115
+IMPOSTOR	seed	2006	GPU-based ray-casting of quadratic surfaces	10.2312/spbg/spbg06/059-065
+IMPOSTOR	search	2008	GPU‐based Fast Ray Casting for a Large Number of Metaballs	10.1111/j.1467-8659.2008.01132.x
+IMPOSTOR	search+seed	2011	GPU‐accelerated atom and dynamic bond visualization using hyperballs: A unified algorithm for balls, sticks, a	10.1002/jcc.21861
+IMPOSTOR	search+seed	2012	Interactive Rendering of Materials and Biological Structures on Atomic and Nanoscopic Scale	10.1111/j.1467-8659.2012.03128.x
+IMPOSTOR	search	2013	Atomistic Visualization of Mesoscopic Whole‐Cell Simulations Using Ray‐Casted Instancing	10.1111/cgf.12197
+IMPOSTOR	seed	2015	MegaMol: a prototyping framework for particle-based visualization	10.1109/tvcg.2014.2350479
+POINTBUDGET	seed	2000	QSplat: a multiresolution point rendering system for large meshes	
+POINTBUDGET	search	2003	Sequential point trees	10.1145/882262.882321
+POINTBUDGET	search	2004	Layered point clouds: a simple and efficient multiresolution structure for distributing and rendering gigantic	10.1016/j.cag.2004.08.010
+POINTBUDGET	seed	2004	Layered point clouds	
+POINTBUDGET	search	2008	Processing and interactive editing of huge point clouds from 3D scanners	10.1016/j.cag.2008.01.010
+POINTBUDGET	search	2012	An efficient multi-resolution framework for high quality interactive rendering of massive point clouds using m	10.1007/s00371-012-0675-2
+POINTBUDGET	search	2013	Concepts and techniques for integration, analysis and visualization of massive 3D point clouds	10.1016/j.compenvurbsys.2013.07.004
+POINTBUDGET	seed	2016	Potree: rendering large point clouds in web browsers	
+IMPORTANCE	seed	2004	Importance-driven volume rendering	10.1109/visual.2004.48
+IMPORTANCE	search	2005	Importance-driven algorithms for scientific visualization	
+IMPORTANCE	seed	2012	Foveated 3D graphics	10.1145/2366145.2366183
+STREAM	search	2003	Visibility-based prefetching for interactive out-of-core rendering	10.1109/pvg.2003.10002
+STREAM	search	2005	Quick-VDR: Out-of-Core View-Dependent Rendering of Gigantic Models	10.1109/tvcg.2005.64
+STREAM	search	2006	Full Body Virtual Autopsies using a State-of-the-art Volume Rendering Pipeline	10.1109/tvcg.2006.146
+STREAM	search	2011	Interactive Multiscale Tensor Reconstruction for Multiresolution Volume Visualization	10.1109/tvcg.2011.214
+STREAM	search	2013	TAMRESH – Tensor Approximation Multiresolution Hierarchy for Interactive Volume Visualization	10.1111/cgf.12102
+TEXSTREAM	search	2004	Scalable Compression and Rendering of Textured Terrain Data	
+TEXSTREAM	search	2021	High-performance adaptive texture streaming and rendering of large 3D cities	10.1007/s00371-021-02152-z
+GI	seed	2012	The state of the art in interactive global illumination	10.1111/j.1467-8659.2012.02093.x
+ESS	search	1998	Boundary cell-based acceleration for volume ray casting	10.1016/s0097-8493(98)00070-3
+ESS	search	2002	Fast and reliable space leaping for interactive volume rendering	10.5555/602099.602129
+ESS	seed	2003	Empty space skipping and occlusion clipping for texture-based volume rendering	10.1109/visual.2003.1250388
+ESS	search	2008	A single-pass GPU ray casting framework for interactive out-of-core rendering of massive volumetric datasets	10.1007/s00371-008-0261-9
+ESS	search	2008	Simple Empty-Space Removal for Interactive Volume Rendering	10.1080/2151237x.2008.10129258
+ESS	search	2017	<i>SparseLeap</i>: Efficient Empty Space Skipping for Large-Scale Volume Rendering	10.1109/tvcg.2017.2744238
+FIDELITY	search	2004	Fidelity in visualizing large-scale simulations	10.1016/j.cad.2004.05.005

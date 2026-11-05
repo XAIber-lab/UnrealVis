@@ -1,0 +1,32 @@
+{
+  "XCT_H": {
+    "isovalue": 17791.7,
+    "intensity_spread_p1_p99": 49438.0,
+    "voxels": 630531720,
+    "ambiguous_bands": {
+      "within_2pct": {
+        "voxels": 8376714,
+        "fraction": 0.01329
+      },
+      "within_5pct": {
+        "voxels": 22774464,
+        "fraction": 0.03612
+      },
+      "within_10pct": {
+        "voxels": 57630829,
+        "fraction": 0.0914
+      },
+      "within_20pct": {
+        "voxels": 150316241,
+        "fraction": 0.2384
+      }
+    },
+    "confidence_percentiles": {
+      "p10": 0.10615924745798111,
+      "p25": 0.21049194037914276,
+      "median": 0.3598790168762207,
+      "p75": 0.471910297870636,
+      "p90": 0.5474392175674438
+    }
+  }
+}

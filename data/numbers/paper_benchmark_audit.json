@@ -1,0 +1,46 @@
+[
+  {
+    "dataset": "1EQU",
+    "atoms_loaded": 4488,
+    "atom_count_source": "RCSB deposited_atom_count (fits in one PDB file)",
+    "triangles_ue_sphere": 3446784,
+    "triangles_low_icosphere": 359040,
+    "fps_baseline": 130.82,
+    "fps_optimized": 132.5,
+    "fps_delta_pct": 1.3,
+    "geometry_throughput_Gtri_per_s": 0.45
+  },
+  {
+    "dataset": "3SYJ",
+    "atoms_loaded": 7968,
+    "atom_count_source": "RCSB deposited_atom_count (fits in one PDB file)",
+    "triangles_ue_sphere": 6119424,
+    "triangles_low_icosphere": 637440,
+    "fps_baseline": 91.81,
+    "fps_optimized": 92.16,
+    "fps_delta_pct": 0.4,
+    "geometry_throughput_Gtri_per_s": 0.56
+  },
+  {
+    "dataset": "8B0X bundle-2",
+    "atoms_loaded": 93535,
+    "atom_count_source": "counted from 8b0x-pdb-bundle2.pdb (paper names bundle-2)",
+    "triangles_ue_sphere": 71834880,
+    "triangles_low_icosphere": 7482800,
+    "fps_baseline": 20.56,
+    "fps_optimized": 22.15,
+    "fps_delta_pct": 7.7,
+    "geometry_throughput_Gtri_per_s": 1.48
+  },
+  {
+    "dataset": "4V6W bundle-1",
+    "atoms_loaded": 98877,
+    "atom_count_source": "counted from 4v6w-pdb-bundle1.pdb (paper does NOT say which bundle)",
+    "triangles_ue_sphere": 75937536,
+    "triangles_low_icosphere": 7910160,
+    "fps_baseline": 24.23,
+    "fps_optimized": 22.04,
+    "fps_delta_pct": -9.0,
+    "geometry_throughput_Gtri_per_s": 1.84
+  }
+]

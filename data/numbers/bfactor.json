@@ -1,0 +1,46 @@
+{
+  "3J3Q": {
+    "atoms": 2440800,
+    "usable_as_whisker_scalar": false
+  },
+  "3J3Y": {
+    "atoms": 2116800,
+    "usable_as_whisker_scalar": false
+  },
+  "8B0X": {
+    "atoms": 151507,
+    "bfactor_min": 8.7,
+    "bfactor_max": 184.27,
+    "bfactor_median": 44.37,
+    "bfactor_distinct": 13086,
+    "bfactor_iqr": [
+      30.93,
+      65.26
+    ],
+    "usable_as_whisker_scalar": true
+  },
+  "3SYJ": {
+    "atoms": 7968,
+    "bfactor_min": 7.98,
+    "bfactor_max": 92.81,
+    "bfactor_median": 25.265,
+    "bfactor_distinct": 3525,
+    "bfactor_iqr": [
+      19.1,
+      35.6825
+    ],
+    "usable_as_whisker_scalar": true
+  },
+  "1EQU": {
+    "atoms": 4488,
+    "bfactor_min": 1.66,
+    "bfactor_max": 139.7,
+    "bfactor_median": 20.965,
+    "bfactor_distinct": 2930,
+    "bfactor_iqr": [
+      12.864999999999998,
+      32.81
+    ],
+    "usable_as_whisker_scalar": true
+  }
+}

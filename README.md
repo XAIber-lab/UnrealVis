@@ -60,12 +60,25 @@ dispatcher as the panel. The main commands:
 | --- | --- |
 | `unrealvis.LoadDataset`, `unrealvis.Camera` | Load a regime and move to a named pose. |
 | `unrealvis.OptList`, `unrealvis.OptToggle`, `unrealvis.OptStatus` | Inspect and toggle the optimizations of the loaded regime. |
-| `unrealvis.Ablation`, `unrealvis.AblationAll` | Unattended ablation of every applicable optimization, with a baseline read before and after each one. |
+| `unrealvis.Ablation`, `unrealvis.AblationAll` | Automated ablation of every applicable optimization, with a baseline read before and after each one. |
 | `unrealvis.TelemetryStart <label>`, `unrealvis.TelemetryStop` | Per-frame capture, written as CSV to `Saved/Telemetry`. |
 | `unrealvis.LidarBand`, `unrealvis.MolBand`, `unrealvis.Band` | The two-way whisker on elevation, B-factor, or the active regime's scalar. |
 | `unrealvis.BandAlloc` | Whisker against the engine's uniform point budget at an equal number of points. |
 | `unrealvis.GpuPasses` | Per-pass GPU statistics. |
 | `unrealvis.LidarCounters` | Cross-checked work counters of the point cloud. |
+
+### Known behaviors of the interface
+
+- **Start every run from the optimization panel.** The *Opt Used* row of the run overlay reads the
+  panel, while the dispatcher applies the selection saved with *Save*. A run started from *Start
+  Simulation* without passing through the panel and *Save* shows the cards of the previous run, the
+  log reads `no selection`, and every lever stays at its baseline. The formative study always went
+  through panel, *Save* and *Start Simulation*.
+- **Frustum culling on the point cloud is already on at the engine baseline.** Selecting its card in
+  the panel therefore leaves the configuration unchanged. The frustum-off baseline of the paper is
+  set by the console, through the automated ablation, which disables each technique explicitly
+  (supplemental, *Panel and console*). The same holds for Nanite and Nanite's own occlusion.
+- **"GPU Frame Time" in the charts is the render-thread time**, as the paper states.
 
 ## Reproducing the study numbers
 

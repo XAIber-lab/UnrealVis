@@ -59,8 +59,7 @@ L.append('')
 L.append('\\section{The Corpus and Its Per-Paper Coding}')
 L.append('\\label{supp:corpus}')
 L.append('')
-L.append(('The corpus was assembled by a declared search rather than by a described one, so that it can be '
-          're-run. On %s we issued %d queries against OpenAlex, restricted to work published from %s onwards '
+L.append(('The corpus comes from a declared search, so that it can be re-run. On %s we issued %d queries against OpenAlex, restricted to work published from %s onwards '
           'and to peer-reviewed article, chapter and preprint records. The queries matched %s records in total; '
           'we retained the %d highest-ranked results of each by relevance, which after deduplication leaves '
           '%d candidates.') % (meta['retrieved'], len(meta['queries']), meta['from_date'][:4],
@@ -74,7 +73,7 @@ L.append(('Each candidate was screened against three inclusion criteria: a work 
           'performance for such data. Exclusions are recorded with a reason: no rendering-performance concern '
           '(%d), data that is not 3D scientific data (%d), a rendering approach or representation carrying no '
           'claim about cost (%d), and duplicates, front matter, inaccessible language or our own preprint (%d). '
-          'The third of these follows the criterion of Section~\\ref{sec:scope}: direct volume rendering, ray '
+          'The third of these follows the criterion of Section~\\ref*{sec:scope}: direct volume rendering, ray '
           'casting, splatting and surface models are representations, and they are tabulated apart from the '
           'optimizations. %d candidates met at least one inclusion criterion.')
          % (st['excluded']['EC1'], st['excluded']['EC2'], st['excluded']['EC3'], st['excluded']['EC4'],
@@ -84,20 +83,20 @@ cm = json.load(open(os.path.join(HERE, 'coding_multilabel.json'), encoding='utf-
 cst, works = cm['stats'], cm['works']
 L.append(('The %d included works are joined by the %d works we had collected before the search and that it '
           'did not return, for a corpus of %d works. Every work is coded with its data domain, the rows of '
-          'Table~\\ref{tab:taxonomy} it supports (one or more), and two flags: whether it builds on a '
+          'Table~\\ref*{tab:taxonomy} it supports (one or more), and two flags: whether it builds on a '
           'general-purpose engine (%d works) and whether it is a survey, state-of-the-art report or benchmark '
-          '(%d works). The primary row is the screening decision; secondary rows come from the abstract. '
+          '(%d works). The primary row is the screening decision, and secondary rows come from the abstract. '
           'Table~\\ref{supp:tab:corpus} lists the coding work by work.')
          % (cst['included_by_search'], cst['seed_unique'], cst['corpus'], cst['engine'], cst['survey']))
 L.append('')
 L.append(('The queries, the per-candidate screening decisions with their reason codes, and the scripts that '
-          'reproduce both are provided with the supplemental material '
+          'reproduce both are in the repository linked from the paper '
           '(\\texttt{scripts/corpus\\_search.py}, \\texttt{data/corpus/screening.py}, '
           '\\texttt{data/corpus/taxonomy\\_coding.py}).'))
 L.append('')
 
 # --- tabella delle query
-L.append('\\begin{table}[h]')
+L.append('\\begin{table}[H]')
 L.append('\\centering\\footnotesize')
 # La colonna dei termini era `l` e la query veniva troncata a 74 caratteri: una
 # query troncata non e' rieseguibile, che e' l'unica ragione per cui la tabella
@@ -124,8 +123,9 @@ DOM = [('M', 'Molecular and particle data'), ('V', 'Volume and CT data'),
 SHORT = {'LOD': 'LOD', 'NANITE': 'VG', 'FRUSTUM': 'FC', 'OCCL': 'OC', 'INST': 'IN', 'IMPOSTOR': 'IM',
          'STREAM': 'ST', 'COMPRESS': 'CO', 'ESS': 'ES', 'SHADE': 'GI', 'POINTBUDGET': 'PB', 'DIST': 'DC',
          'IMP_SCREEN': 'SI', 'IMP_DATA': 'DI'}
-L.append(r'\begin{longtable}{@{}p{0.50\linewidth}rp{0.22\linewidth}l@{}}')
-L.append(r'\caption{Per-work coding of the corpus. \emph{Rows} are the rows of Table~\ref{tab:taxonomy} '
+L.append(r'\begingroup\footnotesize')
+L.append(r'\begin{longtable}{@{}p{0.62\linewidth}rp{0.22\linewidth}l@{}}')
+L.append(r'\caption{Per-work coding of the corpus. \emph{Rows} are the rows of Table~\ref*{tab:taxonomy} '
          r'the work supports: LOD level of detail, VG virtualized geometry, FC frustum culling, OC occlusion '
          r'culling, IN instancing, IM impostors, ST out-of-core streaming, CO compression, ES empty-space '
          r'skipping, GI lighting budget, PB point budget, DC distance culling, SI screen-space importance, '
@@ -148,6 +148,7 @@ for d, label in DOM:
                                             ' '.join(SHORT[x] for x in w['rows']) or '--', fl or '--'))
 L.append(r'\bottomrule')
 L.append(r'\end{longtable}')
+L.append(r'\endgroup')
 L.append('')
 
 out = os.path.join(ROOT, 'paper', 'new', 'sections', 'supp_corpus.tex')

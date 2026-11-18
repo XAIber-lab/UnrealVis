@@ -174,7 +174,7 @@ bool URadarChartWidget::LoadMeasuredProfile(UObject* WorldContextObject, int32 O
 	FString Context;
 	if (bBrowsing)
 	{
-		Context = FString::Printf(TEXT("%s -- not loaded"), *RegimeName);
+		Context = FString::Printf(TEXT("%s, not loaded"), *RegimeName);
 	}
 	if (Candidates.Num() > 1)
 	{
@@ -219,7 +219,7 @@ bool URadarChartWidget::LoadMeasuredProfile(UObject* WorldContextObject, int32 O
 	}
 
 	MeasuredStatus = FString::Printf(
-		TEXT("%.2f -> %.2f ms  (%.2fx, %+.1f %%) -- %s\nlever: %s"),
+		TEXT("%.2f -> %.2f ms  (%.2fx, %+.1f %%), %s\nlever: %s"),
 		Cell.Baseline.Frame.Median, Cell.Optimized.Frame.Median,
 		Cell.FrameRatio, Cell.FrameDeltaPct, Verdict,
 		Cell.Lever.IsEmpty() ? TEXT("(none)") : *Cell.Lever);

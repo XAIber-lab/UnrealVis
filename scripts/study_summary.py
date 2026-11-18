@@ -115,9 +115,10 @@ def main():
                       if h.strip().startswith(OPEN) and r[j].strip() not in ('', 'n/a', 'none')]))
     n = len(people)
     print(f'N = {n}\n\nTable 4 (tab:study), factors from the on-screen frame rate:')
-    print(f'  {"":4}{"GPU":<26}{"LOD street":>11}{"LOD over.":>10}{"p90-p100":>10}{"p0-p10":>8}')
+    # T1 view = overview against street level in the baseline run (the "2.2 to 10.0 times" of Results)
+    print(f'  {"":4}{"GPU":<26}{"T1 view":>8}{"LOD street":>11}{"LOD over.":>10}{"p90-p100":>10}{"p0-p10":>8}')
     for p in people:
-        print(f'  {p["id"]:<4}{p["gpu"]:<26}{p["lod_street"]:>11.2f}{p["lod_over"]:>10.2f}'
+        print(f'  {p["id"]:<4}{p["gpu"]:<26}{p["view"]:>8.2f}{p["lod_street"]:>11.2f}{p["lod_over"]:>10.2f}'
               f'{p["high"]:>10.2f}{p["low"]:>8.2f}')
     print('\nRanges quoted in Results and in the Discussion:')
     print(f'  T1 overview cost vs street:  {span([p["view"] for p in people])} times')

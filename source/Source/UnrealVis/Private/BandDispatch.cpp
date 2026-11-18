@@ -718,26 +718,26 @@ FText UBandDispatchLib::GetBandAxisLabel(UObject* WorldContextObject, EBandScala
 	switch (Regime)
 	{
 	case EUnrealVisRegime::PointCloud:
-		return FText::FromString(TEXT("Elevation (Z) \x2014 percentile"));
+		return FText::FromString(TEXT("Elevation (Z), percentile"));
 
 	case EUnrealVisRegime::NaniteSurface:
 		// No percentile here by design, so the caption must not borrow the word. The CT path bands the
 		// raw normalised channel; saying otherwise would dress a threshold up as a distribution.
 		return FText::FromString(Scalar == EBandScalar::CtIntensity
-			? TEXT("CT intensity (vertex .R, normalised)")
+			? TEXT("CT intensity (vertex .R, normalized)")
 			// ASCII on purpose: U+2223 DIVIDES and U+2207 NABLA are not in the UI font, so the
 			// caption rendered as three missing-glyph boxes on screen. "|grad I|" is the spelling
 			// the rest of the project already uses (BandDispatch.h enum, ct_export_mesh.py, the
 			// bake log), so this also stops the same quantity being written two ways.
-			: TEXT("|grad I| gradient (vertex .G, normalised)"));
+			: TEXT("|grad I| gradient (vertex .G, normalized)"));
 
 	case EUnrealVisRegime::Molecular:
 		// Plain hyphen in "0-1", not an en dash: TEXT() prefixes only the FIRST of two adjacent string
 		// literals, so the "\x2013""1" trick needed to stop the hex escape eating the digit would leave
 		// the second half narrow -- and a narrow em dash does not compile.
 		return FText::FromString(Scalar == EBandScalar::Occupancy
-			? TEXT("Occupancy (0-1) \x2014 percentile")
-			: TEXT("B-factor (\x00C5\x00B2) \x2014 percentile"));
+			? TEXT("Occupancy (0-1), percentile")
+			: TEXT("B-factor (\x00C5\x00B2), percentile"));
 
 	case EUnrealVisRegime::Mixed:
 		return FText::FromString(TEXT("More than one dataset loaded \x2014 no single scalar"));

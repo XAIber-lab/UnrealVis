@@ -1,0 +1,47 @@
+{
+ "dir": "data/fidelity/captures",
+ "rows": [
+  {
+   "cell": "Micro-CT framing: GI off",
+   "ref": "e2c_frame_on_a",
+   "floor": "e2c_frame_on_b",
+   "test": "e2c_frame_off"
+  },
+  {
+   "cell": "Micro-CT inspection: GI off",
+   "ref": "e2c_insp_on_a",
+   "floor": "e2c_insp_on_b",
+   "test": "e2c_insp_off"
+  },
+  {
+   "cell": "8B0X framing: GI off",
+   "ref": "e2m_on_a",
+   "floor": "e2m_on_b",
+   "test": "e2m_off"
+  },
+  {
+   "cell": "LiDAR street: LOD depth 4",
+   "ref": "e2d_st_full_a",
+   "floor": "e2d_st_full_b",
+   "test": "e2d_st_lod4"
+  },
+  {
+   "cell": "LiDAR overview: LOD depth 4",
+   "ref": "e2d_ov_full_a",
+   "floor": "e2d_ov_full_b",
+   "test": "e2d_ov_lod4"
+  },
+  {
+   "cell": "LiDAR street: LOD depth 0",
+   "ref": "e2x_full_c",
+   "floor": "e2x_full_d",
+   "test": "e2x_lod0"
+  },
+  {
+   "cell": "LiDAR street: GI off",
+   "ref": "e2x_full_d",
+   "floor": "e2x_full_e",
+   "test": "e2x_gioff"
+  }
+ ]
+}

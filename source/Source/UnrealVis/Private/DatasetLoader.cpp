@@ -28,6 +28,13 @@
 #include "OptimizationDispatch.h"
 #include "DatasetInfoWidget.h"
 
+// THE PRIMITIVE AS A TREATMENT (30 Nov 2026). The unload that opens every load puts each lever back to the
+// measurement baseline, unrealvis.SphereBaseline included, and the instancer reads that CVar when it builds
+// the first instance: so `unrealvis.SphereBaseline 1` followed by a load always built impostors, and the
+// sphere side of the impostor cell could not be loaded at all. `unrealvis.LoadDataset molecular 1 <file> sphere`
+// asks for the sphere meshes explicitly; the request survives the reset, and only for that one load.
+static bool GNextMoleculeAsSpheres = false;
+
 namespace
 {
 	/**
@@ -703,6 +710,16 @@ FDatasetLoadResult UDatasetLoaderLib::LoadMolecular(UObject* WorldContextObject,
 	// would re-align onto a different structure and still look entirely plausible.
 	Result.ActorsRemoved = UnloadAllDatasets(WorldContextObject);
 
+	if (GNextMoleculeAsSpheres)
+	{
+		GNextMoleculeAsSpheres = false;
+		if (IConsoleVariable* Sphere = IConsoleManager::Get().FindConsoleVariable(TEXT("unrealvis.SphereBaseline")))
+		{
+			Sphere->Set(1, ECVF_SetByConsole);
+		}
+		UE_LOG(LogTemp, Display, TEXT("[UnrealVis][dataset] this molecule is built from sphere meshes, as requested."));
+	}
+
 	// A bare actor carrying the instancer, spawned rather than authored: everything the molecule needs
 	// (quad mesh, impostor material, sphere-baseline pair) is resolved by UAtomInstancer's own
 	// constructor, so a Blueprint adds nothing here except a second place for the presentation to drift.
@@ -1153,7 +1170,8 @@ bool UDatasetLoaderLib::JumpToCamera(UObject* WorldContextObject, FName CameraAc
 static FAutoConsoleCommandWithWorldArgsAndOutputDevice GLoadDatasetCommand(
 	TEXT("unrealvis.LoadDataset"),
 	TEXT("Make one dataset resident and frame the camera on it. Args: <molecular|lidar|ct|none> [frame 0|1] "
-		 "[pdb file or wildcard, molecular only -- default 8b0x-pdb-bundle*.pdb]"),
+		 "[pdb file or wildcard, molecular only -- default 8b0x-pdb-bundle*.pdb] [sphere: build the atoms as "
+		 "sphere meshes instead of impostors, molecular only]"),
 	FConsoleCommandWithWorldArgsAndOutputDeviceDelegate::CreateStatic([](const TArray<FString>& Args, UWorld* World, FOutputDevice& Ar)
 	{
 		if (Args.Num() < 1)
@@ -1174,11 +1192,16 @@ static FAutoConsoleCommandWithWorldArgsAndOutputDevice GLoadDatasetCommand(
 
 		const bool bFrame = Args.Num() < 2 || FCString::Atoi(*Args[1]) != 0;
 
+		// Fourth argument, molecular only: `sphere` builds the atoms as sphere meshes (see GNextMoleculeAsSpheres).
+		GNextMoleculeAsSpheres = Dataset == EUnrealVisDataset::Molecular && Args.Num() > 3
+			&& Args[3].Equals(TEXT("sphere"), ESearchCase::IgnoreCase);
+
 		// Naming a structure is molecular-only on purpose: the other two regimes ARE their level, so a
 		// third argument there would look like a choice that exists and be silently ignored.
 		const FDatasetLoadResult Result = (Dataset == EUnrealVisDataset::Molecular && Args.Num() > 2)
 			? UDatasetLoaderLib::LoadMolecular(World, Args[2], bFrame)
 			: UDatasetLoaderLib::LoadDataset(World, Dataset, bFrame);
+		GNextMoleculeAsSpheres = false;
 
 		Ar.Logf(TEXT("[UnrealVis] %s"), *Result.Note);
 	}));

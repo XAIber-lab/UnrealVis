@@ -37,9 +37,13 @@ public:
     UFUNCTION(BlueprintCallable, Category = "Performance")
     static FSystemMetrics GetPerformanceMetrics(float DeltaTime);
 
-    // --- NUOVA FUNZIONE GPU (Deve stare QUI dentro, prima della parentesi chiusa della classe) ---
+    /** GPU time of the last frame, in ms (GGPUFrameTime). Before 30 Nov 2026 this returned the render thread. */
     UFUNCTION(BlueprintPure, Category = "Performance")
     static float GetGPUFrameTime();
+
+    /** CPU time of the render thread in the last frame, in ms (GRenderThreadTime). */
+    UFUNCTION(BlueprintPure, Category = "Performance")
+    static float GetRenderThreadTime();
 
     /**
      * Cadence gate for the HUD chart: call every Tick, it answers true only once a full

@@ -1,6 +1,7 @@
 #include "AtomInstancer.h"
 #include "Components/HierarchicalInstancedStaticMeshComponent.h"
 #include "Engine/StaticMesh.h"
+#include "StaticMeshResources.h"
 #include "Materials/MaterialInterface.h"
 #include "UObject/ConstructorHelpers.h"
 #include "UObject/UObjectIterator.h"
@@ -24,6 +25,18 @@
 //   unrealvis.SphereBaseline 1  -> atoms as sphere meshes (naive baseline)
 //   unrealvis.SphereBaseline 0  -> atoms as impostor quads (default)
 // Set it, then reload the molecule (re-select the dataset) so the instancer re-registers.
+static TAutoConsoleVariable<int32> CVarSphereMesh(
+	TEXT("unrealvis.SphereMesh"),
+	0,
+	TEXT("Mesh of the sphere baseline: 0 = /Engine/EditorMeshes/EditorSphere, 1 = /Engine/BasicShapes/Sphere. Read at the next build."),
+	ECVF_Default);
+
+static TAutoConsoleVariable<int32> CVarSphereMaterial(
+	TEXT("unrealvis.SphereMaterial"),
+	0,
+	TEXT("Material of the sphere baseline: 0 = M_Atom, 1 = the engine's BasicShapeMaterial. Read at the next build."),
+	ECVF_Default);
+
 static TAutoConsoleVariable<int32> CVarSphereBaseline(
 	TEXT("unrealvis.SphereBaseline"),
 	0,
@@ -208,10 +221,36 @@ void UAtomInstancer::ApplyRepresentation()
 	bSphereActive = (CVarSphereBaseline.GetValueOnGameThread() != 0);
 	if (bSphereActive)
 	{
-		if (SphereMesh)     { AtomISM->SetStaticMesh(SphereMesh); }
-		if (SphereMaterial) { AtomISM->SetMaterial(0, SphereMaterial); }
-		UE_LOG(LogTemp, Display, TEXT("[AtomInstancer] Baseline SPHERE mode (mesh=%s)"),
-			SphereMesh ? *SphereMesh->GetName() : TEXT("<none>"));
+		// 30 Nov 2026: EditorSphere is editor content and, in a -game session, the instances built from it
+		// drew nothing at all (scale and position checked, BasicShapeMaterial too). Mesh 1 is the engine's
+		// BasicShapes/Sphere, which ships with the game content. The log states the triangles of LOD0, the
+		// number the impostor cell reports.
+		if (CVarSphereMesh.GetValueOnGameThread() == 1)
+		{
+			if (UStaticMesh* Basic = LoadObject<UStaticMesh>(nullptr, TEXT("/Engine/BasicShapes/Sphere.Sphere")))
+			{
+				SphereMesh = Basic;
+			}
+		}
+		if (SphereMesh)
+		{
+			AtomISM->SetStaticMesh(SphereMesh);
+			const FStaticMeshRenderData* RD = SphereMesh->GetRenderData();
+			UE_LOG(LogTemp, Display, TEXT("[AtomInstancer] sphere mesh %s: %d LOD(s), LOD0 %d triangles"),
+				*SphereMesh->GetName(), RD ? RD->LODResources.Num() : 0,
+				(RD && RD->LODResources.Num() > 0) ? RD->LODResources[0].GetNumTriangles() : 0);
+		}
+		// Diagnosis of 30 Nov 2026: with M_Atom the sphere baseline drew no atom at all. Material 1 is the
+		// engine's BasicShapeMaterial, which reads no custom data, so it tells the material apart from the
+		// mesh, the scale and the culling.
+		UMaterialInterface* Mat = SphereMaterial;
+		if (CVarSphereMaterial.GetValueOnGameThread() == 1)
+		{
+			Mat = LoadObject<UMaterialInterface>(nullptr, TEXT("/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"));
+		}
+		if (Mat) { AtomISM->SetMaterial(0, Mat); }
+		UE_LOG(LogTemp, Display, TEXT("[AtomInstancer] Baseline SPHERE mode (mesh=%s, material=%s)"),
+			SphereMesh ? *SphereMesh->GetName() : TEXT("<none>"), Mat ? *Mat->GetName() : TEXT("<none>"));
 	}
 	else
 	{
@@ -291,6 +330,12 @@ int32 UAtomInstancer::AddAtom(const FVector& WorldPosition, float Radius, const 
 		const float MeshRadius = SphereMeshRadius(SphereMesh);
 		const float Scale = (MeshRadius > KINDA_SMALL_NUMBER) ? (Radius / MeshRadius) : Radius;
 		T.SetScale3D(FVector(Scale));
+		if (AtomISM->GetInstanceCount() == 0)
+		{
+			UE_LOG(LogTemp, Display, TEXT("[AtomInstancer] sphere baseline, first atom: mesh radius %.3f, atom radius %.3f, "
+				"scale %.5f, mesh bounds %s, at %s"), MeshRadius, Radius, Scale, *SphereMesh->GetBounds().ToString(),
+				*WorldPosition.ToString());
+		}
 	}
 	const int32 Idx = AtomISM->AddInstance(T, /*bWorldSpace=*/true);
 

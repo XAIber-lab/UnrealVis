@@ -8,9 +8,37 @@
 #include "LidarPointCloudActor.h"
 #include "LidarPointCloudComponent.h"
 #include "LidarPointCloudShared.h"
+#include "HAL/IConsoleManager.h"
+#include "Templates/TypeHash.h"
+
+// CONTEXT OUTSIDE THE INTERVAL (30 Nov 2026). Without it the module removes every point outside the
+// interval, which is a data-driven filter: the review of 30 Nov reads it as filtering, not as an
+// allocation of fidelity. With N > 1, one point in N outside the interval stays visible, so the region
+// the task needs keeps full detail and the rest of the tile stays on screen as a sparse context. The
+// sample is picked by a hash of the point's position: spatially uniform (it does not follow scan order)
+// and stable, so the same points come back every time the band is applied.
+static TAutoConsoleVariable<int32> CVarBandContext(
+	TEXT("unrealvis.BandContext"),
+	0,
+	TEXT("Points kept outside the band: 0 = none (the band removes them all), N > 1 = one point in N, "
+		 "picked by a hash of its position. Applies the next time a band is applied."),
+	ECVF_Default);
 
 namespace
 {
+	/** True for one point in Stride, decided by the point's position only. */
+	bool IsContextPoint(const FLidarPointCloudPoint* Point, int32 Stride)
+	{
+		if (Stride <= 1)
+		{
+			return Stride == 1;
+		}
+		const uint32 H = HashCombineFast(HashCombineFast(GetTypeHash(Point->Location.X), GetTypeHash(Point->Location.Y)),
+			GetTypeHash(Point->Location.Z));
+		// Multiplicative mix: the raw float bits of neighbouring points share their high bits.
+		return ((H * 2654435761u) >> 7) % (uint32)Stride == 0;
+	}
+
 	/** Bins of the cached histogram. 4096 gives a quantile resolution of 1/4096 of the range. */
 	constexpr int32 NumHistogramBins = 4096;
 
@@ -205,14 +233,25 @@ FLidarBandResult ULidarBandFilterLib::ApplyBand(AActor* PointCloudActor, ELidarB
 	// stale at this point (measured 25 Jul 2026 - it reported 100 % right after a band that
 	// had just hidden 90 % of the cloud). This count is exact and costs nothing extra.
 	int64 VisibleCount = 0;
+	int64 ContextCount = 0;
+	const int32 ContextStride = FMath::Max(0, CVarBandContext.GetValueOnGameThread());
 
-	Cloud->ExecuteActionOnAllPoints([AbsMin, AbsMax, Scalar, bInvert, &VisibleCount](FLidarPointCloudPoint* Point)
+	Cloud->ExecuteActionOnAllPoints([AbsMin, AbsMax, Scalar, bInvert, ContextStride, &VisibleCount, &ContextCount](FLidarPointCloudPoint* Point)
 	{
 		const float Value = GetScalar(Point, Scalar);
 		const bool bInside = Value >= AbsMin && Value <= AbsMax;
-		Point->bVisible = bInvert ? !bInside : bInside;
+		const bool bSelected = bInvert ? !bInside : bInside;
+		const bool bContext = !bSelected && ContextStride > 0 && IsContextPoint(Point, ContextStride);
+		Point->bVisible = bSelected || bContext;
 		VisibleCount += Point->bVisible ? 1 : 0;
+		ContextCount += bContext ? 1 : 0;
 	}, false);
+
+	if (ContextStride > 0)
+	{
+		UE_LOG(LogTemp, Log, TEXT("[UnrealVis] Band context 1/%d: %lld of the visible points lie outside the band"),
+			ContextStride, ContextCount);
+	}
 
 	Cloud->MarkPointVisibilityDirty();
 	Cloud->RefreshRendering();
@@ -437,6 +476,63 @@ static FAutoConsoleCommandWithWorldAndArgs GLidarBandClearCommand(
 		if (AActor* Actor = FindFirstPointCloudActor(World))
 		{
 			ULidarBandFilterLib::ClearBand(Actor);
+		}
+	}));
+
+// ONE COMMAND PER STATE OF THE MODULE, budget included, so that unrealvis.MeasureAB can put any two of
+// them into its A-B-A windows. A state is the band AND the budget: comparing the band with the engine's
+// uniform budget at equal points means changing both between two windows, and MeasureAB takes one
+// command per side.
+static FAutoConsoleCommandWithWorldArgsAndOutputDevice GLocalStateCommand(
+	TEXT("unrealvis.LocalState"),
+	TEXT("Install one state of the local optimization module on the point cloud. "
+		 "full: no band, budget 30 M. band <lo> <hi> [context N]: elevation percentiles, budget 30 M, one point "
+		 "in N kept outside the band (0 = none). uniform <points>: no band, point budget lowered to <points>."),
+	FConsoleCommandWithWorldArgsAndOutputDeviceDelegate::CreateStatic([](const TArray<FString>& Args, UWorld* World, FOutputDevice& Ar)
+	{
+		AActor* Actor = FindFirstPointCloudActor(World);
+		if (!Actor || Args.Num() < 1)
+		{
+			Ar.Logf(TEXT("[UnrealVis] usage: unrealvis.LocalState full | band <lo> <hi> [context N] | uniform <points> (point cloud required)"));
+			return;
+		}
+
+		IConsoleVariable* Budget = IConsoleManager::Get().FindConsoleVariable(TEXT("r.LidarPointBudget"));
+		if (IConsoleVariable* Incremental = IConsoleManager::Get().FindConsoleVariable(TEXT("r.LidarIncrementalBudget")))
+		{
+			// A ramping budget measures a moving configuration (Data_Numbers SS J.1).
+			Incremental->Set(0, ECVF_SetByConsole);
+		}
+
+		const FString Mode = Args[0].ToLower();
+		if (Mode == TEXT("full"))
+		{
+			ULidarBandFilterLib::ClearBand(Actor);
+			if (Budget) { Budget->Set(30000000, ECVF_SetByConsole); }
+			Ar.Logf(TEXT("[UnrealVis] LocalState full: band cleared, budget 30000000"));
+		}
+		else if (Mode == TEXT("band") && Args.Num() >= 3)
+		{
+			const float Lo = FCString::Atof(*Args[1]);
+			const float Hi = FCString::Atof(*Args[2]);
+			const int32 Context = Args.Num() > 3 ? FMath::Max(0, FCString::Atoi(*Args[3])) : 0;
+			CVarBandContext->Set(Context, ECVF_SetByConsole);
+			if (Budget) { Budget->Set(30000000, ECVF_SetByConsole); }
+			const FLidarBandResult R = ULidarBandFilterLib::ApplyBand(Actor, ELidarBandScalar::Elevation, Lo, Hi, false,
+				ELidarBandMapping::Percentile);
+			Ar.Logf(TEXT("[UnrealVis] LocalState band p%.0f-p%.0f context %d: %lld of %lld points visible, budget 30000000"),
+				Lo * 100.f, Hi * 100.f, Context, R.VisiblePoints, R.TotalPoints);
+		}
+		else if (Mode == TEXT("uniform") && Args.Num() >= 2)
+		{
+			const int32 Points = FMath::Max(1, FCString::Atoi(*Args[1]));
+			ULidarBandFilterLib::ClearBand(Actor);
+			if (Budget) { Budget->Set(Points, ECVF_SetByConsole); }
+			Ar.Logf(TEXT("[UnrealVis] LocalState uniform: band cleared, budget %d"), Points);
+		}
+		else
+		{
+			Ar.Logf(TEXT("[UnrealVis] usage: unrealvis.LocalState full | band <lo> <hi> [context N] | uniform <points>"));
 		}
 	}));
 

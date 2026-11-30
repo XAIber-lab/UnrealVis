@@ -200,7 +200,19 @@ bool URadarChartWidget::LoadMeasuredProfile(UObject* WorldContextObject, int32 O
 	// by 8.8 % between windows that lie almost entirely on top of each other. Same width, opposite
 	// standing -- so the card reports whether the two windows meet, which is a fact about the samples
 	// rather than a second opinion about the verdict.
-	if (Cell.Baseline.FramesSampled > 0)
+	// unrealvis.CardDetail 0 hides this clause for figures only: in a printed card it reads as a debug
+	// line (review of 30 Nov), and the paper reports the windows in its supplemental table instead.
+	static IConsoleVariable* CardDetail = IConsoleManager::Get().RegisterConsoleVariable(
+		TEXT("unrealvis.CardDetail"), 1,
+		TEXT("1 = cards show the sampling windows behind their numbers (frames, spread, overlap); 0 = hide that "
+			 "clause, for figures. The numbers do not change."), ECVF_Default);
+	const bool bShowWindows = !CardDetail || CardDetail->GetInt() != 0;
+
+	if (!bShowWindows)
+	{
+		// Figure mode: the measured line stays, the sampling clause goes.
+	}
+	else if (Cell.Baseline.FramesSampled > 0)
 	{
 		const FAblationStat& B = Cell.Baseline.Frame;
 		const FAblationStat& O = Cell.Optimized.Frame;

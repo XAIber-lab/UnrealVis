@@ -1,0 +1,49 @@
+{
+ "dir": "data/fidelity/captures",
+ "rows": [
+  {
+   "cell": "LiDAR street: local p90-p100",
+   "ref": "e2x_full_a",
+   "floor": "e2x_full_b",
+   "test": "e2x_band",
+   "roi_full": "e2x_full_a",
+   "roi_without": "e2x_inv"
+  },
+  {
+   "cell": "LiDAR street: local p90-p100 + context 1/10",
+   "ref": "e2x_full_a",
+   "floor": "e2x_full_b",
+   "test": "e2x_ctx",
+   "roi_full": "e2x_full_a",
+   "roi_without": "e2x_inv"
+  },
+  {
+   "cell": "LiDAR street: uniform budget = context points",
+   "ref": "e2x_full_a",
+   "floor": "e2x_full_b",
+   "test": "e2x_uni_ctx",
+   "roi_full": "e2x_full_a",
+   "roi_without": "e2x_inv"
+  },
+  {
+   "cell": "LiDAR street: uniform budget = band points",
+   "ref": "e2x_full_a",
+   "floor": "e2x_full_b",
+   "test": "e2x_uni_band",
+   "roi_full": "e2x_full_a",
+   "roi_without": "e2x_inv"
+  },
+  {
+   "cell": "LiDAR street: LOD depth cap 0",
+   "ref": "e2x_full_c",
+   "floor": "e2x_full_d",
+   "test": "e2x_lod0"
+  },
+  {
+   "cell": "LiDAR street: GI off",
+   "ref": "e2x_full_d",
+   "floor": "e2x_full_e",
+   "test": "e2x_gioff"
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+  "label": "run",
+  "capture": "source/Saved/Profiling/UnrealVis/gpupasses_mol_8b0x_gioff_20261130_215455",
+  "frames": 282,
+  "warmup": 20,
+  "frame_median_ms": 5.1690000000000005,
+  "gpu_total_ms": 4.9254999999999995,
+  "total_source": "GPU/Total",
+  "passes": {
+    "EndOfFrameUpdates": {
+      "median": 0.0015,
+      "min": 0.0,
+      "max": 0.002,
+      "frames": 280
+    },
+    "GPUSkinCache": {
+      "median": 0.004,
+      "min": 0.003,
+      "max": 0.005,
+      "frames": 280
+    },
+    "DistanceFields": {
+      "median": 0.161,
+      "min": 0.142,
+      "max": 0.17,
+      "frames": 280
+    },
+    "GlobalDistanceFieldUpdate": {
+      "median": 0.001,
+      "min": 0.0,
+      "max": 0.001,
+      "frames": 280
+    },
+    "AllocateRendertargets": {
+      "median": 0.001,
+      "min": 0.0,
+      "max": 0.001,
+      "frames": 280
+    },
+    "VisibilityCommands": {
+      "median": 0.004,
+      "min": 0.002,
+      "max": 0.007,
+      "frames": 280
+    },
+    "Unaccounted": {
+      "median": 0.088,
+      "min": 0.083,
+      "max": 0.104,
+      "frames": 280
+    },
+    "FXSystemPreRender": {
+      "median": 0.005,
+      "min": 0.004,
+      "max": 0.009,
+      "frames": 280
+    },
+    "GPUSceneUpdate": {
+      "median": 0.171,
+      "min": 0.165,
+      "max": 0.197,
+      "frames": 280
+    },
+    "Prepass": {
+      "median": 0.0005,
+      "min": 0.0,
+      "max": 0.002,
+      "frames": 280
+    },
+    "RenderVelocities": {
+      "median": 0.418,
+      "min": 0.369,
+      "max": 0.614,
+      "frames": 280
+    },
+    "SortLights": {
+      "median": 0.013,
+      "min": 0.008,
+      "max": 0.02,
+      "frames": 280
+    },
+    "HZB": {
+      "median": 0.026,
+      "min": 0.024,
+      "max": 0.039,
+      "frames": 280
+    },
+    "BeginOcclusionTests": {
+      "median": 0.022,
+      "min": 0.02,
+      "max": 0.026,
+      "frames": 280
+    },
+    "Basepass": {
+      "median": 0.918,
+      "min": 0.912,
+      "max": 0.942,
+      "frames": 280
+    },
+    "ShadowDepths": {
+      "median": 0.009,
+      "min": 0.007,
+      "max": 0.011,
+      "frames": 280
+    },
+    "CompositionPreLighting": {
+      "median": 0.001,
+      "min": 0.0,
+      "max": 0.002,
+      "frames": 280
+    },
+    "SSAOSetup": {
+      "median": 0.017,
+      "min": 0.015,
+      "max": 0.021,
+      "frames": 280
+    },
+    "SSAO": {
+      "median": 0.567,
+      "min": 0.554,
+      "max": 0.583,
+      "frames": 280
+    },
+    "RenderDeferredLighting": {
+      "median": 0.036,
+      "min": 0.032,
+      "max": 0.047,
+      "frames": 280
+    },
+    "TranslucentLighting": {
+      "median": 0.087,
+      "min": 0.083,
+      "max": 0.101,
+      "frames": 280
+    },
+    "ReflectionEnvironment": {
+      "median": 0.038,
+      "min": 0.031,
+      "max": 0.041,
+      "frames": 280
+    },
+    "TemporalSuperResolution": {
+      "median": 1.891,
+      "min": 1.869,
+      "max": 2.086,
+      "frames": 280
+    },
+    "Fog": {
+      "median": 0.043,
+      "min": 0.041,
+      "max": 0.049,
+      "frames": 280
+    },
+    "PostRenderOpsFX": {
+      "median": 0.044,
+      "min": 0.037,
+      "max": 0.055,
+      "frames": 280
+    },
+    "FXSystemPostRenderOpaque": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.001,
+      "frames": 280
+    },
+    "Translucency": {
+      "median": 0.009,
+      "min": 0.008,
+      "max": 0.013,
+      "frames": 280
+    },
+    "Postprocessing": {
+      "median": 0.292,
+      "min": 0.259,
+      "max": 0.301,
+      "frames": 280
+    },
+    "MotionBlur": {
+      "median": 0.04,
+      "min": 0.037,
+      "max": 0.043,
+      "frames": 280
+    },
+    "FrameRenderFinish": {
+      "median": 0.024,
+      "min": 0.018,
+      "max": 0.025,
+      "frames": 280
+    },
+    "SlateUI": {
+      "median": 0.029,
+      "min": 0.021,
+      "max": 0.035,
+      "frames": 280
+    },
+    "Total": {
+      "median": 4.9254999999999995,
+      "min": 4.895,
+      "max": 5.168,
+      "frames": 280
+    }
+  },
+  "silent": []
+}

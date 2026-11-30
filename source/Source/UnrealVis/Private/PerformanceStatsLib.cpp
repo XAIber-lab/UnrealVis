@@ -1,6 +1,7 @@
 #include "PerformanceStatsLib.h"
 #include "GenericPlatform/GenericPlatformMemory.h"
 #include "Misc/App.h"
+#include "RenderCore.h"   // GGPUFrameTime, GRenderThreadTime
 
 // BLOCCO IMPORTANTE PER WINDOWS
 #if PLATFORM_WINDOWS
@@ -38,11 +39,17 @@ void UPerformanceStatsLib::InitPDHQueries()
 
 float UPerformanceStatsLib::GetGPUFrameTime()
 {
-    // La variabile GAverageMS_GPU non � linkabile direttamente dai plugin esterni.
-    // Usiamo invece GRenderThreadTime che � il tempo speso dal RenderThread.
-    // Anche se tecnicamente � CPU-side, � l'indicatore principale del carico grafico.
+    // THE GPU FRAME TIME, AS THE NAME SAYS (30 Nov 2026). Until this date the function returned
+    // GRenderThreadTime, the CPU time of the render thread, and every chart and export labelled
+    // "GPU Frame Time" plotted the render thread. The build used in the formative study (Oct-Nov 2026)
+    // has that behaviour, and the paper says so. GGPUFrameTime is the engine's GPU timing of the last
+    // frame, the value `stat unit` prints as GPU; FrameTelemetryComponent and the measurement runners
+    // already read it. The render thread keeps its own accessor below.
+    return FPlatformTime::ToMilliseconds(GGPUFrameTime);
+}
 
-    // GRenderThreadTime � una variabile globale accessibile
+float UPerformanceStatsLib::GetRenderThreadTime()
+{
     return FPlatformTime::ToMilliseconds(GRenderThreadTime);
 }
 

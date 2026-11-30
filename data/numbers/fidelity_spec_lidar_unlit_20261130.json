@@ -1,0 +1,45 @@
+{
+ "dir": "data/fidelity/captures",
+ "rows": [
+  {
+   "cell": "unlit: local p90-p100",
+   "ref": "e2u_full_a",
+   "floor": "e2u_full_b",
+   "test": "e2u_band",
+   "roi_full": "e2u_full_a",
+   "roi_without": "e2u_inv"
+  },
+  {
+   "cell": "unlit: local p90-p100 + context 1/10",
+   "ref": "e2u_full_a",
+   "floor": "e2u_full_b",
+   "test": "e2u_ctx",
+   "roi_full": "e2u_full_a",
+   "roi_without": "e2u_inv"
+  },
+  {
+   "cell": "unlit: uniform budget = context points",
+   "ref": "e2u_full_a",
+   "floor": "e2u_full_b",
+   "test": "e2u_uni_ctx",
+   "roi_full": "e2u_full_a",
+   "roi_without": "e2u_inv"
+  },
+  {
+   "cell": "unlit: uniform budget = band points",
+   "ref": "e2u_full_a",
+   "floor": "e2u_full_b",
+   "test": "e2u_uni_band",
+   "roi_full": "e2u_full_a",
+   "roi_without": "e2u_inv"
+  },
+  {
+   "cell": "unlit: full again (drift)",
+   "ref": "e2u_full_a",
+   "floor": "e2u_full_b",
+   "test": "e2u_full_c",
+   "roi_full": "e2u_full_a",
+   "roi_without": "e2u_inv"
+  }
+ ]
+}

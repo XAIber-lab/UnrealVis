@@ -1,6 +1,6 @@
 # UnrealVis
 
-[![UnrealVis: Demonstration Video]([https://youtube.com](https://youtu.be/VTH83fuy3Yw?si=qzwTaVhrMgkch2d3))]([https://youtu.be](https://youtu.be/VTH83fuy3Yw?si=qzwTaVhrMgkch2d3))
+[![UnrealVis: Demonstration Video](https://img.youtube.com/vi/VTH83fuy3Yw/maxresdefault.jpg)](https://youtu.be/VTH83fuy3Yw?si=qzwTaVhrMgkch2d3)
 
 UnrealVis is a testing laboratory of rendering optimization techniques, built natively in
 Unreal Engine 5.3 for scientific visualization. It loads one dataset per rendering regime
